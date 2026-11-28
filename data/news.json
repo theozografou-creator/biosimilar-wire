@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:28:01.093968+00:00",
+ "updated": "2026-11-28T23:38:52.584572+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": ""
   },
   {
@@ -70,6 +70,16 @@
    "title": "Researchers Produce Ramucirumab Biosimilar Candidate in CHO Cells Reaching High Titer - Bioengineer.org",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGt4UjNxcUk2WGZkYUdidUd3MHpGdWpDODBOTXBZMmliZ1hjbW9ybEVwM21pM2NrRlpwU05xdkxZU0FNcXlfbUlKQ3NEQ0dEN04xcFFSZ1dYNDQ5dXFlTVBwTk5BOVBheVdrcF9abE1FTWllUm4tZVRWc1ZsanE0QV9Wc0FTa2xydFQyNVlkYmZ1XzVrUElBbkk3VjJacG5jZTBiaWFCVXpieW15cE1B?oc=5",
    "date": "2026-11-28T05:53:12+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "3d415820b163",
+   "source": "Google News: biosimilar",
+   "title": "Could Biosimilar Delay Alter The Investment Case For Johnson & Johnson (JNJ)? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEphd1pwZTJpY1VONkR3bWhMRi1hQzdjSmFwYWc4ZFp0cGZ6QmtlZnJHSXc5SWNfcEtsZE1lN2hsT0d6b3AyWWk3WW5zeEJNTUdoM1lUcnpzcmNCQzk5WHZ3aEppTFFKbzdBNjNldDNYcTVjRHR1Zy0tc0pFaHpzeTNpU1lKcGFzb0xMRXR1cG9iTUlNWks4cDgxTnpBQ3RHc3c?oc=5",
+   "date": "2026-11-27T23:11:59+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -164,6 +174,18 @@
    "biosimilar": true,
    "watch": [
     "Alvotech"
+   ]
+  },
+  {
+   "id": "dde5a2ce3a2d",
+   "source": "Google News: biosimilar",
+   "title": "Biocon gets Brazilian regulator nod for biosimilar Pertuzumab for breast cancer treatment - ET Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOODF0XzFBRUNmRG5YaXNmZG9GLTl4dVJ5Si12MDBfaGZsVmtKVFF3eExBZ29pZjY5QXROSkx4WHV3UnFmT1VWcTBrbzBvTFdfV2dvQWRaeG93OWFnY1VmRE5FaHBQY0ZhS2N2Sk1VS1FCV1BtVmRFNWs0RzFqYmhOQmJPamtQdGJZd3hXSjVSbEhYcWtKdHlkWkIwWHBfblMtUEFtdWp5S2Rhc3A3dzFRazdncHJIY05lb21zWjRHWmREWWRQYjZqcHo3RG1CWS15VEdOb0k1UzhFdTBKQUxBOUllTkxCdGFrTko1Z0QtelpIMTJIVDZiUVRxY1BRZ9IBgwJBVV95cUxNRzRwWk5YeUh0bno4cGktcDZlX2VRTHlvTnpGTTRYYTVWLXJwcll4YkU3SWFyWmkxckprblctdk83QTBNbXFiTm9UOFpJbWsxMS1Xc3o3dlFBX0E4YzFWcDRKZDZJZk5kQldJd3BvZ3ZPUGhiWllyX0VoNGUtTHZGTzZGbFVVdWk3bXM1dDB6b1FFM01rbjBVTS14NTNUSGRDb0JYcWVnVVZjdHpkZ052ZVQ1ZGFFVW5lbGVnR0N6RVJtYkhQcUc0YkNES2NZazV4U3Y5STVsQndUTGVucVlmMEM0RTQzVGZYRjk2WUw5aUpudThCX1J0MUd3Mjlhd3dQdFFJ?oc=5",
+   "date": "2026-11-27T14:03:46+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
    ]
   },
   {
@@ -25688,60 +25710,6 @@
    "watch": [
     "Fresenius Kabi"
    ]
-  },
-  {
-   "id": "f2a29a0bf5f7",
-   "source": "Google News: biosimilar",
-   "title": "Supporting biosimilar development could unlock \"massive demand\", says trade body - The Pharmaceutical Journal",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWVWcVlLTmtlcnotMkd2TjRmS1YyLURYaXJnbVkyVnJNRHd2N2FXbXZxRDdmemRTWTdVekE1RXBYNGpVbzBOenZiazN2V0J6Qi03a2xfZlVLMmVEZy1Rb3RvT0t3WjFsWTdLcTUtVWx0cmdPNTl4ZVdCYlc0UXk3YWVRTUdlZ3dNT0lueFNZS2Rnd2s3LWlxQ3FqYm85MVRDVzFsbk9yMTBLRzNNVlAtNU03WmFzNV83ZVpzbTlLOTJvQlU?oc=5",
-   "date": "2026-09-29T21:41:38+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8f116877ec2e",
-   "source": "Google News: biosimilar",
-   "title": "FDA nod for Teva’s Degevma biosimilar - The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0IxNU1KeUdsMVNUM0ZKR0taeFlGRDFQbkRYYjY5OWFpSU5reGVRa2hIMHlfTGItUGZKWjRPVDg1bTRhMTZ2TTM2VldVSWxGMEJLbVNNVTl2QTNDb1Q3WXVxSDhNOWlOSXB5THNiR1g1SnpxakwwTWlleFI0MmdtbTJLSElvRFp3XzR6RHNidw?oc=5",
-   "date": "2026-09-29T20:06:18+00:00",
-   "snippet": "FDA nod for Teva’s Degevma biosimilar The Pharma Letter",
-   "biosimilar": true,
-   "watch": [
-    "Teva"
-   ]
-  },
-  {
-   "id": "8251e7854d03",
-   "source": "Google News: biosimilar",
-   "title": "Waltz Health, Fresenius Kabi partner for direct-to-payer biosimilar program - Fierce Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaE9lblptTWNMX3dpOURtNmJMZXB3NXZkV2psUks2Y1VTR3FGUnBLQm1wNm50YUVrRk9HMXRrVzJsc1haWWFwbE5lQkZjNlFuUlhPTWphTEw5Vk5wRU5YMnFvdjJtaEI5ZkRGa2c2RDFsY19DUm1DU0hfOWlIZXA0S29CRkg4UjV1ZUo3Mko5RG9WcTJOSm5rYXF2N0RQWkJ5eENVTnUxWXhKNTg?oc=5",
-   "date": "2026-09-29T19:18:31+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Fresenius Kabi"
-   ]
-  },
-  {
-   "id": "e35a3543195a",
-   "source": "Google News: biosimilar",
-   "title": "How Evolving Biosimilar Guidance Is Reshaping Bioanalytical Strategy - BioProcess International",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2Q2UTg3eE5PWGdEbzROd3Z6UkxVSGE1X3hvbGR3UEZ2MllOVjVfZ253RnVCWnFCUmFFWUhzeURhSXJTWlpydUdPTTNMX0Y2NmhOWENkcUpObi1sZkp4R2hrd2xEcEdDZk5SRFJuVE5SMENMeEFFZnR5aTJpUjN4YVYwbXdUbkJMd0VhUlRGTVFGYzY0RnZlYk94LVVYVmItQXFxdWkxdWd5X0U4R1lqRw?oc=5",
-   "date": "2026-09-29T19:01:03+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b052edd8f244",
-   "source": "Google News: biosimilar",
-   "title": "BMS’s Opdivo patent suit against Amgen adds to eventful 2026 for biosimilar spats - IAM Media",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSlZ6VldVTE1WdlFKOWJnNUg2V0VJVkEwd0ZxU3F1Vm1FQWJiNGRrMnM0R3JVdE9hQTlrb1RnMGZ3WDNLRVUtSm9ZZnlpcFpUYWtrUXQxZ0U5NkJqb3RBR3RWdXpZNmZJUnpQRVIwMlZtb1I5ZjVXbEdmWEc4WGVyMnV3Q19GZ3NxVlFRWmVmWnh6Yjg4TEtDNV9NV0tMaFRGSDR4RmlqS3A3Tk0?oc=5",
-   "date": "2026-09-29T16:38:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
