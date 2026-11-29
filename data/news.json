@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:38:52.584572+00:00",
+ "updated": "2026-11-29T07:20:45.037732+00:00",
  "ai": false,
  "feeds": [
   {
@@ -373,11 +373,35 @@
    ]
   },
   {
+   "id": "a0c6e4067988",
+   "source": "Google News: biosimilar",
+   "title": "Biocon gets Brazilian regulator nod for biosimilar Pertuzumab for breast cancer treatment - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcVZRWnBBREMxNE9DQllHdmtBc3I1M1hiWEU2X3doX1ptdExlOEtHNW9BMkJCNnVkZzBHVFpkNEU3ampaRzdqcFp4Z0E2dVpTbkpNbWJ0aGx3b19pajRZajFCbmc5V3FPNUNHNncxQjFDQUJxMzRWSVBkSlFyR2hPZWVoNlFQb0xONzRHNEVKN3B6X3JJZHpSSE5JeXZNZDlQd3N5M3dlLUJKRlNqVlBDNkRjeGhjRmJlREp5UTVuRjhIMXpFcmthYTdTZDFpMWtvMVd5WWJ3TWt5dlU4eDduakhqNS1xT2xDWm1Jcl9TaXhkSDY4VkRoc0VOWEt5cW84a0ppbkx6UDQzeldxeF9DVHQ1d3k5dXpwVi1jbXZIWVcxQdIBmwJBVV95cUxNYkpjd3c3VnN6bTVGS3d4bUNIS0FVUmpCNThMSU5VM1ktWmJmVDJKRXpOeXh0NHNjaFltOC1QUWpFZzdZWk91Vjk2SHFVS0hpZmEtV0MwbG82SGk2b2trX0ZkTUJQaFU4eVZGaDAzRW5ZdHEwZ0dDSTMxM25MYnZydjNGUkhmZTViMDV6Y2UxZVgzZ0RCQk0xWWlTOWFMd3JwYjE1TG5remtmU1pLbEFsandQbkgyREJxNXphUExZbi1iMlN0azBWeEkxaFBQUUVUb1FqaU01QnVpQkFzdHU5VFJZVnpUc1Bpb054TEZOWE5zU0VmejU5blQ1UXhXX3lsQUlCWXI0NUlPUEEtdEhRd0Z3UThtblp6cEtv?oc=5",
+   "date": "2026-11-27T06:38:28+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
    "id": "2ec0c1513332",
    "source": "Google News: biosimilar",
    "title": "Biocon Gets Brazil Approval for Cancer Biosimilar Hertuzo, Advancing 10-Year Partnership - Dalal Street Investment Journal",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0d6blBRNWxPT1cwcXFiS0syblhwVDZRS0JaRUpPc1g3QzA0MDNmSUU3b1FyZW9QX2FVYWxVTzBVdkxqUFZuTTRIckczaU5rM3hUSjF3b25qYkE3Q2hsaXU5WGhVdGVPSy1NSm1fYVpTRVpybkM2WThXbGdJc01iVWw2MDdxX1BnanQzVDVKa2dINDV5VUFrSWlhV2lfcEdSazN3R1Y4bnJ1ZU1oQl9XY2h1NXE2bkZXM1c2UTZJam5naGhVNGJTejhB?oc=5",
    "date": "2026-11-27T06:36:32+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
+   "id": "49f43b1db69b",
+   "source": "Google News: biosimilar",
+   "title": "Biocon's Pertuzumab Biosimilar Approved in Brazil for Breast Cancer - Rediff MoneyWiz",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOEhqampKd2dMRGhJNGplU1lqQllpZFZPRndFa3Z0aHlvemtCcmZZNEFrODk5aHJhZkxWOGotUXE5cE1BM1Z4SnJuX3FyUFpIRFZQT2o1U2tPN3VLcEI1Z2pGUkJYR2FUOVp2eUdvX1VxU0NhVXFKYTRSZmtCR0xUSXNldWlNRlU2V1ZrWEVPQ05NeHpyTms2Zy03bGkxcXNyM3ktek52VFV6Wk53RXR2RWRESk5fZEVRSEV2aWZIWTHSAcABQVVfeXFMTzhIampqSndnTERoSTRqZVNZakJZaWRWT0Z3RWt2dGh5b3prQnJmWTRBazg5OWhyYWZMVjhqLVFxOXBNQTNWeEpybl9xclBaSERWUE9qNVNrTzd1S3BCNWdqRlJCWEdhVDladnlHb19VcVNDYVVxSmE0UmZrQkdMVElzZXVpTUZVNldWa1hFT0NOTXh6ck5rNmctN2xpMXFzcjN5LXpOdlRVelpOd0V0dkVkREpOX2RFUUhFdmlmSFkx?oc=5",
+   "date": "2026-11-27T06:24:57+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -601,6 +625,18 @@
    "source": "Google News: biosimilar",
    "title": "Alvotech to appeal U.S. court’s preliminary injunction on simponi biosimilar - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3ZJUEU5ZjNYM0ZEU0JEQzRON09wWWJNVFNRQVhWMElhaU96SWJNc21nZ29jbmZFcDlnMXdLOTJpLVZtYzl5WmpCTXQ1TmR1U2xlamthOTlrbWxROEhpQ2p1N0NTTDVrOFFlQzRuQ2hHS1Ffci1XYnl0bVdDYkQyMl9qSDFrcFQ4Nkx4N2owRlRpU2ZaQ3JTeXhQVkM3RENEalY0ZDNxX0h4TEZzSjRUa0hmMEtOdVhHQmY5Rnd6cXBQY0VVaEdvckRMakZCeWFlS21lQg?oc=5",
+   "date": "2026-11-26T10:13:30+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "c049205e92f7",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech to appeal U.S. court’s preliminary injunction on biosimilar targeting J&J’s simponi - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnQzTFJsa2p1Znp2WkIyNWQ5VHd1bjNDYTc1el9JZUlwUUZUWjhMZlpSU1pNd0YwdGVGaG9UVXg2N2FEdjQ5cmVRaW5lR1lOaUZLTWc5YjNneWFXYXp0cVdWcEtlOXlwblY1V0V2aTVNckQyT0JXaGNzZUdFemlBVDFvQ0pNWmFoWmlDWm5ENUhjb0VFc0o1UDI0anNnanpOZU1JTDJkaVhFRExVai1URQ?oc=5",
    "date": "2026-11-26T10:13:30+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -25686,30 +25722,6 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
-  },
-  {
-   "id": "3725045dae81",
-   "source": "Google News: biosimilar",
-   "title": "Waltz Health and Fresenius Kabi Expand Direct Access to Biosimilars Through Waltz Connect Platform - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMUdHTWdpellmeEF0bWJaU3MxOUtyLUZxakhqcGRBRnBLenNrUE9WSHJpLS1sWGo3OXJhVFpmMU9Ja2R0d0R5bjB0Vzk2TVJRS2d0YlUyQ09Qa3VDSERzdXM0MXVYTTlfNzY0QV81cWcteE1oNFU4eERZQjdST3oyRUFER2JObEM5aTRySnpnZ1dnUC1HU1FnWWxCSm5xakk0RG9tU1FtWmFyTlY5eWxCX0tWOGsyNGdDVFpPT2w0dVRZVzlEM0JGQkY3cG1rUjRJQzNWNmg1MkFaODh0WkxyN0s5SkhjcHpY?oc=5",
-   "date": "2026-09-30T04:01:09+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Fresenius Kabi"
-   ]
-  },
-  {
-   "id": "66af2ca06e7a",
-   "source": "Google News: biosimilar",
-   "title": "Waltz Health and Fresenius Kabi Expand Direct Access to Biosimilars Through Waltz Connect Platform - BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOczF0bi1yT2F4dWZwaGhENF9pSXZydVE5YkMyOXhGV20xRUtJRHh0cWlRNjNpZ3hXNGdKOXRoSmtVSER1bGZMUnNpWnN6VUlIX09JV3pYWGc5Y2NEVFg3QXd5S1NJYUQ0QzBfUWR6YmJSNzZRNWVMV1Izclhfd19vMFR6NFdUYTNFZElsM3lNS2VsTjcyRHhKdjlfdWdWaGJiZkVyY0dCY21sekNfX0xLQjV0aWNSZVVGTWliWVV4dkZwQ0ZmcVJQbmVZXzVpbWcta1doVw?oc=5",
-   "date": "2026-09-30T01:35:21+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Fresenius Kabi"
-   ]
   }
  ]
 }
