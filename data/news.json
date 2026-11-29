@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-29T07:20:45.037732+00:00",
+ "updated": "2026-11-29T17:46:33.030767+00:00",
  "ai": false,
  "feeds": [
   {
    "name": "Fierce Biotech",
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Fierce Pharma",
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Endpoints News",
@@ -47,11 +47,21 @@
   {
    "name": "Google News: biosimilar",
    "ok": true,
-   "count": 60,
+   "count": 54,
    "error": ""
   }
  ],
  "items": [
+  {
+   "id": "5ad570371a01",
+   "source": "Google News: biosimilar",
+   "title": "K-Bio Rides the 'China Speed' Wave… Expanding the New Drug Development Market - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dGtaOUpiZU5IUVRqNGVMTTN6SEctbXhFZWd6djNnVjlwSWF3UzRGOUhNakNaLURwOW5tTm9DV05UNmxZMlpocEQ5enlzRGkyMk9CQVlLWHVJY25JVHlhcHBtN3BnR2ZxMWhEaHVn?oc=5",
+   "date": "2026-11-29T04:22:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "4d66225e8883",
    "source": "Google News: biosimilar",
@@ -73,6 +83,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "28abf61ff2de",
+   "source": "Google News: biosimilar",
+   "title": "Biocon's Biosimilar Pertuzumab Approved for Breast Cancer in Brazil - SMEStreet",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHJiNmY0VkpNSlNUQUxpWEozdllyLU9NUlQ0emljOVZqUUJsdC12ZEg1SXBjd1BYcUJWM0NwTHhRa3ZxRHUyMTk0V3VkT2RUZy01NlljVTYyc3FCZzRpS1ZxWmgtRHVWUWlScVpzZ2RBXy02MW5lRUZmXzBSMkRpZ9IBgAFBVV95cUxNMHJiNmY0VkpNSlNUQUxpWEozdllyLU9NUlQ0emljOVZqUUJsdC12ZEg1SXBjd1BYcUJWM0NwTHhRa3ZxRHUyMTk0V3VkT2RUZy01NlljVTYyc3FCZzRpS1ZxWmgtRHVWUWlScVpzZ2RBXy02MW5lRUZmXzBSMkRpZw?oc=5",
+   "date": "2026-11-28T05:02:37+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
   },
   {
    "id": "3d415820b163",
@@ -215,6 +237,18 @@
    "source": "Google News: biosimilar",
    "title": "Janssen Injunction Delays Alvotech’s US Biosimilar Rollout - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEN0RzFpd1ZFNjE0cThEajBwWFNfX0cxQ0FvZkNyMzMxRmNHYnZqUGZEVlQtSmtfM2JHck9IbFIxQ2RaRWhvRi1ZYmlKdFNPdmItNS1QUzRPU3BKTTRndmNUZFlmM2pfOGpsRzRaMExMeE1qdmJBaGZoX28zeTF2dmVBUGR2QTljWVY5WElHeTRpZVBzcHpGTnItNU1WaGJpeWRxYnlHaVExeTdCdEJmSThHM3EtZ3RH?oc=5",
+   "date": "2026-11-27T13:10:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "956d821fdd82",
+   "source": "Google News: biosimilar",
+   "title": "Janssen Injunction Delays Alvotech’s US Biosimilar Rollout - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmhZamFGbmtGdkpJc291SFpYamFyVVpncWd6T25NSkFBcURNTkMwQV9UNHBadEkyWklrY1BjWXBvZ21ha0JJeHBrRV95OE9MRjBJcDgxZWRzemMxN3ROM1p4SDNqVXBRRDVUT3k1MVNBaFIzS2FRR3FwZmN6ZGp3bjctR0tVaXUwRHdJQW0xcWMybHhwOWpwVWtWQ0RyWUk?oc=5",
    "date": "2026-11-27T13:10:49+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -457,11 +491,35 @@
    ]
   },
   {
+   "id": "d05c6ead1e56",
+   "source": "Google News: biosimilar",
+   "title": "Brazil approves Hertuzo biosimilar, boosting Biocon stock and access globally - NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG1JNG56TmZZUTZFOTZ3TlVOVnZ5Y0xySXRUbHBHYzZTYWRMbkNOQ0Y0NmlTaWlBby1LODJGNko5cTljODdYVm42RWE1di1iVm5xbl90SlZGQk1MNlhyeGxWT3NOU0VvVWNSR25FRlY3M2VnbEc1bE50VDc4RDVUcmVfLWtjZ2NMVEVON3pkMUFlQkFjVjdpN3lSamJ6eHV3eEZBN09FWmk0S2pPRTRvRGhFa2MzanlmbDZEUm5kanhDdw?oc=5",
+   "date": "2026-11-27T04:19:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
    "id": "5cc3a7756248",
    "source": "Google News: biosimilar",
    "title": "Biocon Secures Brazil ANVISA Approval for Breast Cancer Biosimilar Hertuzo; Shares Rise 0.71% - HDFC Sky",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSTV2WXlrRVhQaDNzY090TlVBU2hydVZFVXBaODZ5QnhWY085ZkY2MWlUeTJpWUZsYU8zelNoMElvMEFmMHlGV2l5RndOZE92d051Y1pwS21xLTBpRzdZRm5kMW1iWFBZSVYtSlhVeVNkMUZySjFScjlreERnWmxkdi14UURrR3lhbzgxSHhKZ3NjUmRBTEktenRDSk9uLWh5SmtqYU9QZ0Jadlk2Yjdpbw?oc=5",
    "date": "2026-11-27T04:14:32+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
+   "id": "3fe7993f54c1",
+   "source": "Google News: biosimilar",
+   "title": "Biocon shares gain after Brazil health regulator approves biosimilar for breast cancer drug - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT3VyYndyWmVkSTRWTGRSOG1ma0I0eVlmc3NsSFZqSnlsWW5HYU5uQ0NndFhYNC11cHp0ZWc1a3RJRkFQUm5vZnRsMUpVbW1CTzJUN1lWamRxRGZINmFQY1pnWTk1empnLVVWVlRtVDVrNE5aaEk4UUw2czNiTWpvYXc4V2ZpbTFWYVpzM2tBaHFQcU80dngyYzhPN0hTNjZGb0ZJUU9WMDB1LUx3OVZkWlV1VGFtVFQ0bWRHMG5Zby11NEVibU5zTmoxeEJGY0dwRmRRQzZIWjV1VzjSAeABQVVfeXFMTlZNWm1VMVlPMVpQeGFpVUt2bGlVNFdqd29sMkJSenltLVUxbG8zV3RVOUZ2Y00tRWcycE9UTEdVUXhkMDZCQjlhSUdDNjV0TWJ6YVlEY0FvZWNrMVFHRndtOVJzNXNQWG85RGxDaElYRllVMkdKN3Z2d1JZM1lZaEgxVWl5Wk5pRy1nTWVVdE4zc3ZRMFhkVUxoZXUyUDdmWV92Wkxob1pHZkV6N3JBcGFLZnlQd25xb1lYaHhPMWpEMnNFcFFNTWNGZFVGUHdjbERaU1NoUWVVY2ZIUFVrSzg?oc=5",
+   "date": "2026-11-27T03:56:04+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -491,6 +549,42 @@
    ]
   },
   {
+   "id": "090d7093b06b",
+   "source": "Google News: biosimilar",
+   "title": "Biocon gets Brazil’s health regulator approval for breast cancer drug - The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWk9seTV6MFZHbjF0aHA0ZnNBSl9OTlNBOXNuR3I0bDVhblBDQUliN0hkRlNMZTh4YUxsZTdZRDdSSmNhdEVWV0pDS1pydTFfQ0ZSSmlhZEotVlVxWGFmdlVLUmtJS0ppZ1czS3hPY1cxLUZTVUMxcmpHOGpiekx4UTNKTGZyQXZZUWlDRkNpSDI3YnlJaU82R1ZOcFNoSDdCNU9ESW5NYzFBY0lkZnRJcGM3aDd0VFBzNDlvWm9ESzlVbVpFS1BF0gHOAUFVX3lxTE1JLXA3dHpnX0ltSnMxRFdyTzIwakdCTlg4UTR1X0Q2RFc3d2RPVTdXQ2xxUS1QWHI0cGFMNDBINUY3aVFJZjBjRzBCcjNLXzhVZXhsdmFiaW4zbFcybjFLRUJoYnd4dTlSM0p2ZHF5X1VmN3I4UXdtSzEwVkpxMjZZMkZNMFItY05ZcGFJMkx3Rk9feTQxUG82YVk5WHpQVmt2VUtWRWJGWjl6ZzFrNWxRSnRyckM5TGh5N1hVM25zWk1CSG5qTEdNTXd1aUVR?oc=5",
+   "date": "2026-11-27T03:38:25+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
+   "id": "af7154305240",
+   "source": "Google News: biosimilar",
+   "title": "Biocon in focus after Brazil regulator approves biosimilar cancer drug Hertuzo - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUG4xNXV4cXlBRjB3OTQwZ0xoc2lrY251Z0VqM2pfRjMzS0lnem9DbjI5RC1KeGQ1MkEtT3dtZEU4R25TLTFTMmN0N3Q3akxuMnM2aDhTOXZkNGo3cHZ5NUFvenp3TWstM2w5WkRfSS04bEY4SGw3cjJqWTQwWWswSmpGRzJMTTI0NDIwREc3a05UWl9PQ0h1TXFIbk5tWE1Wem9pZU1DQ3NzRENhMktjdlUybjY1WnFqaUJOZTA0YVBIWEZBUzA4QmFYT2VkeHN5ejM1bjN2NGx2cXNaRlUw0gHkAUFVX3lxTFBUQmZZZGl4WlJzM0E3SUtWajU2Q2F2UGlueTZyZE51Nms3Tm9CdnlRSFI3T1REWU05RzRiLV80d2s2clBITmpVMjl3OTVvNVgxOUxKN2E5d21HLS05TkRuaGlGVHpHbUx1eFhFSVY2dkk0b3RVanA1Tk1XT1dBZGpobG5NVC1WTzlBMFVXQk1nYTNFdE8zclBZaUowNUN2SVV4N3BZVlhHdnp4UC1kcV9tYTB3bm8tWEVITjAzNXA3V1hmbUZMUnQwX2U2d2p5SXl1UWwzdUd1bF9TTmRMeU51eElidg?oc=5",
+   "date": "2026-11-27T03:28:25+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
+   "id": "961c7bb5e980",
+   "source": "Google News: biosimilar",
+   "title": "Biocon secures approval for biosimilar Pertuzumab in Brazil through local partner Bionovis - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWZWQlFSS2k2S1V0N25TcVBEMklVVHd6X20ycEFyYmFoRTZQLVdpV0VXb1h1Y3EwTmxXbmxJdUt6T0hBOE1vWWN5R3ZNc29hZEtLMnk5bXd6bU5sS1IyV1FpcWVfdXZFZ1V4dXktSzJTVWpvUVltTmVvdkxUazk4bC1sU1Z5UkxPWUs4LVFmVThWVWJMOG9BOC04bXpzOGZ4SlNlNDI1MEFwY1NIc0J0eDMtYVZwUWNpVlBjV1dTc3FXOEdxelE?oc=5",
+   "date": "2026-11-27T03:10:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
    "id": "8775e0b9e101",
    "source": "Google News: biosimilar",
    "title": "Biocon secures Brazilian approval for biosimilar Pertuzumab through Bionovis partnership - TaxGuru",
@@ -511,6 +605,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "12f6bf7b3367",
+   "source": "Google News: biosimilar",
+   "title": "Biocon stock gains European approval for Pebrilzo biosimilar - ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0xhX2FQdmtXb21zS3pPRzlaLUtQOU5IN0ViX0dYR2g4LVA4eDFBd0hkNktLM0RnaExZQjBZOTctUUI5UEVBZWxZSG5MdnVRaUNpc1ROMUx4SmZpSGIzWlpreHRNZzlpdVlXVDZXRW5uZVFnMXd4NlIwZmhjcnMzZlF6UnRFX0RjNkpGRERaY0FGc1FVMUNGUld5MU5oSUUwT1NRRE8xcjVFZXEyRFQ1SU0xN0dQOVUxTjQ0?oc=5",
+   "date": "2026-11-27T01:00:26+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
   },
   {
    "id": "fb64b877c0e4",
@@ -870,6 +976,16 @@
    "date": "2026-11-25T15:51:44+00:00",
    "snippet": "Bayer is pulling its blockbuster heart and kidney disease drug Kerendia from Germany, its home market, in a reimbursement dispute that highlights growing tensions between drugmakers and European governments over the price of innovative medicines. ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "dbce9f1211ce",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilars: Introduction, Concerns, and Opportunities - Chromatography Online",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRTQtVmZhQmxaS1BUY0pMZlBWTE1mbVFmTndaMnVfVEpFMmhwajAxb2IxRzBTamoyYjE1Y0xIdU0zOC1zcVVSMUVTaDhndDg0dmVpb1NCRjRxeGpnNkQ2aVAtdE5jVzVpYUFxaDJZVkhPSjBkZEwybFVEYm0wZ2o5XzRkOG43U0dYNGVFRnFqT1pVdWc4SlJLaA?oc=5",
+   "date": "2026-11-25T15:30:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -25639,88 +25755,6 @@
    "date": "2026-09-30T18:41:34+00:00",
    "snippet": "A patient’s death is raising safety questions ahead of an upcoming readout for Bristol Myers Squibb’s lung disease candidate. Bristol Myers disclosed one case of fatal liver injury in a May amendment to a",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "aad1ac2bc673",
-   "source": "Endpoints News",
-   "title": "New biotech alliance tells Congress to fight for US dominance",
-   "link": "https://endpoints.news/new-biotech-alliance-tells-congress-to-fight-for-us-dominace/",
-   "date": "2026-09-30T17:30:54+00:00",
-   "snippet": "The American Biotech Innovation Alliance took to Capitol Hill this week to tell members of Congress that the fight for US dominance in biopharma needs special attention. The alliance, created in May, is a trade ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b6c2a0be15e0",
-   "source": "Google News: biosimilar",
-   "title": "Teva's Denosumab-Adet (Degevma) Approved as Xgeva Biosimilar - BioPharm International",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE9aYVdjQmdTT0gxeUpMUzhZVFlhN2dZTS1nYjlsa3NBVWVFWU1lNl9CM2RfbGdoNEZCUVJfTVNmSEZHenFOQ21fMWZoaE5MTWJqMldxTWROeW5pWFFycnBqUURhWmoxX003TURlek00dG1FdXo3R09NTkdsYlprczZXcE1RREhoQ1Q0ZElLc2hla1hJVlR6dExpeGs?oc=5",
-   "date": "2026-09-30T16:39:35+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Teva"
-   ]
-  },
-  {
-   "id": "5760dfdbd335",
-   "source": "BioPharma Dive",
-   "title": "Bristol Myers trial revisions shake confidence in new class of fibrosis drugs",
-   "link": "https://www.biopharmadive.com/news/bristol-admilparant-fibrosis-aloft-study-amendment-lpa1r-contineum/831763/",
-   "date": "2026-09-30T16:22:00+00:00",
-   "snippet": "A spokesperson confirmed that a “limited number” of liver-related safety events, including a patient death, were observed in testing of Bristol Myers’ admilparant — though it’s unclear whether the drug was to blame.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8a8476dec9f2",
-   "source": "BioPharma Dive",
-   "title": "FDA starts review of Roche’s multiple sclerosis pill",
-   "link": "https://www.biopharmadive.com/news/roche-fenebrutinib-ms-fda-accept-application-btk/831746/",
-   "date": "2026-09-30T15:54:00+00:00",
-   "snippet": "The FDA previously hadn’t ever accepted an application of a drug like fenebrutinib in two major forms of MS. But safety questions still hang over Roche’s program.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "44f09b51ba9e",
-   "source": "BioPharma Dive",
-   "title": "PhRMA names next CEO; Pierre Fabre takes third swing at Ebvallo approval",
-   "link": "https://www.biopharmadive.com/news/phrma-cantor-ebvallo-fda-mirum-bluejay-abbvie-juvmo/831450/",
-   "date": "2026-09-30T14:18:00+00:00",
-   "snippet": "A former congressman will take over for prominent lobbyist Steve Ubl. Elsewhere, recent buyout deals paid dividends for Mirum and AbbVie.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5e2aff30fa9f",
-   "source": "Google News: biosimilar",
-   "title": "FDA Approves Denosumab Biosimilar for Skeletal-Related Events, GCTB, and Hypercalcemia of Malignancy - OncLive",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVUNQQ0VmdC1EcmFDd1U1NVhGbGpFaHpoQV85blM1eExFMEdxY01QbjVPeC0wWVB0dlZtOWZ3azlwbWxGeWtaRDIxbnotb1lZb2ctbnJPUWdVamZkSXo1YmtySEk3ZjVodk5tTTdybWxVaTRCa2lyaVdOdm1QaHI0dGtwYTFxX2NoVEZHcU5fMnRVcUJ5Q0F3aURkOERkZ2lQSkZtVUk0dWxONVYwZUdoNzQ0dnRlS0dxcXJRcFdRVUh6LTkxVFE?oc=5",
-   "date": "2026-09-30T13:23:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8495a723c365",
-   "source": "Google News: biosimilar",
-   "title": "AEON receives FDA feedback on ABP-450 biosimilar development path By Investing.com - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR2FhZG0tSWxDREVnQmFRMk52UU82eE5IM01DZXNzZXZoM0ZaSmFxbEEtRGNnMTdwcnlvdmRKSG4tLUpYNjFFTm1WdG0zVkZhTk16T1RGUFdNU2lPTHc5VWU3LVVZcUdMcjduX3FuOHhubUVvZUJ1UlQtQzEydTJvU1g1dVlfREhwWDhQLTRkVnhmS1hzZ3hMeHU2YXJCT29hdXg5SEJaSG9RRHpZbWpEelpkNmpPbS1KWHMxSHV0RHVfV2s?oc=5",
-   "date": "2026-09-30T12:49:21+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3a9b6fe57993",
-   "source": "Google News: biosimilar",
-   "title": "AEON receives FDA feedback on ABP-450 biosimilar development path - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQnROQktGNkdfV1dYcjRJZEhDZ2dzcm10MV9rZTBkbEc1aXlDTXY4SXdaZnl4dURmOFEwYllJTC1xZER2X2k2cFNYRGV2bHIxSlUyTVdIVGdpNU9aZnFzTW5JWkNkWVBRZjQyMVpfSXlSQzJBa2xDQlFMZmdtQXlfSE1nbFpHUUJZNTRPMGtvbkxzd2t3ZTNQbl9OQXZsMm54VnNMQ3oxMUU3a01GWGMyS25yUFlTM29HVkZSdGd3?oc=5",
-   "date": "2026-09-30T12:26:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
