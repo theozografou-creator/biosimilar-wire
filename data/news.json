@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-29T17:46:33.030767+00:00",
+ "updated": "2026-11-30T00:08:01.915766+00:00",
  "ai": false,
  "feeds": [
   {
    "name": "Fierce Biotech",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 25,
+   "error": ""
   },
   {
    "name": "Fierce Pharma",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 25,
+   "error": ""
   },
   {
    "name": "Endpoints News",
@@ -35,23 +35,43 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
    "name": "Center for Biosimilars",
-   "ok": true,
-   "count": 8,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: biosimilar",
    "ok": true,
-   "count": 54,
+   "count": 60,
    "error": ""
   }
  ],
  "items": [
+  {
+   "id": "dca501d8c82a",
+   "source": "Fierce Pharma",
+   "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
+   "link": "https://www.fiercepharma.com/marketing/flu-season-full-swing-vaccine-makers-gsk-csl-sequiris-and-sanofi-take-shot-boosting-us",
+   "date": "2026-11-30T00:08:01.915766+00:00",
+   "snippet": "Flu season is here, bringing with it vaccine messaging pushes from Sanofi, GSK and CSL Sequiris as the world's major flu vaccine makers look to increase vaccine uptake from historically low levels in the U.S.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b61cef5521c6",
+   "source": "Google News: biosimilar",
+   "title": "Mansoor Ahmed Khan: Real-World Evidence on Biosimilar Trastuzumab in Early-Stage HER2+ Breast Cancer - Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xa2RnTlgtYV8zVEdSUFNJX0FQQWFSYVc0bXdROTZjY05sUU5aaVo3T29FQzgyYzVEZE1fUEJYZ3Voam85SWV6XzFoQkFPT1VDVDZxZlZSN2EtRFJaWnUxNEtsV1V6SGgwZ3BQTWxjWU5kMjQ1UVZLRA?oc=5",
+   "date": "2026-11-29T19:22:07+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "5ad570371a01",
    "source": "Google News: biosimilar",
@@ -4707,6 +4727,16 @@
    "watch": [
     "Biocon"
    ]
+  },
+  {
+   "id": "fb41e246ceaf",
+   "source": "GaBI Online",
+   "title": "FDA approves Zimrixby (rituximab) and Garzulys (insulin aspart) biosimilars - Generics and Biosimilars Initiative",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEZYU05vSkJlR1B6d3ZzVHZhekVmUldkeXo4Ty1jQ1J2Y0JMYTRFXzVJU3ZWS1ZzZUc3TlRoaTRUODBCRXZ0NThENGRTQVJNVlZDc193QnRjd0ltZ0NOTmJVS2lXMTVyT0dCaXRzTE5YSXBQY1RLOGFfelY5WHBmajJPbUk4Y3FDdkFWMzJuclB3amgwYkk2ZFV5Y0pqODFacndoQkI3MHk1QVhIZF95ZA?oc=5",
+   "date": "2026-11-17T01:37:25+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "a688ad6a7984",
@@ -25685,76 +25715,6 @@
    "date": "2026-10-01T03:36:37+00:00",
    "snippet": "",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7e4234c10cdd",
-   "source": "Google News: biosimilar",
-   "title": "Denosumab Biosimilar Approved For Existing Oncology Indications - Targeted Oncology",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblRjN2dpSFNIejBjOS1JclNtU3NISkNwS3p0UjZZOFB5aVd6aXdPZnBrMnl0ZDB0c1hJQjE1MVh5T1hjTmFqb0x3WE16R2t2VzFoOXhnSXZKa2dkY0N5djdjSFA5bklOZ083eXFrU0RkS1hvX0lIN3FFeVRiNDBJMEZrSC1aUWVGMHhNZFcyWWVNM0VQ?oc=5",
-   "date": "2026-09-30T23:53:05+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "904a0b9406fa",
-   "source": "Google News: biosimilar",
-   "title": "The BioPharm Brief: Pills, Skin, and Biosimilars - BioPharm International",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTEY5WnVFTDQ1V1FzS2RUOXpkbDRJeVFSVl9sUW1jeHgzelZtLU84bzR6YTEtczlnbFExa3dXTTBiZzVZbERwaTBENFlDVzZFMHNLS05KbWQxMThTRnZBcmtVVW1YbmlSQmV5Qk1tOF93MnZvQm5MVUZVM2FtMWNoR3NzeTM2cjZDakxGeUc1REpPQQ?oc=5",
-   "date": "2026-09-30T22:42:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "539a1f66c4b1",
-   "source": "Google News: biosimilar",
-   "title": "FDA Approves Byooviz, First Biosimilar to Treat Macular Edema and Other Eye Conditions - HCPLive",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUc4RFVsODZOT2ViR2R2YUxXemc0U2dnUnVtTG1aS05fUmQyNXFZR0h1SHZqTW5FMWJEejZxMGdFRGpPREU3amRyd3RqRkhCcEx5ZVVfT3RUQnFMOXV5UV9UZEZpSDQ1bHRUempuWHRfaGlXa2Qyb0dCVmZlcXRjckZJdjNWX2dzTkMzZFdBVFJpZVBZTEZTSW56aDZEa2tyRUVRRlc0eXZDYzdsRHhCb3lCM0o?oc=5",
-   "date": "2026-09-30T22:27:40+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "27a922c53a69",
-   "source": "Endpoints News",
-   "title": "CMS finalizes GLOBE Medicare demo, but savings trail projections",
-   "link": "https://endpoints.news/cms-finalizes-globe-medicare-demo-but-savings-trail-projections/",
-   "date": "2026-09-30T22:01:26+00:00",
-   "snippet": "The Centers for Medicare & Medicaid Services finalized a demonstration program aimed at lowering the prices of drugs in Medicare, but with significantly lower expected savings than previously projected. The",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a2787799c354",
-   "source": "Google News: biosimilar",
-   "title": "Aeon Biopharma, Inc. Receives Fda Type 2B Meeting Feedback Clarifying Biosimilar Development Plan for Abp-450 - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeHUxaXlnUEtoczBhZ0JfWVc4ZlRFQ3BrVUVMb2FPWnhMNVE5UXhKa2wzSUtNZ3pDTnpUdlVUbUkzNFVHWEZRSVc3MUhiQlBKVzhIb1B3UjFPUURDU2pfZzFjTDlUZmtnR05YbDRZNXhFR28yLVdvWnNsUnd3X3Npam1WM0luWjR0bXBDbVlUbEVpdUlIMF85UXYwb3hTQ3Awb2lCQzdRcThtRVA2X2h1M1RaX0JDbC04MDZIZjQwZ0twSVFNMGtXMUUwOXQtWmlGXzJPQ3ZMT2NsT1RQOG1oekhNTHR0Zw?oc=5",
-   "date": "2026-09-30T20:52:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6efe61849c5f",
-   "source": "Google News: biosimilar",
-   "title": "Navigating A Key Inflection Point In Biosimilar Sector M&A - Law360",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEUxTW9nWFRZbU1Hel9PeUo2dmFraEdNQ1BhWW9vQS15TDI4TGVSeEg5NExxRTJtMXBMNWpPSE9TSU1SRGtxMS1Xa3g5eEthd0JhT3FCYUVnQ2xSTHMxR3c1YTJXTm0tTmtPVXltb1BfcWhHWGFISHlTUnBaTlRaRFJKUjFPRVR4SGZrbGRjUUxnejYtVDB1OUxuVFpleHp3bXZLVDNqek1zTC1KbE5ZQlpOQ3V4QUwxV1hj0gFyQVVfeXFMTml4NkdlbkloUGRsOGlXbXJ6Qi1EVnRnS1pKNzlkcmM3VWl0aGpKXzZXVzVYZlJLTnZaSXZDVUUwT2JISy1CdlZ6ZDZBdjJsSTZjZVQ5ajFBaWJlbGpGcmJEbnZSYjNnUGVUZXBpRUt1TWdn?oc=5",
-   "date": "2026-09-30T19:31:09+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "a549d114ab76",
-   "source": "Endpoints News",
-   "title": "Patient death raises liver questions ahead of Bristol Myers readout",
-   "link": "https://endpoints.news/patient-death-raises-liver-questions-ahead-of-bristol-myers-readout/",
-   "date": "2026-09-30T18:41:34+00:00",
-   "snippet": "A patient’s death is raising safety questions ahead of an upcoming readout for Bristol Myers Squibb’s lung disease candidate. Bristol Myers disclosed one case of fatal liver injury in a May amendment to a",
-   "biosimilar": false,
    "watch": []
   }
  ]
