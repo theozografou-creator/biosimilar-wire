@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:08:01.915766+00:00",
+ "updated": "2026-11-30T08:12:35.342007+00:00",
  "ai": false,
  "feeds": [
   {
@@ -40,9 +40,9 @@
   },
   {
    "name": "Center for Biosimilars",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8,
+   "error": ""
   },
   {
    "name": "Google News: biosimilar",
@@ -52,6 +52,40 @@
   }
  ],
  "items": [
+  {
+   "id": "d26e2b23810f",
+   "source": "Fierce Biotech",
+   "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
+   "link": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
+   "date": "2026-11-30T08:12:35.342007+00:00",
+   "snippet": "A new £20 million ($26.1 million) Cambridge, England hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "a0894090af3c",
+   "source": "Google News: biosimilar",
+   "title": "Formycon and Cristália Partner on Keytruda® Biosimilar Candidate FYB206 for Brazil and Latin America - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWUV6dlpmcVg5RC1uZldpQjVQNk5ROUd3ZE1FbUpxTExEcm0yaFFTSHdDcEJfS1U3TjJHQkxfcGpJRlY0VDVQbHdzU1lIY1pKX0kzcmItcWNLMFdRWnd5eWFwLW9tR21PUGYzOUhwLWUwVml3QmVvaTU3Qkk4N3dCMmdSczh0c0VUa3hfSkJHdmFuUmNveHdkWmZqZUw0V0MyZk9BRE9YS1NkU1BCMDhYUTFLYVFEYnpuWXRFd1BoNU9vWkxNUlFCMVc1Zi1NOHRRdVpxRHctR2NEdXRKVjRJNEpWY01PUjR6?oc=5",
+   "date": "2026-11-30T05:30:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "9f12ff0a4f34",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion looks to China to diversify beyond biosimilars - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CWXZqOV9HVGt3ZmNMQk9EeElTcTRZMXVISXBjZkh2b0R5VThSSEpaU1hNamd6Z3RzSG5QOC1YaW04U3ZZQVFpU09NQThRUU5aRVRLelBITmlteDN6RkQ3bWQxSW1LUDFVWU45dXln0gFyQVVfeXFMUEdacmk0Vzk2MlVOVUttMmpfMXVZbk1sakZZazBXSnhhV1V2bDNxYUhhaXRyQkc1NHNIYnl0ZE90SG5kckJ0d0tDVy1qdkU2UDd3NFF0ODQ0d1c0X3Q1b0NSNjlieTQ4LVR1NklNb3R3bTlR?oc=5",
+   "date": "2026-11-30T01:51:47+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
   {
    "id": "dca501d8c82a",
    "source": "Fierce Pharma",
@@ -239,6 +273,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "78f8b5178f0f",
+   "source": "Google News: biosimilar",
+   "title": "Biocon’s Biosimilar Pertuzumab Hertuzo Receives ANVISA Approval in Brazil for HER2-Positive Breast Cancer - Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekV6T1VNWFlQbkVxNEI0YVA4VXBhTXhEMEEteFdmblkzUjVUa254a01ZcEhIZTdRbFlLOGxqazFLbEJNTXZIc0tSTEZvUHByU2w4b0JZS29RTDRYSGJ5ZXFrcnF1THVDNjM3bXE5M1RBWWoxUllROGFpY3VhLUcyQ0pVdWFVdGtXc0xQM0lGUUZsaGJveTAyRlhZc05Ib1JnWndneHpuVnVFRkhlQ0E?oc=5",
+   "date": "2026-11-27T13:11:38+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
   },
   {
    "id": "93f3a0923494",
@@ -25664,58 +25710,6 @@
    "watch": [
     "Teva"
    ]
-  },
-  {
-   "id": "64bbe161d3f1",
-   "source": "Endpoints News",
-   "title": "#EASD26: Boehringer's weight loss candidate trails rivals in diabetes and obesity",
-   "link": "https://endpoints.news/easd26-boehringer-weight-loss-candidate-trails-rivals-in-diabetes-and-obesity/",
-   "date": "2026-10-01T07:30:26+00:00",
-   "snippet": "MILAN — Boehringer Ingelheim’s lead obesity candidate prompted weight loss of up to 9.8% in a late-stage trial in patients with both obesity and type 2 diabetes, according to data presented Thursday. The result trailed other ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "808b32091372",
-   "source": "Google News: biosimilar",
-   "title": "AMRX: Biosimilars And New Launches Still Anchor The Upside Case - Simply Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNRlZLNTJhTWM4eF9oOW9zVjk1ZWgxOWt3SFlFNWVORDQydWZRclVBMmdGTHRuV1NweEMwOEhrWjRYR2hKSlA4THhMbFc1ZG5xVERsb0FDV182NUtCdzZWTXNaaDcyS213MlZqTy1scUZ3UzFiSkw4Q2JnLVhVZFVudmcxYk01VHJUd0FaVUdNMXBpeWl0cTZZbkE0azhsWmxwX05xUEhlclhyaGpDaXhia2dobUR0aFRCY1RQTG54MWE4WV9fX3NWTmpHcmlORjdSYWhiWnJnSlExSGU5NFJidG9taGRRNjRDYV9hQWZuaFFfTUJBV2kxa1JnMThNekhJTlJuSzZac0YtX3V2cmdEYm42RWVtSXNoZXFhM3pKVk5IUFRhX21yVW1IcGtpQ2pGYVhJQk4wRXNrTV9vQ3ZvSWw2OG5VVE9sZVJVcU85eU10THdpamZHdnQ3eFJuZmY5aFcyQXV6TXBKOHVPNnR3U0c5TVBGdw?oc=5",
-   "date": "2026-10-01T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "33d889e5a395",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Secures Successive New Biosimilar Contracts in Northern Europe - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11N3ZueDFCdktPWGRKWkFEUmhJYjJFRFBNSXp0bzgtMVBtWHBHWEJVRW5JT1dybWRlTVo4bFVJanJSY2xzVGR2VEdoaG9meUJjRnBtV0VwY0RJTVNzVU9MVmk0dk9XU2ZnS2dWQW5OaTFoaVlEN3c?oc=5",
-   "date": "2026-10-01T06:55:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "d3bc96d56bae",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius acquires remaining 45% of mAbxience for up to €750 million, taking full ownership of its biosimilars platform - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQU1JoMTY3QWJuSlBTd05SWTFyQllERVg3ekpjVjV2V1gtOTNGNU1Va1JjRmhMVnNSbG9xQjY0YUxQbjRYVERKWVJ3Uk0zVEZUYUdIMWs3UURNSG5QVF9iRFpEdXR0Nk5xaElFLWpwNVUzSVBtdFY2alUyNzctMkdwMzl3czVsNF9GN1dvOEtNRWZGN1Y2VmZMUHNlNGZkbVVhVkxteG1tNUd6eExOeEpSWTI4b2JvSVV2SnNuajEzRVpQQ1g2TXRBZFhiWllRNFFOVFh1VUo0dzVacDBWbTdoRlROeE40NzJaLWotZEdaTU9xM0h5dVlwcFFfZDUxZVE?oc=5",
-   "date": "2026-10-01T05:46:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "54d4f0de0236",
-   "source": "Google News: biosimilar",
-   "title": "OPM Biosciences expands OPM-CHO platform for biosimilar development and manufacturing - Select Science",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdUhnVklNbkV5eVI4d0ZzODk4a3B6QldyRUs3S3hUMnYwcWhEQS1ycU42NlNSU2RYQ2xMdjRHZzJJUmlmdGRFWEdYLURFRVNOZ3FCY3V1eTVuNDdfbHdYZjM5QlNJc2EwYUVNRmk3MTJrRTAzdXhOTGRUcmlOOXpQQ2IwU2Y3QXQ4VExDRldGY0NSZl9hWU1tSl9peVdWblVZVTdnX1REbnRpbzhabHYwTW5IRFZTU09EM1ZJNEliemRaUDRN?oc=5",
-   "date": "2026-10-01T03:36:37+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
