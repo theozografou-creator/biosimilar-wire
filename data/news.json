@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-02T15:05:23.051757+00:00",
+ "updated": "2026-12-03T17:16:06.183847+00:00",
  "ai": false,
  "feeds": [
   {
    "name": "Fierce Biotech",
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Fierce Pharma",
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Endpoints News",
@@ -35,23 +35,375 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
    "name": "Google News: biosimilar",
    "ok": true,
-   "count": 57,
+   "count": 60,
    "error": ""
   }
  ],
  "items": [
+  {
+   "id": "2fd704861993",
+   "source": "Endpoints News",
+   "title": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+   "link": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
+   "date": "2026-12-03T16:16:44+00:00",
+   "snippet": "Plus news about Ardelyx, MaaT Pharma, Fairmount Funds and Crescent Biopharma. GSK starts Phase 3 cardiovascular events trial for Shingrix: The UK drugmaker plans to enroll over 16,000 people across more than 25 countries for ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d3cd02b1b00e",
+   "source": "BioPharma Dive",
+   "title": "Arrowhead details updated data for RNAi obesity drug",
+   "link": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+   "date": "2026-12-03T16:16:00+00:00",
+   "snippet": "The company is looking to grab a slice of the booming market for obesity and diabetes drugs by targeting patients seeking higher quality weight loss.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "3c5b6dc482d4",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilar Pact, Clinical AI Ranking, Trials: The Week in Health - Mexico Business News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaU9EM0V1MDczQmF2dWJRNXozWXZ3cWpZZG5lcGluS1RhV3luSDl1UWgzSE9vQTYyWl9oM3IwbGVSR0VzRHVtaU9wXzNCTDdnMjNscVdmYUZ0R0UyMkhrNHlzYTgwZmh3ZjgtTkUwRXJUcWxkQ3Vabnd5VWlQeDROck1FT092dVZMU3hUeXQtMXpucmxlbUNvMlpn?oc=5",
+   "date": "2026-12-03T16:14:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "1e267999bc91",
+   "source": "BioPharma Dive",
+   "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+   "link": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+   "date": "2026-12-03T15:57:00+00:00",
+   "snippet": "The drug, known as litifilimab, missed in \"systemic lupus erythematosus\" but looked effective against the \"cutaneous\" form of the disease, which analysts still see as a sizable market.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "11952235e164",
+   "source": "Google News: biosimilar",
+   "title": "Few veterans returned to Humira after VA switch to biosimilar Hadlima - Managed Healthcare Executive",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnd2OHRrTFRrSG1lMmtLcWZpWFRwTjZFb2x4NVdhbURIemdOWlF2dUxpTmh3UUk1cEtDQzJFUmhVNER4dnpubTFPWldITnZrS2FVNUNuclQ4Q21mbVNndG43cUprbWNndDRZQXJ2aWlCdTRjcUFZQ01sSWRBMFR4Z045YnFabFBGd2x2QlFDbDdGWFZNZ21ydUkxV0Z2RFBONFRlUk5KaGdwVDhoUHIzME92MmE?oc=5",
+   "date": "2026-12-03T15:43:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "7ff3025bb3d7",
+   "source": "BioPharma Dive",
+   "title": "5 pharma policy fights to watch in the next Congress",
+   "link": "https://www.biopharmadive.com/news/5-pharma-policy-fights-to-watch-in-the-next-congress/876256/",
+   "date": "2026-12-03T15:39:00+00:00",
+   "snippet": "Drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here’s what’s ahead for the new majority’s legislative efforts.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "07b06cab12cd",
+   "source": "Endpoints News",
+   "title": "What NYC’s healthcare pros are talking about",
+   "link": "https://endpoints.news/what-nycs-healthcare-pros-are-talking-about/",
+   "date": "2026-12-03T15:21:52+00:00",
+   "snippet": "Yesterday, I stopped by the annual Forbes Healthcare Summit in NYC, to find out what’s on people’s minds across health systems and health tech startups. Here are a few things that stood out to me ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "31ff5f49d4b8",
+   "source": "Google News: biosimilar",
+   "title": "Payer-Driven Adalimumab Biosimilar Switches Cut Patients' Copay Aid - AJMC",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUVSS1V5VDZJREdJcFItZkY3Y0tDWldaWVZKMUotRjdaMi1fNVE5V3QxaHhSTzVYeEt3dXZpa1dTU21KdndaT1pUNkdHQ21LRkVObkJoeTY2NzVFRkltX21ycFpFV09UbGNBaE5iUFJHTWFIUnJhUXFQNmZiaFQzX2RnSDdERk5HZVRlVG94Qk9MQWcwZVEw?oc=5",
+   "date": "2026-12-03T15:01:57+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "421feb0cbafd",
+   "source": "Endpoints News",
+   "title": "Shanghai's JeYou, partner to GSK's RAPT, raises $255M for 40-drug pipeline",
+   "link": "https://endpoints.news/shanghais-jeyou-partner-to-gsks-rapt-raises-255m-for-40-drug-pipeline/",
+   "date": "2026-12-03T14:53:27+00:00",
+   "snippet": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "af59b9cbc959",
+   "source": "Endpoints News",
+   "title": "Four burning questions after Summit's positive global study",
+   "link": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
+   "date": "2026-12-03T14:15:01+00:00",
+   "snippet": "Summit Therapeutics is one step closer to finding out whether its much-ballyhooed experimental cancer drug will live up to all the hype. The biotech achieved a positive Phase 3 readout for ivonescimab ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "39d7b242571b",
+   "source": "Endpoints News",
+   "title": "Resolvd raises $7M to fix hospital supply chains with AI",
+   "link": "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
+   "date": "2026-12-03T13:00:06+00:00",
+   "snippet": "Plenty of hospitals are investing in AI tools that can help them drive more revenue. The next step, according to Ananth Manivannan, is to use the technology to tackle their costs. ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "5e9601a85116",
+   "source": "Endpoints News",
+   "title": "J&J, WuXi AppTec expand US presence as Bayer, WuXi Biologics grow in China",
+   "link": "https://endpoints.news/jj-wuxi-apptec-expand-us-presence-as-bayer-wuxi-biologics-grow-in-china/",
+   "date": "2026-12-03T12:52:43+00:00",
+   "snippet": "J&J's $850M commitment: The drugmaker said it plans to spend nearly $750 million across three facilities in Puerto Rico and more than $100 million on expanding its electrophysiology R&D capabilities in ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "c29b1cdb746d",
+   "source": "Google News: biosimilar",
+   "title": "Sandoz launches retinal biosimilar in the US with private-label deal - Scientist Live",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNVBPQ0s1OWQ2a0JMSWhlXzkxb1dmcWFfS0dSSkFHelpPellwdXpRemFzcnJVWExTbjJHVWVjVUkzX3ktMWUyQzNXLUlxeW1jYk84cU5MQ25uYUdCOGFMbXNMQnNkMWdRdGdBZ2NZV0hEQWk3YjdDdkdNdnZYZzdTS0VZUHB1ZktiUnRhOV94ZUUzOVVyS0RiYTludGpuX1Jt?oc=5",
+   "date": "2026-12-03T12:28:32+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
+  },
+  {
+   "id": "4828a7451de3",
+   "source": "Endpoints News",
+   "title": "Flagship's Pioneering Medicines enters clinic with Rhythm-like obesity drug",
+   "link": "https://endpoints.news/flagships-pioneering-medicines-enters-clinic-with-rhythm-like-obesity-drug/",
+   "date": "2026-12-03T12:00:14+00:00",
+   "snippet": "Flagship Pioneering's internal drug development team is finally entering the clinic, about seven years after the biotech incubator set up Pioneering Medicines. And the group is going into what has become one ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "528396efc992",
+   "source": "Endpoints News",
+   "title": "Biogen reports two Phase 3 failures in systemic lupus, success in skin-targeting lupus",
+   "link": "https://endpoints.news/biogen-reports-two-phase-3-failures-in-systemic-lupus-success-in-skin-targeting-lupus/",
+   "date": "2026-12-03T11:55:17+00:00",
+   "snippet": "Biogen’s experimental lupus drug litifilimab failed a pair of Phase 3 studies in a systemic version of the disease, the company said Thursday. But the therapy succeeded in a separate Phase 3 trial for lupus ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d67dde7f17a9",
+   "source": "Google News: biosimilar",
+   "title": "‘It’s A Race For Scale And A Race For Breadth’ – Fresenius Kabi’s Pak On Building A ‘Bio-Powerhouse’ - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVzd6a3ZXaUtqNGFELURqQVJ5R193MENYLW8tcEYxUVRFbTJEc18yOXV5OTY3bjRYUmNHSEpkLWRreXZTYlp6bTc5UUVnRVBVel80MURXbS0tcXBsb2g5ZmoyNzlWV21xenBwcnd1b1BPZWtEQXFYNE9TbkgwSVZsaVJ1NTVROVNFLUZFSmpFMkNuMlU2ZVpxX2NFT0U4NS11bHZkaHQ0T3lPNF9BdzhIQkMzMHVMbk5mLW52Umd2SkljM2RLMHI5YmdNM25qTTdoUGlMZ0treDlaMERHY094Q2hIN3RMX2FtaFp1dWVMY2ZwWHhiYTNqOHRwX0FMVEpod1ZEQjJGVzdQZkJqdC1TSFROWjM3M1JoSkE?oc=5",
+   "date": "2026-12-03T11:46:35+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Fresenius Kabi"
+   ]
+  },
+  {
+   "id": "d42ea0e72558",
+   "source": "Endpoints News",
+   "title": "Blackbird Health raises $32M Series B for pediatric mental health",
+   "link": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
+   "date": "2026-12-03T11:00:31+00:00",
+   "snippet": "Pediatric mental health startup Blackbird Health has raised new funding, Endpoints News learned exclusively. Blackbird treats a range of mental health and neurodevelopmental conditions both virtually and in person for children ages 2 through young ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "ed32a0c8fc45",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilars Can Significantly Reshape Economics of Advanced Care in Oncology & Immunology Areas - www.lupin.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM1JMLTRqeWRNdzhfMHlEN002aFo5eURFd3Ffb0Q1dGNSb0dxS0g0RWZaWmNTZXdjVEFlWExpYkxmSHo3NWNObTZrTTU3enhkX1pmSWpCN1gzMXJfZnA4M3FodjVXMm9SWFI3elRTSzFraV9iZGxwZVdVbXNPd3h3MVd6ak5DVWZWSktxOFJOaThNV0YweVo4cW9kYjFtdWtfOVNyRnR5c0FTcEtmbDNWREFoeHJlX0hiQ3BxTy03aGF6V2RMNlVneEpMcVY5ODZvLWo5TQ?oc=5",
+   "date": "2026-12-03T09:19:04+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "ab8e1e6c5519",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Expands U.S. Biosimilar Footprint as Truxima Holds Rituximab Lead - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90SFpWTmlMTkZ4cDBzX0E3WDNaaUJtTFlOMjRyQ2xXY19OSGlQUG5sRGpzR2czbHRES2dwY2Y5ZDhXOG5xT1BUTFY1WV9vVWlJaFBWazJBYS1qX0xUeF92WVFjRXJ1SXFnLUJCTGZCRFpnZWtC?oc=5",
+   "date": "2026-12-03T01:46:31+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "5931eb410979",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion’s blood cancer drug Truxima holds US lead as newer biosimilars gain ground - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BQjc3ZTBTTFdrLWU1Uk80Q3I2TjBKa29Yb01DNnFXOFBsSk9VLW1VcEluaVNONmhJYjFLZVRqSWxnelVLOTJBOW1jWUZOUlFqLXkwZ3hraVNuTjlrazJlSTEzek5TNE1nQ0w3NDRn0gFyQVVfeXFMT3ZZQVNwZVRaZE5oWERFbjJoM3EwbUdlbWJiR3V6cHI5N2tpWE1DYlN2QVpmX1E0ZkY4WkdlUWJZTlFMTU1VWG5ZQzZjMndxdjJWWElXdUVseHBRQng5OW8wbG94UnJGa3pLa2ZZOXdIdWxR?oc=5",
+   "date": "2026-12-03T00:51:03+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "d5228f78ccc0",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilar Contract Manufacturing Market Expected to Nearly Triple by 2035, Growing at 10.5% CAGR - Market.us Media",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vbzBCLTZCZ1F5bE5kLWRmODJOeTRDN1NfdmlhRGVPOGY2eEhtZTBhYWdkQ3F3NlUtQnJsRmJzSEdjZzQ2M1ZseFBEYzBieUV6WFgwQUZNTUplbm1MYk43TkpXeHdnbDg3bVFXQW42ZHA2TnNENWVFYzV3?oc=5",
+   "date": "2026-12-03T00:48:14+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "239d54868bea",
+   "source": "Google News: biosimilar",
+   "title": "Hyundai Motor Securities Keeps Celltrion Target Price at 300,000 Won, Citing Vertical Integration's Biosimilar Price Edge - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RFozdjQyWXgtVTVJbU1oeFAwRTlGQTVMS29XUkFjbjNxRGczWkpHNkpYMHp0Skd4NTVFTU4wU2lHWEtGTU5OR2ZhQlBCeDNyQ0tEYllrdzNwS2JQd19PU0dYSHRzaDNMaEVvTno0OWVnV0RpbXc?oc=5",
+   "date": "2026-12-03T00:36:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "328ce2a27af9",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Expands U.S. Biosimilar Presence as Key Products Gain Market Share - Korea IT Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TS1lWbFczSGl6eHk2V2pxMDNoWklCdnhyaWpmOHVPWHNjc011MDgwMTM5WUpzZDctNV9nSVZlNEtIWkxWanl3SUJxSFVneUppTlpyTTlKd2g3ck1vVkRWNmFha1Q5b1A5VTNwTE5wdWM?oc=5",
+   "date": "2026-12-03T00:31:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "47dfec143f9e",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Targets Biosimilar Market Set to Grow Fivefold - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS1Nfc1hISHJPNjM0THdnSlZEOW5HbHBBM2xpZldHWjY1a25DTExXVERMQ1RmSlZEdlE0Z3hLOEpyVldpMGpBd1hxYTFHeWxyVXZObk1CTkF3RTl2SFhpSDJzX3ZRQTVDVkJTTjlmdGFzdjB3OXluUjE3ZFduNDBDS3FnQWk5US1yYXdKMjlHOGFkbXo3bktJa1ZkUnNXZnlo?oc=5",
+   "date": "2026-12-03T00:09:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "d43f4e467869",
+   "source": "Google News: biosimilar",
+   "title": "HYUNDAI MOTOR SECURITIES: “Celltrion to Generate 5.163 Trillion Won in Biosimilar Sales, Led by OMLYCLO” - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XdlQ3Rkx6R0hOU1FId1NlckVCQ0dsRWs5ZjVhbnNSX1pRTjJZcVE3S2puM1dFN3JZUlgtZGY3ZGRXZmNOUWVNRnQyZ2ZLZ2c?oc=5",
+   "date": "2026-12-02T23:46:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "72f79dcaeb48",
+   "source": "Google News: biosimilar",
+   "title": "Hyundai Motor Securities sees Celltrion benefiting from biosimilar market growth - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTjlvZWFTQ3lvNmw4NlF2TUhWamJPdWJ3a3VibzZLQW1JbldwVUhtVWdJRXY5QzFUU0I1aXhVWFdlMXBRbHE4R05PTXZaQi0zY2ctb21uaHJpZ2JqS0c0LU9kMTdnbjdOWk83US1LYVltSDdDZjR0Y0xWRmdNbXNBQtIBlAFBVV95cUxPcENsRmxIejJLVWhnazMtZDVfUXVEcWNxT3MyMURobGZWZUZuTDA4RG9rSTdQRWs3NmJZZkZYaVNrNGkyUE9YT1Z6U3JZNDhnUDFnXzhQbzBFSmpQeEpzVmR0bnF3OW4wWU9RdWVmQTNOVnZrTV9BRGljcWJoYmFMUnhhS3k2S0NOcjNSTHdHMDVHaFZP?oc=5",
+   "date": "2026-12-02T23:39:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "f930376a5731",
+   "source": "Google News: biosimilar",
+   "title": "Generic Firms Say GAIN Cannot Reach Voquezna, While Innovators Defend US FDA Exclusivity Policy - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQmxOSzAyNXFrY194TGFDQnlKbGFMOEdEZU5ETjBJOWo0YkhHZFhTQUFMeXVPOFB4eURXTDNMNVNXLTAyZFcwMWI5SE5CMzdmMnJpUGE4R09zdlZMd2R1WGtEYXZiNU9RWW9ENW9ONVU5eTV3dWNReFRVVkljS0VvcUJWZTFMeXE0ZHFmZ1JwdFZWTjJ0WWZCYXBsOUJqVzNCS2phZl85c3o0M0lrbGRIY084R1dqMFJhLTBrb2E1S2gwd0c0VE9Zdnh0Nl84U19GN3NlT1AtMnBYZnI3R0twQkY5S3J5SW5lYXdkeXBGb2xZa1RZNWdVUXRuaEhmclFuUnlVeDljMm5CTXl4QTZhekJ1aXpUX0tLU1NUZVV0WGJIc00?oc=5",
+   "date": "2026-12-02T22:32:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f3ffebceb3a8",
+   "source": "Big Molecule Watch",
+   "title": "FDA Approves Biocon’s PEBRILZO (pertuzumab-qcay), a Biosimilar to Genentech’s PERJETA",
+   "link": "https://www.bigmoleculewatch.com/2026/12/02/fda-approves-biocons-pebrilzo-pertuzumab-qcay-a-biosimilar-to-genentechs-perjeta/",
+   "date": "2026-12-02T18:59:17+00:00",
+   "snippet": "On November 16, 2026, Biocon Limited (“Biocon”) announced that the FDA had approved PEBRILZO™ (pertuzumab-qcay), a biosimilar to Genentech’s PERJETA® (pertuzumab). Pertuzumab is a HER2/neu receptor antagonist administered by intravenous infusion in combination with trastuzumab ...",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
+   "id": "a8acbd615c4e",
+   "source": "Google News: biosimilar",
+   "title": "J&J unit wins preliminary injunction blocking Alvotech’s Simponi biosimilar - Life Sciences IP Review",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUGRFSGRkbDV3aWV6blI2a25EVXBTSUt5akZjLWN0UElYOFdqUmRjT2lqdk5hYVRsWlQ4WWtQal9YeHkwS0JxYWtBOEFxZF9yZkhpUXJuTFQ0aFBPTmMyMEFOUFJpWWtNX19DWGYtYng1djEtQlpPZUhrcVdpbUpXRjR1UUJRa0poaUxMSEJOb19zSkJQREwxTkYtbklxWmRvR2U4T2tlWVk1bjhmSzlrWXpKNmlSWk1pX0FUR3lR?oc=5",
+   "date": "2026-12-02T18:31:30+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "72f91096b72a",
+   "source": "Endpoints News",
+   "title": "How Luke Miels is driving dealmaking at GSK",
+   "link": "https://endpoints.news/how-luke-miels-is-driving-dealmaking-at-gsk/",
+   "date": "2026-12-02T17:01:21+00:00",
+   "snippet": "GSK expects to be at least as active in dealmaking next year as it has been in 2026, its business development chief said. That's been driven in large part by CEO Luke Miels, who took ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "28032b3b727b",
+   "source": "Endpoints News",
+   "title": "BBOT's stock sinks on KRAS info; Boehringer, Gates Ventures lead new consortium",
+   "link": "https://endpoints.news/bbots-stock-sinks-on-kras-info-boehringer-gates-ventures-lead-new-consortium/",
+   "date": "2026-12-02T16:37:35+00:00",
+   "snippet": "Plus news about Premji Invest, Gilead, Genesis Molecular AI and Novo. BBOT’s RAS data: Analysts and investors weren't impressed with the early data BridgeBio Oncology Therapeutics provided Monday about its oral ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "5fbc2da1545d",
+   "source": "Google News: biosimilar",
+   "title": "AMRX: Injectables, women's health and biosimilars underpin a multi-year growth pipeline - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUWJaVEJab2JtZEszd3VBb2dLU1dKdDdpME15NlBSaDhjVHdXYUxpTXVSY3h6X3lXUmwzSkx0cWdOYUljQ21VQmF6UVFuREZraFEzV0pweTNtSENWemZJZERpLVNEVkEwX3JPemJpSFJWRVI1TXQ2UkpkTDFQWXFWU1NCOVFRU0Z5dWlJaGJadmdJNm9SS2RWQU54T2Y1V3lZTS1ZZlZIUFRGZGQ5N1hONjFRVVY3SWRXVi1WQzlOaGJOMmt0VDF0YzlQMnRKR1lfVTl0YWs3WGZXYVlZdy1EVlBkbmhzR2M5NTRKUW12MXhfbTd1d0ZKZGNkQjdfOTUtV2c?oc=5",
+   "date": "2026-12-02T16:20:12+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "a88da15d3313",
+   "source": "BioPharma Dive",
+   "title": "Argenx, with new data, unlocks a second major drug franchise",
+   "link": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+   "date": "2026-12-02T15:42:00+00:00",
+   "snippet": "Phase 3 findings surpassed Wall Street’s expectations and indicated Argenx’s therapy, empasiprubart, could become a new treatment standard for a rare, muscle-weakening condition.",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "3f6a61561dbb",
    "source": "Fierce Biotech",
@@ -190,6 +542,16 @@
    "date": "2026-12-02T14:00:31+00:00",
    "snippet": "This summer, Fidji Simo’s tech career took a backseat to her illness. Diagnosed in 2019 with POTS, or postural orthostatic tachycardia syndrome, Simo was able to balance her illness with high-pressure jobs for a time ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "e981e7f6353d",
+   "source": "Google News: biosimilar",
+   "title": "AMGN Stock Jumps 38% in 6 Months: Time to Buy or Book Profits? - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlpIamZkQTA0a3M4Ul9Ga2l5dnpMYUI2T3V4cWpMS0FqZmJST2UxT2N6UEFGMEhRblJUWm1KTmlyU3F1Tm5JQk1UWnZSTV9WMnJ5bGFEQ05sRkVTYTZscE5OUkpsOGlUTWk0OTliRGxhUjlfRlJQTjlvV0FadFYtOHhPNFBuVnVmeTFpUFIycW9iUzB0QTB4NXdWTHpwWXQyazl6SGRuT2g0cFFHenZla1RuVUExQQ?oc=5",
+   "date": "2026-12-02T13:38:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -1392,6 +1754,18 @@
    "biosimilar": true,
    "watch": [
     "Biocon"
+   ]
+  },
+  {
+   "id": "a67cefc5b165",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion looks to China to diversify beyond biosimilars - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWnJpNFc5NjJVTlVLbTJqXzF1WW5NbGpGWWswV0p4YVdVdmwzcWFIYWl0ckJHNTRzSGJ5dGRPdEhuZHJCdHdLQ1ctanZFNlA3dzRRdDg0NHdXNF90NW9DUjY5Ynk0OC1UdTZJTW90d205UdIBckFVX3lxTFBHWnJpNFc5NjJVTlVLbTJqXzF1WW5NbGpGWWswV0p4YVdVdmwzcWFIYWl0ckJHNTRzSGJ5dGRPdEhuZHJCdHdLQ1ctanZFNlA3dzRRdDg0NHdXNF90NW9DUjY5Ynk0OC1UdTZJTW90d205UQ?oc=5",
+   "date": "2026-11-30T01:57:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
    ]
   },
   {
@@ -25813,546 +26187,6 @@
    "snippet": "The Australian drugmaker CSL will pay $355 million for Alentis Therapeutics’ anti-fibrosis drug, plus as much as $1.2 billion in future payments. Under the deal announced Sunday evening, CSL will co-develop ...",
    "biosimilar": false,
    "watch": []
-  },
-  {
-   "id": "6153b9725326",
-   "source": "Google News: biosimilar",
-   "title": "EURETINA 2026: Real-world evidence on retinal biosimilars - Ophthalmology Times",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUV9VZ0ZRY0wzYlB2TzdfcWUyNldpdUZuQzdJbmtXZDFFTUpjdEJEcUlRSElVeFhpcnJteHFZN1BrM2YxeVpzUldMNDY2cXg2dHA2TzJZZldnNnlROUN6MFJhdUNqbHZ6TWhjUlFIQmtMNGxiOXJZRXdvdVNOSGxjSzRyYmtjTzZNRW9EdkNyMHdzamt0REpKRTJzWGc?oc=5",
-   "date": "2026-10-04T13:02:36+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "294c7170b390",
-   "source": "Google News: biosimilar",
-   "title": "Residual Protein A Assays Market To 2035: Mab Production and Biosimilars Fuel Demand - News and Statistics - IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXc3Q2tEYjZhdmJ4NS1iWTBJbEU1eWo2cVNJclBudWNoX0lLVkYwaEFtamtVTVh1VjRYWXlEd3ZuRmRqMTlDUmh6c0lwUHN0VUU4Q3JFQWpxYVNUdU80SU50TFBaMUVNekhQaHZqQnNkQ1dhSnBXZDhDSGZrQk1TbXEtNklwTV9MVnRBLVlySHVJdktsc3VTUFp0Z05XZWZyZ0ZWaWZhSUViUjVBWFVvMnhGMUwtcU05T3NVV1BJZEZGckFpekROVE5wdXNyT2ZOMkxMYVVYVnd6MUExdHlB?oc=5",
-   "date": "2026-10-04T11:31:04+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "4bf6b9a5d710",
-   "source": "Fierce Biotech",
-   "title": "‘We’ve been taking our time’: Buzzy AI biotech Xaira reveals antibody platform, first taste of pipeline",
-   "link": "https://www.fiercebiotech.com/biotech/weve-been-taking-our-time-xaira-reveals-antibody-platform-and-first-taste-pipeline",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "When Xaira Therapeutics first debuted in 2024 with a gobsmacking $1 billion in funding, a natural expectation would have been for a flurry of further activity to follow. Instead, the buzzy AI biotech went quiet.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7db1709e7d47",
-   "source": "Fierce Biotech",
-   "title": "Chutes & Ladders—Bayer taps new chief medical officer; Cantor appointed PhRMA CEO",
-   "link": "https://www.fiercebiotech.com/biotech/chutes-ladders-cantor-steps-phrmas-house-ceo",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Eric Cantor, who represented Virginia in the U.S. House of Representatives for 14 years and served as House majority leader from 2011 to 2014, will step up as PhRMA’s next president and CEO on Nov. 9. Plus, Bayer has a new chief medical officer.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "63648006c1aa",
-   "source": "Fierce Biotech",
-   "title": "Novartis pens $7.8B deal for Abogen's in vivo autoimmune T-cell engager",
-   "link": "https://www.fiercebiotech.com/biotech/novartis-pays-abogen-575m-vivo-autoimmune-t-cell-engager",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Novartis is paying Abogen Biosciences $575 million upfront for an mRNA-encoded T-cell engager that showed early clinical promise in autoimmune disease. The deal, which includes up to $7.2 billion in milestones, comes weeks after Novartis paused an autoimmune CAR-T program over ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "de3a2ceb18f9",
-   "source": "Fierce Biotech",
-   "title": "Immunotherapy startup Adecto blames ‘risk-averse funding environment’ for closing down",
-   "link": "https://www.fiercebiotech.com/biotech/immmunotherapy-startup-adecto-blames-risk-adverse-funding-environment-closing-down",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Adecto Pharmaceuticals’ 12-year story has come to an end as the immunotherapy biotech blamed a “risk-averse funding environment” for shutting up shop.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c00c98e2f11d",
-   "source": "Fierce Biotech",
-   "title": "Abbott launches SimpleScreen CRC blood test in the US",
-   "link": "https://www.fiercebiotech.com/medtech/abbott-launches-simplescreen-crc-blood-test-us",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Abbott is kick-starting the U.S. commercial launch of SimpleScreen CRC, an FDA-approved blood-based colorectal cancer (CRC) screening test for adults age 45 and older who are at average risk for the disease.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5acc421dca2c",
-   "source": "Fierce Biotech",
-   "title": "Fierce Biotech Layoff Tracker 2026: Foghorn cuts workforce by 40%; BioMarin drops 117 roles",
-   "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9927dc4d100f",
-   "source": "Fierce Biotech",
-   "title": "Patient death in BMS pulmonary fibrosis trial raises questions, but analysts unshaken",
-   "link": "https://www.fiercebiotech.com/biotech/patient-death-bms-pulmonary-fibrosis-trial-raises-questions-analysts-unshaken",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The revelation of a patient death in Bristol Myers Squibb’s phase 3 trial of a potential pulmonary fibrosis treatment has raised concerns ahead of the study’s readout, but analysts were quick to dispel worries about broader implications for the drug mechanism involved.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4bb65ebee2ac",
-   "source": "Fierce Biotech",
-   "title": "Roche launches simultaneous screening test for SMA, SCID and SCD",
-   "link": "https://www.fiercebiotech.com/medtech/roche-launches-simultaneous-screening-test-sma-scid-and-scd",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Roche Diagnostics has launched a new in vitro diagnostic test for newborn screening to detect a series of rare disorders.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "80cadd4f2ac0",
-   "source": "Fierce Biotech",
-   "title": "Biopharma recruiters see ‘signs of recovery’ as layoffs remain cool in Q3’26",
-   "link": "https://www.fiercebiotech.com/biotech/biopharma-recruiters-seeing-signs-recovery-layoffs-stay-cool-q326",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "A more subdued volume of biopharma layoffs continued into the third quarter of 2026, validating predictions that the sector has moved beyond the avalanche of redundancies experienced last year.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c0fe509f2a2d",
-   "source": "Fierce Biotech",
-   "title": "Foghorn lays off 40% of employees as Lilly cancer collab collapses over poor data",
-   "link": "https://www.fiercebiotech.com/ai-and-machine-learning/foghorn-lays-40-employees-lilly-collab-collapses-over-poor-data",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Foghorn Therapeutics is laying off 40% of its workforce after a long-running collaboration with Eli Lilly collapsed over disappointing phase 1 data.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9bd90e4fa676",
-   "source": "Fierce Biotech",
-   "title": "‘We’re so close to the tech companies’: Genentech CEO talks Fierce through vision for the future",
-   "link": "https://www.fiercebiotech.com/biotech/none-changing-genentechs-magargee-next-50-years-original-biotech-company",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "When recombinant DNA pioneer Herbert Boyer, Ph.D., first got a call from venture capitalist Robert Swanson about starting a company, the savvy scientist wasn’t sure a meeting would be worth his time.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b0723f247a25",
-   "source": "Fierce Biotech",
-   "title": "Zealand's stock slides as Boehringer-partnered obesity drug underwhelms again in phase 3",
-   "link": "https://www.fiercebiotech.com/biotech/zealand-pharma-slides-boehringer-partnered-obesity-drug-underwhelms-again-phase-3",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "A phase 3 trial of Boehringer Ingelheim’s survodutide in people with obesity and Type 2 diabetes has met its co-primary endpoints. Yet, with the readout echoing earlier data that underwhelmed analysts, shares in Boehringer’s partner Zealand Pharma fell 12% in early trading in ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0d4544c2d273",
-   "source": "Fierce Biotech",
-   "title": "Sanofi pays Dupixent partner Regeneron $1B upfront for 4 early-stage assets to ignite R&D",
-   "link": "https://www.fiercebiotech.com/biotech/sanofi-pays-regeneron-1b-4-early-stage-assets-ignite-rd",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Sanofi is paying Regeneron $1 billion upfront to collaborate on four early-stage immunology programs, teeing the longstanding partners up to try to replicate Dupixent’s success.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "824dd306a9e5",
-   "source": "Fierce Biotech",
-   "title": "Lilly raises diabetes weight-loss bar with amylin-Zepbound combo",
-   "link": "https://www.fiercebiotech.com/biotech/lilly-raises-weight-loss-bar-its-amylin-zepbound-combo",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Eli Lilly announced its amylin-Zepbound combination eloraTZP resulted in 23.3% weight loss in adults with type 2 diabetes and obesity or overweight, topping its own triple-G drug candidate retatrutide in that population.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "61882beda0fc",
-   "source": "Fierce Biotech",
-   "title": "Beam Therapeutics sues base editing rival, claims former scientist stole secrets",
-   "link": "https://www.fiercebiotech.com/biotech/beam-therapeutics-sues-base-editing-rival-claims-former-scientist-stole-secrets",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Base editing biotech Beam Therapeutics is suing one of its newest rivals, alleging that the upstart company stole the secrets behind one of its lead programs and used them to craft a competing therapy.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ae59576066a1",
-   "source": "Fierce Biotech",
-   "title": "Merck’s anti-TL1A antibody secures a win in ph. 2 hidradenitis suppurativa trial",
-   "link": "https://www.fiercebiotech.com/biotech/mercks-anti-tl1a-antibody-secures-win-ph-2-hidradenitis-suppurativa-trial",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Merck & Co. touted a win for its anti-TL1A antibody in a phase 2b trial in patients with moderate to severe hidradenitis suppurativa (HS).",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a55dbc0fea09",
-   "source": "Fierce Biotech",
-   "title": "Fierce Biotech Fundraising Tracker '26: TriGemX tacks on $94M; AnaCardio adds $71M",
-   "link": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7d807b6955b3",
-   "source": "Fierce Biotech",
-   "title": "GSK continues to stock up on Wave's RNA drugs with liver-focused program",
-   "link": "https://www.fiercebiotech.com/biotech/gsk-continues-stock-waves-rna-drugs-liver-focused-program",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "GSK is paying Wave Life Sciences $12 million upfront to take ownership of a hepatic program arising from the companies’ long-running collaboration.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bbc13e905219",
-   "source": "Fierce Biotech",
-   "title": "Highlight Therapeutics illuminates positive ph. 2 topline data in high-risk skin cancer",
-   "link": "https://www.fiercebiotech.com/biotech/highlight-therapeutics-illuminates-positive-ph-2-topline-data-high-risk-skin-cancer",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Highlight Therapeutics touted positive topline results in patients with localized high-risk head and neck basal cell carcinoma (BCC).",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7389a8c00c8d",
-   "source": "Fierce Biotech",
-   "title": "Connect’s Dupixent rival reduces COPD attacks by 85%, but misses a secondary goal",
-   "link": "https://www.fiercebiotech.com/biotech/connects-dupixent-rival-reduces-copd-attacks-85-misses-secondary-goal",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Connect Biopharma has pointed to phase 2 data for its IL-4/IL-13 blocker as proof that the wannabe Dupixent rival can reduce respiratory attacks—although the study missed a secondary endpoint tied to a breathing test.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d380fbc3c2d8",
-   "source": "Fierce Biotech",
-   "title": "VertigoDx on firm ground with FDA greenlight for vertigo diagnostic system",
-   "link": "https://www.fiercebiotech.com/medtech/vertigodx-firm-ground-fda-520k-geenlight-vertigo-diagnostic-system",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The FDA has granted 510(k) clearance to Miami-based VertigoDx for its portable diagnostic system that can evaluate vertigo, including benign paroxysmal positional vertigo (BPVV).",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c16e9ff783c8",
-   "source": "Fierce Biotech",
-   "title": "Roche, Zealand see phase 2 amylin weight loss peak at mid-dose, start pivotal program",
-   "link": "https://www.fiercebiotech.com/biotech/roche-zealand-see-phase-2-amylin-weight-loss-peak-mid-dose-start-pivotal-program",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Zealand Pharma has shared primary endpoint data on Roche-partnered petrelintide, revealing that the middle dose of the amylin analog delivered the highest weight loss—9.8%—at Week 28.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1a5ef9423a65",
-   "source": "Fierce Biotech",
-   "title": "Amgen reveals 6-point drop in lupus severity behind phase 2 win for Horizon antibody",
-   "link": "https://www.fiercebiotech.com/biotech/amgen-reveals-6-point-drop-lupus-severity-behind-phase-2-win-horizon-antibody",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Amgen has shed light on its phase 2 lupus win, revealing that its monoclonal antibody daxdilimab was tied to a 6-point reduction in disease severity at the lower dose.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9d3fea5c860e",
-   "source": "Fierce Biotech",
-   "title": "Lilly sets up next-gen obesity battle with full phase 3 retatrutide data",
-   "link": "https://www.fiercebiotech.com/biotech/eli-lilly-sets-next-gen-obesity-battle-full-phase-3-retatrutide-data",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Eli Lilly has shared detailed data from a phase 3 retatrutide trial, revealing that more than one-third of patients on the top dose of the triple-G drug candidate lost at least 25% of their body weight.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "318753a42381",
-   "source": "Fierce Biotech",
-   "title": "Canadian $5M accelerated clinical trial program cuts start-up to 45 days",
-   "link": "https://www.fiercebiotech.com/cro/canadian-5m-accelerated-clinical-trial-program-cuts-start-45-days",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "A newly launched $5 million clinical trial program allows clinical trial sponsors to start trials in as little as 45 days in Ontario.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ab6faaf3c14b",
-   "source": "Fierce Pharma",
-   "title": "With FDA approval, Lilly’s BTK drug Jaypirca enters first-line CLL",
-   "link": "https://www.fiercepharma.com/pharma/fda-approval-lilly-btk-drug-jaypirca-enters-first-line-cll",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Eli Lilly’s Jaypirca, the first noncovalent BTK inhibitor, has won FDA approval for the first-line treatment of chronic lymphocytic leukemia or small lymphocytic lymphoma, a market now led by BeOne’s Brukinsa.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6fe46ce31f36",
-   "source": "Fierce Pharma",
-   "title": "'The best is yet to come': Bayer doubles down on US with plans for $2.2B Ohio manufacturing site",
-   "link": "https://www.fiercepharma.com/pharma/best-yet-come-bayer-doubles-down-us-plans-22b-ohio-manufacturing-site",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Following a spate of large-scale pharma investments in the U.S. last year, German conglomerate Bayer is advancing its own plans to expand in America, in a move the company is framing as the culmination of a multi-year strategy, rather than an acute policy response.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c69b7e3cf70e",
-   "source": "Fierce Pharma",
-   "title": "Pfizer touts 'dermatology momentum' as it paints fuller picture of Litfulo's vitiligo potential",
-   "link": "https://www.fiercepharma.com/pharma/pfizer-funnels-dermatology-momentum-immunology-expansion",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Pfizer has detailed two clinical wins for its immunology portfolio as it aims for a label expansion, an approval and new indications beyond dermatology, too.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "246b168b5a0f",
-   "source": "Fierce Pharma",
-   "title": "Locking in on pharma’s consumerization trend",
-   "link": "https://www.fiercepharma.com/pharma/locking-pharmas-consumerization-trend",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "With GLP-1s paving the way, a consumer shift is happening across markets for certain branded pharmaceuticals. Now, the CEO of a buzzy pattern-hair-loss biotech is eyeing opportunities in an evolving market that could expand well beyond his own company.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "12f3086c234c",
-   "source": "Fierce Pharma",
-   "title": "The Oral GLP-1 Tracker: Lilly's Foundayo surges as Novo's Wegovy pill stalls",
-   "link": "https://www.fiercepharma.com/pharma/oral-glp-1-tracker-launch-trajectories-lilly-foundayo-novo-wegovy-pill",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Fierce Pharma is launching the weekly Oral GLP-1 Tracker, leveraging analysts’ notes and IQVIA data to monitor prescription trends and shifting market shares as Novo Nordisk's Wegovy pill and Eli Lilly's Foundayo vie to become the go-to oral weight-loss solution for millions.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "31ea1caa5157",
-   "source": "Fierce Pharma",
-   "title": "Regulatory tracker: FDA green lights Camzyos in kids; J&J blocks Simponi biosimilars",
-   "link": "https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026-h2",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "In this tracker, Fierce Pharma is recording the regulatory progress of in-market products, including expansions into key geographies and new indications. Some of these updates may not meet the bar for standalone stories, but we think they are still worth mentioning.",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "4356f9e09d1a",
-   "source": "Fierce Pharma",
-   "title": "Teva, Samsung Bioepis deepen bonds in pact for up to 6 new biosimilars",
-   "link": "https://www.fiercepharma.com/pharma/teva-samsung-bioepis-deepen-bonds-pact-6-new-biosimilars",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Already sharing the load on two biosimilar assets, Teva Pharmaceutical and Samsung Bioepis have elected to take their partnership to the next level.",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis",
-    "Teva"
-   ]
-  },
-  {
-   "id": "d7f117296546",
-   "source": "Fierce Pharma",
-   "title": "Fierce Pharma Asia—AZ’s $2B bet on ivonescimab; Novo buys Hengrui GLP-1; Merck doubles down on KRAS",
-   "link": "https://www.fiercepharma.com/pharma/astrazeneca-2b-bet-ivonescimab-novo-buys-hengrui-glp-1-merck-doubles-down-kras",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "In three deals each worth $2 billion or more, AstraZeneca is investing in Summit Therapeutics with a focus on ivonescimab, Novo bought a preclinical GLP-1/GIP drug from Hengrui Pharma, while Merck & Co. got a preclinical RAS(ON) inhibitor from China's SciBrunch. And more.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7ae59ed7e43f",
-   "source": "Fierce Pharma",
-   "title": "It's 'About Damn Time' to highlight the post-treatment breast cancer journey, Genentech says in new campaign",
-   "link": "https://www.fiercepharma.com/marketing/genentech-amplifies-breast-cancer-conversations-about-damn-time-campaign",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "\"About Damn Time\" focuses on the journey following initial treatment for HR-positive, HER2-negative early breast cancer, when patients turn to preventing recurrence.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "548b49e74a2e",
-   "source": "Fierce Pharma",
-   "title": "Lilly gives deeper glimpse at Foundayo's heart-helping odds in diabetes, obesity phase 3",
-   "link": "https://www.fiercepharma.com/pharma/lilly-gives-deeper-glimpse-foundayos-heart-helping-odds-diabetes-obesity-phase-3",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "In a new update, Lilly tied Foundayo to a 53% reduction in the risk of cardiovascular death and a 57% lower risk of all-cause mortality compared with insulin glargine in a preplanned analysis of its phase 3 Achieve-4 trial.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c14f366da524",
-   "source": "Fierce Pharma",
-   "title": "Taiho scores phase 3 win with oral cancer combo for AML-causing blood disorders",
-   "link": "https://www.fiercepharma.com/pharma/taiho-scores-ph3-win-oral-chemo-combo-aml-causing-blood-disorders",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The oral combination treatment delivered the same exposure to azacitidine as when the chemo was given subcutaneously—meeting Taiho’s primary endpoint.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1091223d1513",
-   "source": "Fierce Pharma",
-   "title": "Johnson & Johnson survey finds women not connecting menopause to eye health changes",
-   "link": "https://www.fiercepharma.com/marketing/johnson-johnson-survey-finds-women-not-connecting-menopause-eye-health-changes",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Hot flashes, mood and sleep disturbances are common themes for menopause: But vision changes are not one that makes the list of common symptoms. Now, J&J is looking to highlight this often-overlooked issue.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ed3634611ef6",
-   "source": "Fierce Pharma",
-   "title": "Real Chemistry launches AI-powered MaestroHCP to conduct omnichannel campaigns",
-   "link": "https://www.fiercepharma.com/marketing/real-chemistry-launches-ai-powered-maestrohcp-conduct-omnichannel-campaigns",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Real Chemistry has created an artificial intelligence-enabled platform to improve a manual, fragmented stage of the omnichannel marketing process.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6cca7d318745",
-   "source": "Fierce Pharma",
-   "title": "Asahi Kasei wraps years of global dealmaking into a single brand",
-   "link": "https://www.fiercepharma.com/marketing/asahi-kasei-wraps-years-global-dealmaking-single-brand",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "After years of deal-driven global expansion, Asahi Kasei is rolling its pharma units up under a single brand and forging ahead with efforts to drive sales toward $2 billion by the end of the decade.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "42df5e44d4ce",
-   "source": "Fierce Pharma",
-   "title": "CMS finalizes model that aims to bring most-favored nation pricing to Part B",
-   "link": "https://www.fiercepharma.com/payers/cms-finalizes-model-aims-bring-most-favored-nation-pricing-part-b",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The Trump administration has finalized a new model that aims to bring its most-favored nation pricing approach to Medicare Part B.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9f38c9276207",
-   "source": "Fierce Pharma",
-   "title": "Organon beams up 'Skin Science' in sci-fi themed Vtama campaign",
-   "link": "https://www.fiercepharma.com/marketing/organon-beams-skin-science-sci-fi-themed-vtama-campaign",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Organon leaned into non-steriod skin cream Vtama's first-in-class status for a science-fiction themed HCP marketing campaign, complete with aliens and UFOs.",
-   "biosimilar": false,
-   "watch": [
-    "Organon"
-   ]
-  },
-  {
-   "id": "1a13c9674eab",
-   "source": "Fierce Pharma",
-   "title": "FDA hits 2nd Fresenius site with contamination-related warning letter in less than a month",
-   "link": "https://www.fiercepharma.com/ai-and-machine-learning/second-fresenius-site-hit-fda-warning-letter-citing-contamination-concerns",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The agency raised concerns about contamination and quality control at Fresenius Kabi's Melrose Park facility in Illinois.",
-   "biosimilar": false,
-   "watch": [
-    "Fresenius Kabi"
-   ]
-  },
-  {
-   "id": "5ec5a37ea705",
-   "source": "Fierce Pharma",
-   "title": "BioMarin lays off 117 California workers to consolidate footprint",
-   "link": "https://www.fiercepharma.com/pharma/biomarin-lays-117-california-workers-consolidate-footprint",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Just months after trimming jobs in New Jersey following an acquisition, BioMarin is laying off 117 employees in California as part of a consolidation of its footprint.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2ed2b18b2ae8",
-   "source": "Fierce Pharma",
-   "title": "Novo trims 108 jobs at US headquarters in New Jersey",
-   "link": "https://www.fiercepharma.com/pharma/novo-trims-108-jobs-us-headquarters-new-jersey",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Come year’s end, more than 100 Novo employees reporting to the Danish drugmaker’s outpost in Plainsboro, New Jersey, will be headed for the exit.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ee85be77f0cc",
-   "source": "Fierce Pharma",
-   "title": "Varda brings home $251M series D to fuel space-based drug manufacturing",
-   "link": "https://www.fiercepharma.com/pharma/varda-brings-home-251m-series-d-fuel-space-based-drug-manufacturing",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The start-up, which deploys unmanned, reusable rockets into Earth’s low-orbit, secured another $251 million in a series D funding round.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1f9115695eb4",
-   "source": "Fierce Pharma",
-   "title": "Hansoh’s Tagrisso rival loses EU approval after AstraZeneca legal challenge",
-   "link": "https://www.fiercepharma.com/pharma/hansoh-tagrisso-rival-loses-eu-approval-after-astrazeneca-legal-challenge",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "The European Commission has revoked the EU marketing authorization for Hansoh Pharma’s EGFR lung cancer drug Aumseqa following a legal challenge from rival AstraZeneca.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d7d0ab743121",
-   "source": "Fierce Pharma",
-   "title": "Vanda lines up new expansion prospect for Hetlioz as FDA jet lag hearing looms",
-   "link": "https://www.fiercepharma.com/pharma/vanda-lines-new-expansion-prospect-hetlioz-fda-jet-lag-hearing-looms",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "As Vanda Pharmaceuticals awaits a long-sought hearing with the FDA around a potential Hetlioz label expansion into jet lag disorder, the melatonin receptor agonist has demonstrated its merit in another sleep indication with a current dearth of treatment options.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6ce6fd4e8297",
-   "source": "Fierce Pharma",
-   "title": "CSL Seqirus boasts bigger batch of flu vaccines ahead of US flu season",
-   "link": "https://www.fiercepharma.com/manufacturing/csls-seqirus-unit-boasts-bigger-batch-flu-vaccines-ahead-us-flu-season",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "CSL Seqirus, a unit of the Australian biopharma CSL, touted the availability of more influenza vaccines in the U.S. ahead of the impending flu season.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0fa6bf04d473",
-   "source": "Fierce Pharma",
-   "title": "NorthStar locks down $185M as radiopharmaceutical isotope, CDMO expansion plans advance",
-   "link": "https://www.fiercepharma.com/manufacturing/northstar-locks-down-180m-radiopharmaceutical-isotope-cdmo-expansion-plans-advance",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Book ended by its first commercial-scale manufacturing of the radioisotope actinium-225 in January and an expected high-capacity production line launch by the end of the year, radiopharmaceutical supplier and CDMO NorthStar Medical Technologies has secured a hefty chunk of ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bbbe5ec7d9b4",
-   "source": "Fierce Pharma",
-   "title": "Alnylam drafts football veteran Pete Shaw for heart disease education push",
-   "link": "https://www.fiercepharma.com/marketing/alnylam-drafts-football-veteran-pete-shaw-heart-disease-education-push",
-   "date": "2026-10-04T09:31:21.392507+00:00",
-   "snippet": "Alnylam Pharmaceuticals has teamed up with Pete Shaw, making the retired professional football player the star of its “Play by Play” educational heart disease initiative.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c386961aaab5",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis and Teva strike global deal six biosimilars - Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckVNMTBQU0JQanFuT09kY0I5U3MzTkk4cTMwZVlhZUhlV252ek5IbGZNZzdMT1FFLWFLdUZUeDRJOUVlUERPSFNrcEdHVmVZUGVTRmgxWlNGTnNJckhfcktSX3RMVkJRUVgwb0Z0ckJ0NzhPS19aQUc5S3l4eTctV3dxWkRVWHVsZGRfemEyUWlyc0RsMGFTb0FoeDZsZ2E3SkZOLVRB0gGsAUFVX3lxTFBLeEtGMHRYX3RodlByZHl2NjhfUmM1TkxyYm9uYW1TT3NwSlQzdWF6b2g1TFJfdGxRWGYycGJ4X1lXbmZyV2RiMDdkbEZTQkM4TExHamRNUVNUQXNVODFwaGVHYXNhVE9xM1lPUFk2WEpWc05BNE4wZXUtNjhYWC1memh5V1dveVdCd25Pa1pQMjhrWndPQ3NpM3hLemN3OXhPaWZ1RV9PcDlpSTU?oc=5",
-   "date": "2026-10-04T04:19:09+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis",
-    "Teva"
-   ]
   }
  ]
 }
