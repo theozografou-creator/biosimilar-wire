@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:16:06.183847+00:00",
+ "updated": "2026-12-04T09:39:33.197716+00:00",
  "ai": false,
  "feeds": [
   {
@@ -41,7 +41,7 @@
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": ""
   },
   {
@@ -52,6 +52,162 @@
   }
  ],
  "items": [
+  {
+   "id": "77aee4d85e54",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Wins FDA Approval for JYELEI Biosimilar - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjZWSnZzcGYxemdhazJpSjhlb1NSakhUVTIwOW1hUEVneU1yeXU4bVlEOUwzVktyM0hDNkZHbl9FdFVBYncyODFRQkZGZmVILTMzNE42azRNRlJBdjdnR3RCMGtWcUQ5UnprQmhLUXZobVlPRm9CQUNtMjFZVmtIRm1xUEl0bHFrbDBuYzFR?oc=5",
+   "date": "2026-12-04T08:55:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "4694c2434d29",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea® - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUXZkQkNNeFY5THBDM01EZWVJWV9ybG1JUV9MUXpWNmI2MzNmQ2k1dkROaG5lQklKZEpndFJkekFsN2dRRVN5UDg3TEcwZmhjRXJzSEpvallORHZuM0d2T19uUmxBYzZvc3R0WXIyNmhXd3VURnZCZUg2cE82Ql9iNDBkUTZNd1l2ZFVDZVZVMlJiNl8wUnpXa1N1bE54cHVqNlF0SHdmekhDU0p2YmN1UGhvYUV4LU9wSTd6aXhhX1VaYlViQlF5TVlkS2JQV0hYUDM3c1I1RWJqZEpmeVHSAd4BQVVfeXFMT1F2ZEJDTXhWOUxwQzNNRGVlSVlfcmxtSVFfTFF6VjZiNjMzZkNpNXZETmhuZUJJSmRKZ3RSZHpBbDdnUUVTeVA4N0xHMGZoY0Vyc0hKb2pZTkR2bjNHdk9fblJsQWM2b3N0dFlyMjZoV3d1VEZ2QmVINnBPNkJfYjQwZFE2TXdZdmRVQ2VWVTJSYjZfMFJ6V2tTdWxOeHB1ajZRdEh3ZnpIQ1NKdmJjdVBob2FFeC1PcEk3eml4YV9VWmJVYkJReU1ZZEtiUFdIWFAzN3NSNUViamRKZnlR?oc=5",
+   "date": "2026-12-04T08:41:18+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "67cccaa1014e",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Announces FDA Approval of JYELEI, an Interchangeable Biosimilar to Eylea, and Advances U.S. Launch Plans - Quiver Quantitative",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT19vdmVvX1BYaWlCQWxsN1hwMnNuZ2swYnZ1TDUzRUYxUE5MUFhxNGNKQWdGTXlnRGxZdzRiOG1tamo5ZkI3YzgxMlowSkVSdURPZ19EZ2Ntak0zSTZNWmtQUkt2djJSRkFRQ243dC1NUkFLdjluSG9yMEhEb2tHVGdqZmJFVU93UWt0ZTNjQkF5TFJsenpNR2FreElpbmdKeW5CQURIRHExT0JoSlZDckpWT25sTnJFUWVROEl4VVFfUWdPclpVc1Y5Q3lRYmZzNGZvNTZqald1YThoVnhuXzdrMmc?oc=5",
+   "date": "2026-12-04T08:40:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "d30cf05a8890",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Receives FDA Approval for JYELEI, an Interchangeable Biosimilar to Eylea, Advancing U.S. Launch Plans - Quiver Quantitative",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaEE2TFBieEZLSXhZZDJpbThjc0N2TDBTbHRQaEpPcHdqYWVxbEJfb0RWakZEZ3VZaGh3bUE5Qm0xb3JLNmlUaWNIRVoyRGk4Y0FUbmV5aS0tUnpxczZ6bzBZOWMyeWVtcFZmaEpRYnpKaHU0eG1wTndwaDZWWlpib1dILWNsWDc3cHNPR3FRbS14U1VmTnRyN2lvUkcwYnFiSnNtbFROb3ROVWV2T3h6b1hhcWpDUHozQkU3eFY2RWR5VmJsQmZ4WlRyanpJV1FndzhmWlBUaDNNRFA4UU1ieQ?oc=5",
+   "date": "2026-12-04T08:40:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "51d7c702bb1e",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea® - GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYWk4NlFtSzFGR3YzWURLQ1lxOXNxanBXNGVETzktbzh1ZllON1dBbXhWV1FVSVVic1N2U19VY3A4X0hUWVd2bGFSak44bTBlQWp3WGY4UUhnTG1lZ083aFAtUmlhcVJNRHRTT0JoUlNWeXRGU19tOXk1ejJ4MGZDb2dIeTgzQzBMbVl2ZmxCSEFmMm9WYTU4OUlEZDdYMVJRNURZbFBRSzBDWktxTjVlTGJ2cFJkZ0pQZlh1Z2xYNXdnZ21NNWtWRHJjN0JUaWFmdnByc05lbw?oc=5",
+   "date": "2026-12-04T08:30:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "f32cb2ef9a14",
+   "source": "Google News: biosimilar",
+   "title": "Shilpa Biologicals Signs First ADC Biosimilar Licensing Agreement with Brazil’s Cristália - Machine Maker",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHBJLXFpSEowNkNzSGZKV1JJYWtTMEt5NEpFY3lIdWJjaWlfLWc1aFBpdk1EQThJcnVEUUxIcjdha3FPSFQ5ZnBNWS1sbDJGU2V0cFEydmZyMlcyTUIwOFpxUjAycEVmcmo5dXV5MXlrOEVSWmZVamlzeHpvSFJnSlNid2VXbldENElvSk9RWHhOVGhpalRhMVJlcnlJR29hR21xczBYMXJCS3ZUVENhcE5YTWhEZ0g2WU0teUE0UQ?oc=5",
+   "date": "2026-12-04T08:13:19+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "11942c30ecdb",
+   "source": "Google News: biosimilar",
+   "title": "Shilpa Biologicals strikes first ADC biosimilar licensing deal with Brazil’s Cristalia - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRE5Eb2pxamM5RFl3a3VKdGZfelV2NV9XeDlaZmlHUndpenVpLTk5NkctVGpMNk1rNzNJNERkQTJ6UGpRWWY1a3o2RzJZbVF0NXBtbnBzeDFyNEVIcVV6X1oyRkZvYWJsWDRyenpMbTRyZVR2VnpuQ3VzaVJuQVFZeG5tOV9PSENTYktBZVBsY2Fiakp5UF9pVi1SWFF3MVhKZ2tzQmZJM25nS2tGMjNGMHVBMlRYM29IdW9uREJxR2lBZGt6djlnbdIBzwFBVV95cUxPSVBuUVVWcjFLYWxLR1pvSS1EUjlsOE9DTEhra2paUzhkaUlVclZXd0I4Zm5QY3haaFdNOGtYeENzMEZ6N1Q1dkJCVGdPQVcxcmtPX0Y1aUF2SzJWR2IxZUloaVNLak5FMXQzb2Q1ZGxsbmhwVjd4SUJkVkdoMncwVnRrREdGYW9UVXFuQTlZLWRoQ2dJOTdYaFBXel9NbW4wT2t0ZTRsQVB2cGRPWnIzVUdFQXhxanR5TzI5NWZNVHVYcFR2LW85Zk5WREl4Ykk?oc=5",
+   "date": "2026-12-04T05:12:24+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f25af50c1736",
+   "source": "Google News: biosimilar",
+   "title": "IBK Investment & Securities: \"Celltrion's New Biosimilars to Drive Earnings; Target Price Maintained at 280,000 Won\" - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FZzV5TC1CMXdfZUVMYktoVGM0Q0RuZ2JYYWxjSTgtbEh5TkxmeGF2TWpoc2xCVXFZeXpqbjBfckxBSWxSbFg3MTdZY1dYTnZxVzJPZlJnX3U1eWZkRlozR01mWmJGSE9YeExMUW0yaGpMLVcwWVE?oc=5",
+   "date": "2026-12-03T23:55:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "96d34e455f0c",
+   "source": "Google News: biosimilar",
+   "title": "IBK Securities expects Celltrion earnings to grow on new biosimilar sales - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWs5bi1IVXNQRl93UVlFdG9LTzVYX0MwRUJ0ejRFWVdNZ3puOE4zWi1ZX2VhYmx3akQtdkpyVnhhX1p6Tzc2YWtqZUk1NTIyc19YbGRnODcyWHBTbnRWRmNmSWwyZEVjQ1VYWmg2alNpVmJxNFNMdzZtOEN0WTBYM9IBlAFBVV95cUxPLVdKYXpjclg2aXV3dEVaeWpmLUtaNjd1VkxKLVJTeE1ULUtON3VjMVNaNFRuMU9veU04LUdKa2Z1NXVrc1NjUGVXOExQZGR0OEdBQl9UZFpiMmVOS0tETXNydVJ4TDZXOEJUcmd5N0JNSUVaRmZ2cEQ3QV80NlJDTEhQVkNCTzRyWm1LRGZicHhSdUJ1?oc=5",
+   "date": "2026-12-03T23:34:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "459ce89f9e2e",
+   "source": "Endpoints News",
+   "title": "Auchincloss steers away from IRA, proposes four new drug bills",
+   "link": "https://endpoints.news/auchincloss-steers-away-from-ira-proposes-four-new-drug-bills/",
+   "date": "2026-12-03T19:42:45+00:00",
+   "snippet": "While many Democrats weigh aggressive new measures to rein in the price of drugs, Rep. Jake Auchincloss (D-MA) and five other colleagues are proposing a different, bipartisan route before his party takes over Congress next ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "15c5d920ad22",
+   "source": "Google News: biosimilar",
+   "title": "Auchincloss and colleagues propose suite of bills to boost biosimilar, small molecule use - Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT09MVVYwb2tkVU14YktCN241QXpQbVJMZkx5cWQ5cHZGWUcwUEJMNkpXUlhZYUtEcUQyT05aeFdiR05JWTFUelZOMkRGS193SWJxbHJHdm92c3pNNjUyLUNzenhPSlVPZ3c0WE05ZFgzRm0yNmlKeXdhVlFWdnBqdTNQT0tfWVdZclVIdVZB?oc=5",
+   "date": "2026-12-03T19:42:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "1a481b090168",
+   "source": "Endpoints News",
+   "title": "Ono's Deciphera wins FDA's first approval for rare CNS cancer",
+   "link": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
+   "date": "2026-12-03T18:40:31+00:00",
+   "snippet": "Patients in the US with a rare brain cancer will now have a specific treatment for their condition thanks to an FDA accelerated approval on Thursday. The agency greenlit Ono Pharma's Velexbru (tirabrutinib) for adults ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "1e3747d32d15",
+   "source": "Big Molecule Watch",
+   "title": "Johnson & Johnson Agrees to Acquire Ollin Biosciences and Announces Related Funding Agreement with Blackstone Life Sciences for Bispecific Antibody",
+   "link": "https://www.bigmoleculewatch.com/2026/12/03/johnson-johnson-agrees-to-acquire-ollin-biosciences-and-announces-related-funding-agreement-with-blackstone-life-sciences-for-bispecific-antibody/",
+   "date": "2026-12-03T18:33:10+00:00",
+   "snippet": "On November 16, 2026, Johnson & Johnson announced that it entered into a definitive agreement to acquire Ollin Biosciences, Inc. for a $2.2 billion upfront payment and up to approximately $1.125 billion in additional regulatory and commercial milestone payments. The acquisition ...",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d68e08ef12af",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion’s Truxima leads U.S. rituximab market for ninth straight month - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVldpR2FWT1M3Y1RNSmhYQjZibzFuYkszbG5xUDVrQmt0Z0ZWcmlJdjI2S1FNQVh6RmdDNHRBbWFQb0Ytckt5STFMX29wcGVCeW5UVDg4RnlMT2pTLTBzR2NvZS1CUEYxLWY4WENjSE90dTVRa3h6bHJRaXZsRXVHTGZXSDN1TDN1emJENnBvbVpFaDZwV1RzX1RXQ05QMkpvSnloXzhJVFJlbzA0YThsSmY4RQ?oc=5",
+   "date": "2026-12-03T17:33:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
   {
    "id": "2fd704861993",
    "source": "Endpoints News",
@@ -722,6 +878,16 @@
    "date": "2026-12-01T23:15:00+00:00",
    "snippet": "New study results suggest Icotyde, a pill J&J expects to bank more than $10 billion annually, could be just as effective as injectable biologics for the tough-to-treat autoimmune condition.",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "a6eaeb8c13cb",
+   "source": "Google News: biosimilar",
+   "title": "Psoriasis Treatment Cost-Effectiveness: Adalimumab Biosimilars vs IL-23 Inhibitors - Physicians Weekly",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDM2WGZxZFA1Mkc0T001ajY3V0JrMjBSWFFMcWpDZC10VFlGbFZEajJ1SVRlTVQ3b3BCVVJFWmhFRk5zRmQ3aHZBR1pTb21nMnNNLURKY2pVNGRFYzczd1NmTXRNTUxGVkJrQlBqMFgxOXB5Y3lULVhiU0ZtbUJ1UkJlcFlYeEFGQWxtdzZOeGlOcFBWWkZqNUtEU3NOLUxtQTVacWpsWXA4N053M2ctMDRWUVFtTDBvb1dn?oc=5",
+   "date": "2026-12-01T20:18:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -25977,216 +26143,6 @@
    "watch": [
     "Teva"
    ]
-  },
-  {
-   "id": "00b5ff23643a",
-   "source": "Google News: biosimilar",
-   "title": "AEON: Initiating Coverage – Imitation is a Sincere Form of Flattery: Seeking a Botox Biosimilar - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0tQeE5adGEtU1FmNkZfN1NJNDFxMENIRUpFcVZWdmR5YzVJaEdCUXpPMjlkemlacnlFVFh6U0JpUTJZYXE5NlAxSGZLZWJVUGd6YUNRMWFEZ05kSUlZNXNGSFVCcE9MX3gyV1gtelVFdkpWRHpMbV9yaXU3azBkOUY4QmwwSmFmRjBDNG00OUlVT1hBZi02eHlEVU1yMW9iOWQyUG9n?oc=5",
-   "date": "2026-10-05T09:36:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "4f01c80c2307",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech Gets US FDA Nod for Additional Manufacturing Capacity for Humira Biosimilar - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS2FIZjRWQjlxLVVZZDA1bS02MGNXTm91MUdWQ202SnJzX0N2X0UyQWJfbFNNUUJFMEFhQkFFY0o2MUVJa0lfamI5QVNZaERia3NrQkp2Yy1FdnJjMGpCTkZvTzIxMlRFRkxqelIyMDJxNkhnRHh0X2dZMU9ZMXlPejR5VEduUzQ5bWZqcVRaTFhHTFJnQXVVeDFVTkd4N3ZEcjE4ZXU2QVNtcXY2WFAyOHdEREZvZE1SMkNFUm9pMTRha0s0NTBIdFhYT3BQUTdkQTJZ?oc=5",
-   "date": "2026-10-05T09:32:44+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "c15057293274",
-   "source": "Fierce Biotech",
-   "title": "Genmab’s latest phase 2 data spur claim ADC is ‘clearly superior’ to AbbVie’s Elahere",
-   "link": "https://www.fiercebiotech.com/biotech/genmab-data-spur-claim-adc-clearly-superior-abbvies-elahere",
-   "date": "2026-10-05T09:32:40.954576+00:00",
-   "snippet": "Genmab has linked an antibody-drug conjugate to median progression-free survival of 9.5 months, leading TD Cowen analysts to hail the asset as “clearly superior” to AbbVie’s Elahere.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4ce0492cc529",
-   "source": "BioPharma Dive",
-   "title": "Precision for All: Closing the gap between innovation and impact",
-   "link": "https://www.biopharmadive.com/spons/precision-for-all-closing-the-gap-between-innovation-and-impact/831229/",
-   "date": "2026-10-05T09:00:00+00:00",
-   "snippet": "Why diagnostic-driven therapies need a new commercialization model to reach more eligible patients.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8470dbb5d923",
-   "source": "BioPharma Dive",
-   "title": "How AI is transforming biopharma manufacturing facilities of the future",
-   "link": "https://www.biopharmadive.com/spons/how-ai-is-transforming-biopharma-manufacturing-facilities-of-the-future/831222/",
-   "date": "2026-10-05T09:00:00+00:00",
-   "snippet": "As AI accelerates drug discovery, here are the ways pharmaceutical manufacturing facilities are adapting.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d8bd89f62e8a",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSUNTV0lkclU2blV0RlhJeW5FUHZfVDlfTzJYVm9BbkFHZVpyaFAwSTNHc25paEFIWTZNLUJCV1dzQ1hMMlU5WjFaS05waGhCQnRaRXQ0aGUxSExmSXhjMlRSYk1zYmJqVDR1UkFqTHJfZWVMWk94Z1VRM0ZSR2pCRkRLMEtTRjZaaWdGNEZLaFdyb3NXal9vOThGSm9mYzM1ampCUWowNG9sdFJ0UFliX2tQcG9tRjRfbzVVRlVteXRkTmY5SzA0dlJUcmdoN2RRQXdjOWhoOHUtTHN0QVZzZkZVMWJQNVowYkZWSjFGcjlnbm1yZUtCUDN0UdIBgAJBVV95cUxNR0paUl9NcVYtOU1kZ29Jb1dNcXB3QTNfVFQxN2ZVXzFjVHl1S3FtbmlNVkZvVl9DZFVCT1VHZTgybjdBYWhTeWN2NG9RaGZZZTJlN1Azb0RoR2RlUTR5aFg0cmEwQ0ptNlZtNl9rMU5tcW1yeXpaS1k1V3lZM0N5enQ4SnpPY25xSlZqcTJfY29tMWVOTUJDTTFpX2Z5UEtaVEc1bE1kZy1xOEFMOWhRQzVpcUhuWllDenNYN196VHlMY04yNmYxY21xZjI1N3BQN2F4NFFYVTFqNzJnTzRWQUFVb2lyRHJwSTJoQ1NBMjNrLXZTVGlwVV9mSUR5bVVi?oc=5",
-   "date": "2026-10-05T08:20:21+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "e014929392e6",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV1Jrc0dvT3dyX1pnOGFPTUVsMWVCNVBnN1h4Y09DSU9POEVidzF3Z2Zjajd3RHV1SEtieGNOYlExM0gwcEhjRVBpS1RaU3REbGtCNXB3T2ZyMGVuSHhlbGZfLTFtQkctendpUTJxcHZaa2YxSkxFWnJwbGZKVXdBWWt4SXd3TDJUQlJLeEJqRU1ZekUxdmpqNXBPdFBkMS1MVU9rbkhzSmhfamhWOWJsRmwyUG0zelFUY284czgyaG45Tk9EWk0zakR1Zmd5dTZra09VUUVPbHBKNTB4Ql9kTG5zT28wVVhaTU1DbGVGZWNIN296NE5mY2c4UdIBgAJBVV95cUxORm5vNVhaeUZqT3VuNTRVejhqdU1NZjR4aTJNX3JIczJ5Q0lzSHlnTWRHZGJuVnN0RXhXTFlvc3FaZnhUSTAwWkZLYmFWTWVBVGtMblJmRUgxMTQxVEdCTUoxMTMyLVZsUzZGcnZoMlFhYTFwM0lXZFYxVHZibWU2OTVpTjhEMkdIbnZuWlpJS01QU1NXNG5jMlRUeFVyMkNJY1RLcWZsb1FpTEdwZ1hlQk5EQ3hyc3hxR3NOb1d4cGlWbVpWQnB4a2pudVRLME5VakpQTDhrM1c1YVVNdFFkUlpHNzlEbExGR3ZEQzczejJwN1RPWmozdEhGSFViVW1V?oc=5",
-   "date": "2026-10-05T08:20:18+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "924b466a1126",
-   "source": "Google News: biosimilar",
-   "title": "FDA approval lets Alvotech double capacity to make a Humira alternative for U.S. supply - Stock Titan",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1dlVDNwN1hSek9ydjZZekNGMGdRZTFKdmx0MlJLR1F5NmJVQTNteXRDN0Zjb0wwSkJ1VndFaG5BRFZGbnl5Nm9lSVdGaXA5MzNWQzhySFZLUFdEOExWTmNQZDV3Q1FIelM2Uy1jLWRFYnU0c0dGVXVPMGhySmdIX1dTUTEwNW9EaHUxNHFRdEo1emhXalhXR2x2RUpQTlRvRjVGR1l5WlBaYVdFYUtQMmhnUFR4QS1PN2c?oc=5",
-   "date": "2026-10-05T08:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "dfb33936d824",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV2I1cmdpd09uaHg5Ql9kVzFsakZMRGQteVN5UWZtQ2FoQTEwbFJNWFU3RzlwRnJyeUdpbUNkQnBzM2VfVEJUZlY3N3FpRkZ3WnBMZTRxWVlfTkhVTnJXTTZaNzUzcnItV1pHSDZnRXNiUGMwRlRkZUpvaW1aYm1NYnU0RmZKSS1tR21IRWYzakhGOVVYbHlSd21rNEg0TUJodTAzRTRpd0NhdDM0eFNOeUdsWm92ZG9kd2xPdlJ1eUlCWVU0NDBVZGFZSy16ZnRDc05VY1k3MVEyZjdJdU5MMTE5eFlTNzA2TnNlWHFETlRTRG0zN29WS1FxNFdvNEk?oc=5",
-   "date": "2026-10-05T08:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "30e398ca5809",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNY3RMYkJoMW9DZHF4R1E4czJGNU5TSzRGc3BrT1hxSDhGQjJyVkVpZjlxb2RRSjlRVGl0ai1GVmZrZmlzQU1YSU9lazJWS054b3FZcTVSbkhRclh5d0oyWWFQQXFSUVBmNkpwRGhSVXBuTmZnUE9WMGdObVNvX1BNeG84aTJSLWhqZW8xZWJMVVZvaXBOejlnLVNpNG9Dbjk4WVNIeWlfWkFWWjgyMzNMZl93VEl2eGFhdks1aWdSOUo0ZC1QVXp3N00zQ3JxUlBmdXhHNDVMVUlQdGtWZmpXR3VIS2FpLU9nZ0lJckhjWHRvdHA2cm95Y2g4M1FqVEU?oc=5",
-   "date": "2026-10-05T08:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "0f4b6f2f6d15",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRGVHUHIyaHZMbVdDM3czTmpZX29mSWh0NWhxS3BGQWdkVjFtdlNrcWRmTG1CQWxoR0V4N25IdXlGZFNsaURLUFN1UTF3WjRtYVZyaWxVTlY3LUVtSklyWDNHd19wZmNDS1piSWkyVVBRQThsaDRaZ3lFdmxvU0xsdkpqbzhuOXNVWWhwQzNvTl9SNlo0WW5wbm4yc3pHb1E0X1dwVjhqb1JMTkVkUDFicDVCcWgzWDhFT0d2dGlkUHhkTGM0MVdEVFFaamY3UF9MNlBaWklpdk1jX1NCSVo0M1h3MFdxRjhNVGhKS1NCMWowX0FkbWwxSDc5MA?oc=5",
-   "date": "2026-10-05T08:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "8badc75c17ba",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2lWaDFTMDliQi1faDg2S19mUVoyZjZ3ZDBoYkYxc3VLZHlaUEhybV9udE9rMW1SYjc0NTRlUzJBZ1hmNllzWHY5b1UxaW9iczRncDVLYW5UUXpHYnFxRkJvcGFndllfTFdkSXNYaW9ZbGYxQXY5YVlYNGRYdEVLQmpmcTRmQ1ZYQmp2LXloN3JXZw?oc=5",
-   "date": "2026-10-05T08:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "7181b6d3e41c",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves additional U.S. manufacturing capacity for SIMLANDI®, Alvotech’s biosimilar to Humira® - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRWExamJ2cVhIWmJzc05oRHFMSkVFVXNiSUxWUGpxTjRVaGM2ZkRZYlJPZXo3aUN5WkdjVDhDYTh0MGZsV1RoTHFOMENRZlloekhoVGRHQUthTUU1ZXdsbU9NMndhNEJsNG82d1lIVUxWSldjcmM5QkxqOFVMVTZjdXdVYXlTWk5nbVZmZERTU0JqcXVKWERlSmdDcjJjcGFRdGFVSFJ2NEZCWnc2MmQxMm9lQ2k1VEk4aEs3QkxKbHhOVFFON1JFZ2RuY1JmYVFzcWFaa1Y2U2lZdzA1aE5Ca2YyVWFndEJwUVdiUkJ0aExGeEZhTnJiSzhNbw?oc=5",
-   "date": "2026-10-05T08:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "ce6173606fb9",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion launches OMLYCLO, the first interchangeable biosimilar to Xolair, in the US - Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFk3Yjh6cXZ5TW8zSGRKYTNTUHJ4RUdLd2NTVDBrR3JLclFlbDRzVkFRRlUwT05QbzFkeXFvOE1RZWFhRDE5TEU5R1N3bmlHTGhfNVJFTWFkOE4zTFVNVC12OHRpYkNCZ2RqQUl2TTZSSlN0aU55UkZqS2pSZGRaVTk1d1lNOENOR3hFNG8zN2xLTEFZZXhpYVpHTUNqVVoyRUJKN29fTzlIWTR3b1FMOU1TLU5rWE9n?oc=5",
-   "date": "2026-10-05T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "7432dee7387f",
-   "source": "Google News: biosimilar",
-   "title": "A New York plant will make ingredients for medicines closely matched to drugs made from living cells. - Stock Titan",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUdFZGx2OHJhaWFRZHd3MlBJZk50XzVuWGVtV2M2MmV1RDlESlRITExSYlp2emdjTHV1Ulo2QW5aaWtMY2FNazdzU1U2b2ZpOFZJakYyc2ZYMzNKRFhsX3BtMzF1ZEViYVhNXzUtSkgwWGFPNkREeVhZY0hPdmdhQVJ4ZXFCV2VqRHphRm1oaVFyMkh3dElsTnQya0JPSHItSmtmM2F5ckZWdldSSkUzNFFkSjM0QQ?oc=5",
-   "date": "2026-10-05T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5e609d2ab8fe",
-   "source": "Fierce Biotech",
-   "title": "There Is No Such Thing as a Typical Biotech",
-   "link": "https://www.fiercebiotech.com/sponsored/there-no-such-thing-typical-biotech",
-   "date": "2026-10-05T06:39:00.060063+00:00",
-   "snippet": "Why Your Operating Model Should Reflect Your Company’s DNA",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f3985fe78235",
-   "source": "Fierce Pharma",
-   "title": "The Future of Healthcare Marketing Isn’t More Media. It’s Better Intelligence.",
-   "link": "https://www.fiercepharma.com/sponsored/future-healthcare-marketing-isnt-more-media-its-better-intelligence",
-   "date": "2026-10-05T06:39:00.060063+00:00",
-   "snippet": "Healthcare marketers have never had more ways to reach an audience.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9bc1a52219f5",
-   "source": "Fierce Pharma",
-   "title": "BridgeBio taps Hip Hop Public Health and others up to put a new beat on ATTR-CM awareness",
-   "link": "https://www.fiercepharma.com/marketing/bridgebio-taps-hip-hop-public-health-and-others-put-new-beat-attr-cm-awareness",
-   "date": "2026-10-05T06:39:00.060063+00:00",
-   "snippet": "BridgeBio's YouTube awareness push to lead up to World Amyloidosis Day features a conversation with Hip Hop Public Health's Doug E. Fresh and more.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7b35dd908654",
-   "source": "Endpoints News",
-   "title": "CSL to pay $355M upfront to co-develop Alentis’ kidney and liver drug",
-   "link": "https://endpoints.news/csl-to-pay-355m-upfront-to-co-develop-alentis-kidney-and-liver-drug/",
-   "date": "2026-10-05T02:22:24+00:00",
-   "snippet": "The Australian drugmaker CSL will pay $355 million for Alentis Therapeutics’ anti-fibrosis drug, plus as much as $1.2 billion in future payments. Under the deal announced Sunday evening, CSL will co-develop ...",
-   "biosimilar": false,
-   "watch": []
   }
  ]
 }
