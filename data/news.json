@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:46:05.750034+00:00",
+ "updated": "2026-12-05T02:53:17.430195+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 5,
+   "error": ""
   },
   {
    "name": "Center for Biosimilars",
@@ -52,6 +52,60 @@
   }
  ],
  "items": [
+  {
+   "id": "ce26859c53b4",
+   "source": "Fierce Pharma",
+   "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
+   "link": "https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus",
+   "date": "2026-12-05T02:53:17.430195+00:00",
+   "snippet": "Building on its lupus nephritis label, Roche’s cancer-turned-autoimmune drug Gazyva has won FDA approval for systemic lupus erythematosus, the most common form of lupus.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "7359fdce207d",
+   "source": "Google News: biosimilar",
+   "title": "The BioPharm Brief: An Interchangeable Eylea Biosimilar, an Autoinjector PCSK9 Filing in China, and AI-Designed Therapeutic Enzymes - BioPharm International",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY2pPTWYzZThnRmN3UEZOSjRuWnU3UlpsMkhMSEJJRUJxTnlDRGtLc0t6UGRzT0o1QkJxR09qazhUUzl3anFWc1VQN1ByU2hRdjNJWGNCNmJPTnZmcHhpMUlzbFhKdDVqekh3QWdkTE45Y2xtMFRmRlhLZ3pqdXRpZEV4cGt3RjFQV3JPaEJidFkwTW5USVRneTB2WjhLMHJac2RGMFNHX290VklZU0UzUTJuR3BGTVVzZW0wNHNlLUd3RGZBUDk5c1N6LUljRXlhZkkwdmI5UmgtWG1xZThMX0xMVEI4d3VjX09kcXZMX3FtZXpNWXBoVmVjbmFwdWty?oc=5",
+   "date": "2026-12-04T22:01:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "eb3bfa1b5472",
+   "source": "Big Molecule Watch",
+   "title": "European Commission Approves Amneal’s Adcomfo®, an Omalizumab Biosimilar to XOLAIR®",
+   "link": "https://www.bigmoleculewatch.com/2026/12/04/european-commission-approves-amneals-adcomfo-an-omalizumab-biosimilar-to-xolair/",
+   "date": "2026-12-04T21:58:06+00:00",
+   "snippet": "On November 17, 2026, Amneal Pharmaceuticals announced that the European Commission granted marketing authorization for ADCOMFO® (omalizumab), a biosimilar to Genentech and Novartis’s XOLAIR® (omalizumab). ADCOMFO was developed by Kashiv BioSciences in collaboration with ...",
+   "biosimilar": true,
+   "watch": [
+    "Amneal"
+   ]
+  },
+  {
+   "id": "017ee0f626ec",
+   "source": "Google News: biosimilar",
+   "title": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi®, Simponi Aria® and Eylea® - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjM1cng3eGlHc3J4S3BtSDA3MHBTYzAxazh3a1BvdmpDLXYzRWlRMUJxQlp0QmR1cHdRcHZpc2tEVTlaYkx5U0x2UG5QQThYZFM3eHRkZ2ZrOFFCZEZKVlNZNmZxM3p1bGlCTk9TY00wYVdQQXZCNVEzMDZiNTlPZEpfVkdHUDZKQ0pxRDgtdDg3ODdPWEZWdjJUbzBIb3pjbWc?oc=5",
+   "date": "2026-12-04T21:49:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
+   "id": "b9b47f1b951b",
+   "source": "Big Molecule Watch",
+   "title": "Amgen Reaches Settlement Agreement with Bristol-Myers Squibb and Ono Pharmaceutical to Allow U.S. Launch of OPDIVO® Biosimilar",
+   "link": "https://www.bigmoleculewatch.com/2026/12/04/amgen-reaches-settlement-agreement-with-bristol-myers-squibb-and-ono-pharmaceutical-to-allow-u-s-launch-of-opdivo-biosimilar/",
+   "date": "2026-12-04T21:16:30+00:00",
+   "snippet": "Amgen will launch ABP 206, its biosimilar to OPDIVO®, on October 1, 2028, following a settlement agreement with Bristol-Myers Squibb Co. and E. R. Squibb & Sons, L.L.C. (collectively, “BMS”) and Ono Pharmaceutical Co., Ltd. (“Ono”). Amgen and BMS announced the agreement on ...",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "994037f8ecc1",
    "source": "Fierce Biotech",
@@ -443,6 +497,16 @@
    "watch": []
   },
   {
+   "id": "fc4e639aa610",
+   "source": "Google News: biosimilar",
+   "title": "U.S. Lawmakers Introduce Slate of Bills Aimed at Making Prescription Drugs More Affordable - NAVLIN DAILY",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM3ZxV0Nqb1BOT3M3dm84RXk5cWw4SFkzYk1zNU1IaHR3NVF0Wk51NVdIUFJZdFFXaURKQ1p6RHgxV0JwamdkMUFhVnFMNlNoalhhaS1VenRrUktYam0xcW1HU3pOOC1MRFZVRk8tQnhXWnVlZlo1LVppaE9mN0pWZnJraGtVVVN4S2prYjY4eWxNc1g3X2c0dVUwZE90bVV2cHRTdzJKUEE3YTk3M3NSRjU5dERaanpHckdodWtVdWhKdUxkX095dHF2WQ?oc=5",
+   "date": "2026-12-04T19:38:07+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "5341532b89f4",
    "source": "Endpoints News",
    "title": "FDA plans to revisit oversight, standards for mRNA vaccines",
@@ -450,6 +514,16 @@
    "date": "2026-12-04T19:03:05+00:00",
    "snippet": "The Food and Drug Administration plans to strengthen oversight and quality control standards for mRNA vaccines and other new technologies, the agency said in a statement released this week. The Wednesday",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b004b9c40883",
+   "source": "Google News: biosimilar",
+   "title": "Australia Seeks Feedback on Increasing Biosimilar Uptake, GBMA Sees Major Opportunity for Change - NAVLIN DAILY",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMHBLOGNGWTVHbWh0Q0FONGstQVlleV9DR2Q4bjNGQzM4TURqOHlkdnhTLWJyZE9Nb2N0blZ5cndzZ0tGck5odnc5N1JIRGh4SC1qaHN0dkwtNllmQS1XaFpxbTkyVEt6VlVTZm9oUThOMFF0MGpaSmk4eDlXWDlxbEcyTEtwRTYtM3dKR2xjSl9rOXZkdmxjWGloOE83cV82c1lHOHcybng0U3FDcGFrRUZmSHRGS0tIeU0xOF9ZRkRGaGpvcFRrQ1dUNWNXbGI0Umo4?oc=5",
+   "date": "2026-12-04T18:54:16+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -521,6 +595,18 @@
    ]
   },
   {
+   "id": "1a3c968c2eb6",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Receives U.S. FDA Approval for AVT05, its Biosimilar to Simponi® and Simponi Aria® - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOThYblpoeUlxeUhDc1pLcUs4YnpKVXg3bnpkVy1fc2ltT01kbXp2NHdUTTlFNkoyRkZZWjJiSnRfbGVQaEF4SGJKRlRkNHd4R1lxUVV5LWRvSm5xWW1KaU1VMXZnQ1dnWWl5bDVreHlYQ1lxUnUyNHhGcWZraGxQbll3c0JSNXR6?oc=5",
+   "date": "2026-12-04T16:40:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
    "id": "8ef2fa0ee9c5",
    "source": "Google News: biosimilar",
    "title": "Bipartisan push targets US drug costs with biosimilar, manufacturing reforms - Fierce Pharma",
@@ -581,6 +667,19 @@
    "snippet": "Plus, news about Johnson & Johnson, Incyte and Heron Therapeutics. Roche's 'potential' cybersecurity incident: The drugmaker activated its incident response protocols as part of its standard processes, a spokesperson told Endpoints News. \"We are actively ...",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "c99152c5ce10",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves Alvotech and Teva's Jyelei as Interchangeable Biosimilar to Eylea - BioPharm International",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdEtRZEVlNFEzNk1Nbjg0QTY1aUtiWDFSZy0tb3N2OWpCcFd3VHFoOTlBa3ZIWlhKNEkwTTlLYmdpTFVaTWFEaXFEQ1NxOVJyeGo4dDVwT0xDekNCamtwZlBTTkItZF9FcVRlOWc4eDJDazRwZnc3TkhqbVdrSzQ5VVlJUzhJdU12c3N5cFBFNDNIY3Z3NlJMd3dQV2dkb3h3YktwT2E5LUh4amJHNGNKbjgxNWFnaW5sbExtYmx3?oc=5",
+   "date": "2026-12-04T14:43:52+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech",
+    "Teva"
+   ]
   },
   {
    "id": "74c2f132e262",
@@ -1463,6 +1562,16 @@
    "date": "2026-12-02T11:20:29+00:00",
    "snippet": "Vyvgart maker argenx could get its second drug approved after its therapy for a rare neurological condition succeeded in a Phase 3 trial. The drugmaker said in a ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "36aa20dcfe2e",
+   "source": "Google News: biosimilar",
+   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Index-Journal",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIa1FaalNCWE9RREM3SUZvcUI3OXJaU1NRR0VPb3g3Nndyc0JlVXFaUVpDY2p5UWhfLWw0TlZaUGxBSHIzNVZJQlZJa2dsUVVXQ05ua3NVVTYtNXIxWnB3a1dxZll1QkV3YUlGdk1wcFd6ZTNXVm1kZw?oc=5",
+   "date": "2026-12-02T10:13:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -26209,120 +26318,6 @@
    "date": "2026-10-06T05:00:00+00:00",
    "snippet": "",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d295c175aab7",
-   "source": "GaBI Online",
-   "title": "GaBi Online | Global - Generics and Biosimilars Initiative",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQUdvN3RfWnEzOGg0dXZxY0hiWi00VXhwdlVxM3V3bGVXYnlhd1V0clE5b2x4SmhlWF9rSVA5OHZmdXJrTUc1aEZUZktYSlRiQTJLRk5udEJwaXpEOVE1ODFFMS1ubHFoZXAxRzIzUFpudFlLOVNqbHhDQWxPRTZOQ1FsUDdPY2VKd0YybUpTSEFOZHhUS1pheUE4QWM3SVI0YzhJR1JPeDFyUTNoZVpYZ2plZXNJTUV2cWxTUzgxQjYwY1p4TXZIeUdnSkl2ekQ5bWtzVzZMQ0djTzZYLU9mTmNYWFJMMWVFOTVsSnBpcjByQQ?oc=5",
-   "date": "2026-10-06T01:39:00+00:00",
-   "snippet": "GaBi Online | Global Generics and Biosimilars Initiative",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b70721c3dbf1",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion prices Omlyclo 15% below Xolair in US launch - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fdE5ZRjFJdC1FSFlzWHRjTkgxSWxJNG1BaV9xNjZVMkY2TzNIcUwzNGhNMGx3OXRUX0t6dGRYa3Z2Q21ydFV2NjFTXzdQZFJ5QUtzS0ZwQnhYbFFaRGV0OXhSRTZxR3VVS0hMUFF30gFyQVVfeXFMUFh3b0lRRmtwOVg3VXRKajRDb0Rhck9hTm5BV2hzcFdRb3VkZW80RGVIYXBzNWViN3NzX3dyOEF4b1JBbC1mN0pLbzVaSFhWLTVJRkY0anNRT1FwMy1VMndXSlNKRDJnaDN6Rkg4WW1MX3BR?oc=5",
-   "date": "2026-10-06T01:30:51+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "d6926555b8cb",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Launches Omlyclo in U.S., Targeting Early Lead in Omalizumab Biosimilar Market - Korea IT Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4waUtBSHdweVh1QnB5VG9HaUdnUkhRZjNILWR5R05kQjdBcXRDZ1BaUFV1TGswSThzYWNyc3NLeTAzTmlvUl9BM3dQakwtVGpVMDlKdWRkQlRnQVZ1WVBLMzdTSXpGbWlEWVNpZ3Fmc2c?oc=5",
-   "date": "2026-10-06T01:27:14+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "bd2d4ec26201",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Launches Omlyclo as First Omalizumab Biosimilar in the U.S. - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JRi1XeGh4Y3FTd2NvWThqYUdhLUtNUGpwazNFR3FEeVVPeV9mb0QtVlBmNXR1Rm54cUUzdzRseDM5dF9OTG9aV05rUTBpVWVKX3Z6NTFzSTUtVEIzd0dRcVprWWFUVmVpWktJOExrV2ZiSEFtTmc?oc=5",
-   "date": "2026-10-06T00:35:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "792e16a2d89a",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion launches first US biosimilar to Xolair - Aju Press",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnU0FYXzY5YUpma1VmLUR6bHBTbHI3V2RmMThXa3ZGZ254eEY5d2FQMWxGdS03Z3NfR25hQXR2MzlpaE5fM2JsQ1dSaDNrd1NzUUJMUTJLUdIBV0FVX3lxTFBnU0FYXzY5YUpma1VmLUR6bHBTbHI3V2RmMThXa3ZGZ254eEY5d2FQMWxGdS03Z3NfR25hQXR2MzlpaE5fM2JsQ1dSaDNrd1NzUUJMUTJLUQ?oc=5",
-   "date": "2026-10-06T00:30:58+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "e077b078c12a",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion launches first US biosimilar to Xolair - Aju Press",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xOTZhemtVSXdDdVIzVWRQWko5SFVObl9KLUNBMlZ2WklEWjZUZmVJSlBjbmxGcE03bzcweEpqMGUxTVpJWDhBeFVFSkNvTmFXbFZPWUprSmliMWfSAVdBVV95cUxQZ1NBWF82OWFKZmtVZi1EemxwU2xyN1dkZjE4V2t2RmdueHhGOXdhUDFsRnUtN2dzX0duYUF0djM5aWhOXzNibENXUmgza3dTc1FCTFEyS1E?oc=5",
-   "date": "2026-10-06T00:01:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "4d18fda87913",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion launches first Omalizumab biosimilar in US, targets PBM access - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWJlWnhHdGh0WjVWaThNTFlxekh4WUQ4VV92TXhfU0FHNDJFeTFSUjJUa3pFOEItQVVuQ1NMTGlRNkUtSlB3a3Njc2lPNmpkZno2anZ3WGF4dnpGV3BwUFpBM0hfMzJHdDBvWEFEWWowclVFRS1QamJtb3QwczU2WNIBlAFBVV95cUxQREhQZ2VnTTcybUhkSUpxZjdtMnhCdldnN1dZVmJiQlFQT3ZsNEwyaVhMc3lMLWNoQlNPTmNDelZmRHotbFlaTGQyS2V3STVEQk5YSGNGMmtCaEhBQ3NycnFyRWxZYWxBLWx1Q0I1N0RXRnpYMzFHaDBmRGtuYi1abTBMVGY0cjNqTW9mc2hSUzNjSjhq?oc=5",
-   "date": "2026-10-05T23:55:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "ed87ffd13acc",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Launches First Omalizumab Biosimilar in U.S. - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVlF6Y2pTQnotQmh2WFdRaE9yMENQZEpVT0podW9WNk5QQnhOSGhvQk5VZkkweEhGMjNfelZJT0FjRmh4TXYtaVNNMDh2dnJxYVg0SkxMb0RieEJ6eDhPcHR3SGsyM2NLTG5TVUN6TGc3VjB1aTNTMG1MMmY5N1haTVNMaWk4Uk8ySVpyTUJ2Vkl4TnM5Y2JSZzZn?oc=5",
-   "date": "2026-10-05T23:25:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "d28a0c570f18",
-   "source": "Big Molecule Watch",
-   "title": "Janssen Granted Preliminary Injunction Against Golimumab Biosimilar",
-   "link": "https://www.bigmoleculewatch.com/2026/10/05/janssen-granted-preliminary-injunction-against-golimumab-biosimilar/",
-   "date": "2026-10-05T23:05:35+00:00",
-   "snippet": "On September 30, 2026, the U.S. District Court for the District of Delaware issued an order granting Janssen Biotech, Inc. and Janssen Sciences Ireland UC’s (collectively, “Janssen”) motion for a preliminary injunction in Janssen Biotech, Inc. v. Accord BioPharma, Inc., No. ...",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "4ab910ae4b63",
-   "source": "Fierce Pharma",
-   "title": "HRSA names 10 drugmakers for revised 340B rebate pilot ahead of 2027 launch",
-   "link": "https://www.fiercepharma.com/regulatory/hrsa-announces-drugmakers-products-revised-340b-rebate-pilot",
-   "date": "2026-10-05T21:32:59.432317+00:00",
-   "snippet": "The list of approved participants and drugs is larger than the controversial pilot's first attempted launch. It comes the same day that CMS launched a soon-to-be-mandatory data repository for Part D 340B claim submissions.",
-   "biosimilar": false,
    "watch": []
   }
  ]
