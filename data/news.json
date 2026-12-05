@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:53:17.430195+00:00",
+ "updated": "2026-12-05T11:52:02.802462+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,16 @@
  ],
  "items": [
   {
+   "id": "bd73834b5803",
+   "source": "Endpoints News",
+   "title": "Roche’s big Alzheimer’s bet; Drug pricing protections in licensing deals; and more",
+   "link": "https://endpoints.news/roches-big-alzheimers-bet-drug-pricing-protections-in-licensing-deals-and-more/",
+   "date": "2026-12-05T11:00:43+00:00",
+   "snippet": "Welcome back to another edition of Endpoints Weekly! We hope your Thanksgiving holiday was restful and just what you needed. For those who celebrate, we also wish you a Happy Hanukkah, which started last night. ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
    "id": "ce26859c53b4",
    "source": "Fierce Pharma",
    "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
@@ -82,6 +92,18 @@
    "biosimilar": true,
    "watch": [
     "Amneal"
+   ]
+  },
+  {
+   "id": "12c6cdb4c116",
+   "source": "Google News: biosimilar",
+   "title": "Teva wins FDA approval for three biosimilars in immunology and eye care - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQnY4dGk1Y2x4VjNsRm9pNEZpM0EtcEl2VzB3SGtiY1FTeFRpcWUxa3pjOWNab2NRMjFmUmRyTXFlQ0U2WWxTWmtzdFdHYndQcWE2bGZ0YmNMMGZBR0Zyc09VVWQtUndkWjc5QVM2dHdNa3dqeEJzZGdFV3VpQWFaRUZNOVZMM05LYVI1eGpfaWRhOV8tNnBvak5qVC1SZWZVOGFTc0FoeFF3SEs5UThOaHQ2MWJ0eXZ1TTV3NF9EdzlNekJtX0JuVG13?oc=5",
+   "date": "2026-12-04T21:55:48+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
    ]
   },
   {
@@ -607,6 +629,18 @@
    ]
   },
   {
+   "id": "a901c9e93cda",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Receives U.S. FDA Approval for AVT05, its Biosimilar to Simponi® and Simponi Aria® - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTFF0ZThDU0RnTm93bFFuQ1NBem5mT2ZiYk5NUWpjRDR5cVI2dExyWDdaMzc2NGxZX2lRSjY3YWtYSXNsRk1rYnpialI3Y1Zldzh4NE9oZ0NLVTZyTllhTEo0ampGUVBMNGFDcUZIQ2ctN1RJT0lfQS1uN3ZGU1cxT3VCR2wwaXVi?oc=5",
+   "date": "2026-12-04T16:40:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
    "id": "8ef2fa0ee9c5",
    "source": "Google News: biosimilar",
    "title": "Bipartisan push targets US drug costs with biosimilar, manufacturing reforms - Fierce Pharma",
@@ -646,6 +680,16 @@
    "date": "2026-12-04T16:01:02+00:00",
    "snippet": "Jazz Pharmaceuticals said its experimental drug JZP6979 reduced seizure frequency by at least 50% in a small group of patients with a rare form of genetic epilepsy. The results came from the first 11 patients ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "e3d0267a9507",
+   "source": "Google News: biosimilar",
+   "title": "Advocates Urge Congress to Pass Bipartisan Biosimilar Bill - RealClearHealth",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbV9qdUxVRDJWQzl6N0dybHlZN2ZJSnpnOWk3bHRxRzVYd1JUMFg1SDNpV2ltZG1Ubno3RGtLVXltWVlXMVl6U3dkeEIwVFl5NDhINkYzSlNpanVjYm1jUnI3NDhSSHV1b1BkZ1R3UlpqQW1feGtYN2JUOVdXY2pveXdDNzhoSjVrRUdxeDd6aGpyOUxuVUZaRHE0TFRFWHlkX3BfODVNLXpRWjhOcXVQUFEtM2k?oc=5",
+   "date": "2026-12-04T15:44:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -776,6 +820,18 @@
    "snippet": "→ Alnylam’s search for a new commercial lead is over after less than a month: The biotech said Thursday that it has hired Alisha Alaimo as its new chief commercialization ...",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "f1e498c5e796",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech receives FDA approval for Eylea biosimilar - Biostock",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLUxIbHpoU0NndFU5S0lObW5UdWhHODVVUzRXWkcwdEVFaDZfMkxUbExRRDF4S3VuamIzSURHMy1YQ29Dbmsxc05NT0hMaXhHcE0zckZfV0djQm9CWlRJZFJFckNxVzBKaGt2bFJWQkQwaUg1VzdWNU1QUkI3bks4Qk51T3V3bldQMVE?oc=5",
+   "date": "2026-12-04T11:07:13+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
   },
   {
    "id": "0a7d2edb4c9b",
@@ -1180,6 +1236,16 @@
    "title": "Biosimilars Can Significantly Reshape Economics of Advanced Care in Oncology & Immunology Areas - www.lupin.com",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM1JMLTRqeWRNdzhfMHlEN002aFo5eURFd3Ffb0Q1dGNSb0dxS0g0RWZaWmNTZXdjVEFlWExpYkxmSHo3NWNObTZrTTU3enhkX1pmSWpCN1gzMXJfZnA4M3FodjVXMm9SWFI3elRTSzFraV9iZGxwZVdVbXNPd3h3MVd6ak5DVWZWSktxOFJOaThNV0YweVo4cW9kYjFtdWtfOVNyRnR5c0FTcEtmbDNWREFoeHJlX0hiQ3BxTy03aGF6V2RMNlVneEpMcVY5ODZvLWo5TQ?oc=5",
    "date": "2026-12-03T09:19:04+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "999a1c380715",
+   "source": "Google News: biosimilar",
+   "title": "Korean-founded Amgen to launch Opdivo biosimilar in U.S. in 2028 - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPRjUwMTVXVWRmZnRBelZBZm1xbHVMOS05NUhiLVhkRHJOS0lsT3RVQXVIN2F3bkw3VDNTVmlGNUhDQmxKZFJKT1NaVHZjZlVFS3g4YmItQzEwdWMwWkRzNHFFLUtXVUpDR2lnandwREVFTWc?oc=5",
+   "date": "2026-12-03T09:08:18+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -26006,318 +26072,6 @@
    "date": "2026-10-06T12:00:00+00:00",
    "snippet": "This podcast explores how leading Alzheimer’s experts are working to bridge the gap between clinical trial design and frontline care.",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ab6b9a6e075e",
-   "source": "Google News: biosimilar",
-   "title": "Kamada launches two biosimilar products in Israel By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcGxNVy04emc2d01yY0M4ZHdLN3lfSkxBamlKWTIwQ1hhcmF0OWVrekF3UEs4dDBmZkFKWWZzSjU4cUtHejRYaVRaQWVuTXNTU181ajVHeWd4RVhEVkdFNlpCN2FRNzZrT1BxSE5BUk84U1pJVC1BV3hOcmxGcmlPTjNCZFRfWG9yV0dvZmNRd3d2VDJWQjB4Ujh0Q2dOX0ZyY24xUlBjYWtCdXkxcHVB?oc=5",
-   "date": "2026-10-06T11:34:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "366021884036",
-   "source": "Google News: biosimilar",
-   "title": "Thriving in a Genericized Biosimilar Market: Winning with Cost Efficiency, Differentiated Portfolios and Global Partnerships - geneonline.com",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMFNiTmc3bGtvTnBjSk92QXhZVFphYlNldWlKRnZreU9OdnE2SDV0aUtrRW1YU1h2NUtXVnRzcUZ1R3p2Q1J2c19JSFUyM0M1WVZhNHIxbkQ4a2RDZjZQY0VERGdqV2RsYkpoaklUQ0FEN2lldFFma0QzaUpydng3QUN0WFdETUhFV3NCVW90Nmw0b1JNM3R3R3RxLXZ1cVdyTUVEMmlud3pXd0hiengzNUdyWTFnaFZRSENwekRwVUJTN0xVcDBpamluYzdOZzdFQ0lyMXg1T043NDMzbjV2VzRHUm4?oc=5",
-   "date": "2026-10-06T11:15:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "df0dfaa3ff36",
-   "source": "Endpoints News",
-   "title": "AbbVie, Genmab trot out first-line DLBCL win for Epkinly in challenge to Polivy",
-   "link": "https://endpoints.news/abbvie-genmab-trot-out-first-line-dlbcl-win-for-epkinly-in-challenge-to-polivy/",
-   "date": "2026-10-06T11:05:14+00:00",
-   "snippet": "AbbVie and Genmab said their T-cell engager Epkinly passed a late-stage trial in first-line diffuse large B-cell lymphoma, clearing the way for a potential market showdown with Roche’s antibody-drug conjugate Polivy. The companies tested Epkinly ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2e09008d38b5",
-   "source": "Google News: biosimilar",
-   "title": "Kamada launches two biosimilars in Israel, eyes $25M revenue by 2030 - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjZCWmZyd3BkaUZGZ3JEUUtYT2I0QkdzOWNFd0pMWko0elduTnVmb2RGNEU1ZXV1WWY0SG04eEs0Nk0zUUd2YUZfakhpQjhwYUI3ejFTVElZczJ3dHZWWVA4ZWJ1Q0UwZVpNSi1YOEF6azRDRlJpc0JsX0RZazlUYm1JRVFsc18yQWNsTDhXcjQtdm91d3FsTTk3U3hJQTQ3aVNyS0FBRjBNcVY4N0syOTdybWI3UlFNRjJsZVFCUG5Hd2U2OEE?oc=5",
-   "date": "2026-10-06T11:03:31+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "14390e84252d",
-   "source": "Google News: biosimilar",
-   "title": "Kamada Announces Expansion of Biosimilars Portfolio with the Launch of Two Additional Products in Israel - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQm02dUtWU0xrWlZhODJzVEZZSjN3bUt1d3I2V1NuQm4zOE1fSWpGLXVpYkp0RUZGdEZ5bFNCX2NiTlphYUNLaVl0R01wTlR4YzZyYXdITGhydlhoSlZVS2kzNUhNRVc5Wk54cHJRa1hvLXBhQlJaSVFsWXpuYjdQMWRudnhGdndHeXdyZ19uX29SVncxRUo1dV9haVFFcjVmQmJkQW1UQ0tsZ0tGTkRCcFAycUV3cTZFeXJVam9YT3FwN09iRC1xaFVQZ0dMTG5vYVFvYUlnZ2VwaWozOUREamw1ZnBjb2l1VEdZWVd1MGVQUGZacm9yMlU4cHQ3MFl4VmQxV0dkY0Znd9IBjwJBVV95cUxPOWs0Q0tpNVAxazF1ZUo1UzdHYjBOcHFEMWZhUTYwdDZxb29lcHJsQzBQeGxwT3N5S2pvTGZ3MDFvc2xiTHZDY2g4YjlHaXRmb3JTcTVEQnJINGdCOXlqZWZrVkl2dHJSVElRUUFjQ0NkQnpkR1B3cnNnWHhpcDN2TUJybDQ5RDRwR0JBNElyOTdBQjBYOTdmOHRGMEdGXzgyWTFCbkE0dXVoM0ZJOTEwSkFXejlHazQ4bGJ3ZnA4c2RQWlFxUjVkT1RKNzNteVhFWjNtMmkxY01QUmptdGZQZ3lpV1NzMVNOTjd1UnpoT1VIUHhycVhaM0VGUkpISzNEUlVTaG1vQzQteGV5U1R3?oc=5",
-   "date": "2026-10-06T11:02:53+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "dbe43e112aa9",
-   "source": "Google News: biosimilar",
-   "title": "Two drug launches in Israel expand Kamada (KMDA)'s portfolio as it projects sales through 2030. - Stock Titan",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFB6N3BTS3Q2bW14X3UzNElvWk9hSVpreWN3VFpjNW5ySUlzV0pzUm1PU05TT2lCdWQtNUJZS2tiYUNyYTFvY2hwT1hlTGx1clBCaWJzdUNoNG13MVo3YXIzUy13dUZRRC1UbHV1ZndSZDRRMEFYWlVCTVNmejVISFpYSGE2eG9IaUZPaHlzeWpEamJ2Sjh2QjZTU3MwUzFUck1Pc0VtRUFRdw?oc=5",
-   "date": "2026-10-06T11:00:57+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bd4735b5dcac",
-   "source": "Google News: biosimilar",
-   "title": "About $20 million to $25 million a year is what Kamada expects its medicines to bring in by 2030. - Stock Titan",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmN6WExWYlRoTExYb2J0N2tYZDlMQmtNMzRNaGR1RlVCaXBKVFFqMTVXRUdvZ0JxaEtQVlIwRmxyOFRsX3p4Vk5lNFlJLWtUTzB3Z0FXQlo1cmpnLUhDSlBfWlFoRjA1Umk3SWt0SVlvM1RzZ2dwSThsQ0VadGhXUlNzLWUzeXZCdFFzYjNRRG5HaUVtTkNLSk55UmFpN1RDb3dydFl4R3M4bWtVc2lfeUhZNEk4dG41d3dZeTJCNA?oc=5",
-   "date": "2026-10-06T11:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1442089da31a",
-   "source": "Google News: biosimilar",
-   "title": "Kamada Announces Expansion of Biosimilars Portfolio with the Launch of Two Additional Products in Israel - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbWtycVRMUXRsencwd3lCaHBSNUw5aEUzdFFYeXlDTkRibklhM0ZUV1AyVlcwTDMwSlA0MTgtSDdQek54QlppczRNRmxpdU81ZGJkckRlcjFKUTJUTDJGbW95WjlaNF9PSmd1VGVzbWlITlBXOUxocF9nNVJYVW9BeTBzZ0RnaTJKQkpCVlpEa2FOWWttX2NEdnJzWmJEbGw1MUFrQ1NwSmpsZHBiaVlHOWY2bkhmTU5xT3gxczZwU3luNU5GVGw2SzlpeU5WUDhiNmF4UUFrUnpabUZFSm00d0dIVWs1MmgweFVMLUVyUjljTnlRcVVQbXgxZzMxLXZvRVRRV29fUQ?oc=5",
-   "date": "2026-10-06T11:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1af7bfc491c0",
-   "source": "BioPharma Dive",
-   "title": "GE HealthCare to acquire Sofie Biosciences for $945M",
-   "link": "https://www.biopharmadive.com/news/ge-healthcare-acquire-sofie-biosciences-radiopharmaceuticals/832182/",
-   "date": "2026-10-06T10:38:00+00:00",
-   "snippet": "The purchase expands GE HealthCare’s radiopharmaceutical capabilities, helping manufacture and distribute time-sensitive drugs used in PET imaging.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "486f97769570",
-   "source": "Fierce Biotech",
-   "title": "TRex Bio stomps toward $111M IPO, as Retension and Lycia also gear up to go public",
-   "link": "https://www.fiercebiotech.com/biotech/trex-bio-stomps-toward-111m-ipo-retension-and-lycia-also-gear-go-public",
-   "date": "2026-10-06T09:30:03.318537+00:00",
-   "snippet": "Eli Lilly-backed TRex Bio is aiming for a $111.3 million IPO, while hypertension-focused Retension Pharmaceuticals hopes for a more modest $33.8 million and protein degradation biotech Lycia Therapeutics plans its own listing.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f7010d25d3bc",
-   "source": "Endpoints News",
-   "title": "Lycia seeks IPO for antibody degraders as TRexBio, Retension set terms",
-   "link": "https://endpoints.news/lycia-seeks-ipo-for-antibody-degrader-work-as-trexbio-retension-forge-ahead/",
-   "date": "2026-10-06T08:21:13+00:00",
-   "snippet": "Lycia Therapeutics, a protein degradation startup built around science out of the lab of Nobel laureate Carolyn Bertozzi, has filed for an initial public offering. Two other biotech companies are also advancing their own Nasdaq ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5503e73c3e9a",
-   "source": "Google News: biosimilar",
-   "title": "Kamada Launches Ustekinumab and Enoxaparin Biosimilars in Israel, Doubling its Biosimilar Portfolio - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1dwWXJQdmJDM3hTNy1TTHFhS1A4QzBRbHhXZmdleDdMZkJ0b2ZESzlwWHI5eDQ0WDA5N0Z1WnpKYlkzaE13UjlfZFBmQk1NeS1LQjFiUWxJMllJaVY1ZlNkcUdMMDI4RW5XcXdDMWU5MjNqSUIxODVzdTNrc0U1bk5LSUY5VmF0TEEtVlRlcjI0UW5LWkdCMVlsNGRCRkdJcVNiQnd2UVkxcUROQ2FzRXk2ckNTNEpic1NBVFR2ck43LTR6cGtaTG9DLW9qLVQy?oc=5",
-   "date": "2026-10-06T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6d39dcf294e3",
-   "source": "Google News: biosimilar",
-   "title": "Orion and Qilu Partner on Biosimilar Pembrolizumab in EU - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc1JwNF84TXRPUTExbERNRVRaZkNfblNJanQ3ck1MbmFTUHFDYUJ0NEQtSFZ6d2dzQzg3YWZtTFJaanM3d2RQZ2tqSkNBVnh4aHBVMUNQNGR3WFNxMDdWdFc4VjN3Z1M0ZnZRSF93Z0Q3RWJNMlNtMTZjNmNuQUttS2ZFUXY3MVNjb09mZ2N4Mk4xWlh3NjBHcg?oc=5",
-   "date": "2026-10-06T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3431989e8bcd",
-   "source": "Google News: biosimilar",
-   "title": "Orion Pharma announces agreement with Qilu Pharma Europe for pembrolizumab biosimilar for European market - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV3JET0VFRFVONWROcEpEYWhMWHhocUNJME5qMWRZdHp6ZkNPMUluU2M1QnVYRlhScGowWWF4UE1IMl9NZ0JaUFVSM293cjdkZHdoMlhHSHNwZUlzdFhaOHVfakpmWVVYQmlwMXh2VkQtczZnSWJPODkydjJHZTFmdnVxdzdSNjRPMHdzTEF4Q0I5RXFSVUxzUk5wMDdHdjN2MGJoNG5Ebk9PeEZkMlRaSWZsZ01NdVlOUFY4XzFiSDVuSVpCMi01VERTRHJSMDAtU3otTi03czNTN0JaYzZOVzJ1eWY0VG5fanJacV9EZVhYLWliTmFJ?oc=5",
-   "date": "2026-10-06T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bfe15301738e",
-   "source": "Google News: biosimilar",
-   "title": "OMLYCLO® (omalizumab-igec), the first and only FDA-approved interchangeable biosimilar to XOLAIR®, now commercially available in the U.S. - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPdXJCdXI5RXZ4OUxTRmZMMkFzRGlrRXNMeUkwT2JqaUlwX2R2bHJnSnBKWFFpMWVrWWtyblpJRW9XelBWRDlBMk1YRW9YQ2FCWWVDR3UwWGRqOTFhWHp1UVhOWnpYbDRzR1J4cGlOZFZIejdHSTB1U2Q1VDZ3LTBLQ2RzZHVOaTdReFJ5U1pZUkNyQ1htMU1aS0EzNkNEQVMtRjRHOEZvSzJyVHVoNjZLbmoyUG51Q1FqNUFyeE9yT1lSWUFBSnNWelRaQ1QzRlo4V05QVzM0VDNENDdScE5SSmVHNzBwWWdnMlNqV29PeE1HYm5mM2pQV3A0cVl2ejFJTGwxRGs0cHdtendIVXMwVEltaEhtY3l0TDNGcG5sUXRYVFRTYTdibmVnZGlaRS0ySkNSQlN4WXFQZw?oc=5",
-   "date": "2026-10-06T06:12:26+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "33b4317b550a",
-   "source": "Google News: biosimilar",
-   "title": "Orion Pharma announces agreement with Qilu Pharma Europe for pembrolizumab biosimilar for European market - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYjRMN2lmbVdqcTAyMFo4NWdsN3VSOEh4TnZVTmN0dmk4T3RPZURQMVBDUGNrbHRWNUF1MmMzZWpvZzVneTdneVZhZDUyUFJGT0IzRmNvYndfZVFIV0ZJVlR3MkhLRThjaGlZU1FBWk45TWxYZWhUbFNzUzVxLVktVno3UndRNXNIM056WGlldHo5QUdsZF9xLWFodVpfb1RlN05Wdl9VNFFwQ2lHaWUyaWhUNGZUMk53WlYtczRvcGVaeFp5dWoyV3RrbmRJc2ZiaENRMUprOUZoMU5DV0FqMzFOd0VjdXVKVXYzdkh6cGR2WGRiNENQQndMVExjekE5SmU0YVNWQkQ?oc=5",
-   "date": "2026-10-06T06:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8465e7507d36",
-   "source": "Google News: biosimilar",
-   "title": "Orion Pharma announces agreement with Qilu Pharma Europe for pembrolizumab biosimilar for European market - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZVRCMnNHX2VYZ1puMmJPVGVrcmNZbWt3VGRHV1JEYkJnUlEtaXBFakQ5WlN6UW1PNzU1akRtZXI2dklyTWU3X0Jjd2Q0bkNMWnFQMkxsanpfVmhnZVRvV2RpdGNFLWVueEVaLWxhRHZkZmNlZUtMSWZHeDRJeWNzRUNaajV5MUk3bFJSS0xtcDlnQ3pGcUh2TzhDVUFfRTQ?oc=5",
-   "date": "2026-10-06T06:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1f161eec0300",
-   "source": "Google News: biosimilar",
-   "title": "Germany's Formycon Adopts AI Technologies to Optimize Biosimilar Development - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNW8wQl81eU5kZldKNzA3ZDR5VGVKMGZ1bk9jNlcweFUwUXNwYjVoeHZVREJpZnhhQjdRcnh3MjJ1QU9FOGJaWlBIdWlZRVZjZXRGWXo1bERLR2plSGpjWnpPRUFnUVhITUNnTHMtNmpuT3lsaGlWZlBSbTVRZVROUFpnMGgwQWlIRV92SGNlWHZwVGgzUVpZU0hOTDQ1ZkpMWXIyazZMZHB4UG5NSTNhTmU1QzV1QTMtVjQ3bzJYdVg1Q1FJR3RWVQ?oc=5",
-   "date": "2026-10-06T05:24:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "cf26a56fd8f0",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - NEW Media Inc.",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3dDJzUnFueVplOUN0MHE3TlM0LTJaNWplV2FIVHBEUmt5eEhmRkdveDNvYTlpaVJ5aUdDQlNDY0tkVmhQa05xYkZkTWMzc1hrYng2R2JIa0h5MVdhUVE?oc=5",
-   "date": "2026-10-06T05:04:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5dad0045c2d7",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Daily Courier",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQYVJxUjNrb2FTUkFELTRZVTd2UmlqQnpmcTlRTU5HUDlLdEhDNzJEU1h1TWQwSlgyYUQtVWRPZnpsdnY1OHB3Q2szRHduaG1TVlpVUmlPWmdGUHBRV1V2enZTWUhhQ1FVaGxwd3FoekFmYXZvM2Nid0g5S0VOOHhaaXFhbnlWX1JRNk5LanN2Nld2a3dXVHlMR2JlOXhHcFF4MUpyMkVRR0JxVnpta2NKVXZsS3ZvWEp5TDlqQncyRlRHR2hPYmVGUV8zVV9LaElTOEtmdUNOajBkaGJXS3Ywc2EtNnpmYlQwbm1WR0c3ZWpJTTBGSC0tZXo5QmY1ZHZVSjMxcEF2VkpwRHQ0bEhFV0owWQ?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "ee8fbace79df",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Delaware Business Now",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSmhBY1RKMHkya09hSWxFNHo1MmhpMlhlOS1QQldHS3VUQTh0OGhGR3NibXQyMHd1ZHhENDVJeDVndEplRE1SNkYtYVFibmZaOFItck9HYVIybS1UNlRXdGw1VGFZQmh3ZUc0cGFQYTZQT0xNS2FrUzBaVEhDTXdZSHJGZWlERTZXZjdrSXREVF93amNGVGtMUmpMdXN3ZTVMYzNGa2tjcUtncHhHOG5JSlprclFjcGUtSmxXN0lGVWdpTXJCeXc1QTRxWjZBVXNSRXNpMXo0Ni1paDN2c2pCbkN1cEpVOE91NTlIZWw1UzBtMGMweUFEQmVBd1lLQTJyTjBjRTdzcTUtMXotcGZKSjFtSkdOTm85TmE2dA?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "59da0cf7f636",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Buffalo News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjFMaWlxZ0ZQT29FRDlpTGFfOXJfLVU4T1JfeE4xcDhTQ2M3VW9VYVhIMV9UMmhSWjZmdThaeWNkUGNjcU9OdHpDbUQtdEgwNkFNQkpDRHRUVmJMV2pvSzUwWlVzaDR1TWhoTUxQNTVoWUpuT3puMTR0OFUxR00tOHk2bFRZMHM2U1J2UG1jYkdjTGtIcURYbWppYUdEbU9ORzVyYkVsZXdqaHltUWc?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0abcce4205d5",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Sioux City Journal",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3pBbDV2b1JybXF0VlNJcjJGNGxJNTVMemlDSkxyaldKZ3hTU1VLdFZQUXlHZ0dsczBFdzY5bXFOMG1lSmNRenp6X2pFOVV3VVk5U0pYNWpiOXU4MGJ1RFdWM3htOEpnV2I1S1ltQTlTd01rdGxjMEdjT05qbHprdGVTMktGMXhZeXNvZVZPRFFMQnBheXBnTVFWZ2oyU0pWX0RMV2V5a0tFVVA5ZFpZVDI3LVA?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8e0ab8fdeb78",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - chandlernews.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVm50eFllbUg4NmJQMHU4STdaV1gtdnpZTG1kQUsyTU5pQVhMZ3p3TEIyZTJVb1NTci02N200eXRDbDhhUVBFSzFCWEhwU240VEpWMDZ0Zlc5cDZWQldOWkpxeV9QYVhYWXdpbnFYa3hfWTlPNGpmeDFybHFJTDJvdXRUUm1tVEZaTmdxNERLZDVMYkRTQ25nQmRoSEgwQzl2V3B4eV8xcXN4dEdqTmhucDR6aTRNNjdmU0hIcmhsa2tabTRMZnVBSEdpNU9rM2UtSy1mZnVKZGJsQ0dHdEVtM2h0X2MxUU1PZnlDUFdpV1JDLWVNd2NVQndMSVdqSkZoY2xkenpyaExVNVBtZWJub0poYw?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "20d8b8a9b7b3",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - cherokeephoenix.org",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQQWdGSUpCSENDZzhIaUQ1bkFjOWszcmllWlVHc1dnSmZocTdqVkNvY3g1S2tWQlN4bE5xankybWhDTDJuTzJOcG5sdVZTRS1xUVF3UFZfMXhUVDlqWFlTSmRxakk0b1FiNW15WWZpY1FYR2Q0aWlfcE5qblU0bnJhSlppLXJ5ZDhFS2c5S2RQMFBGQnhMVE9MNW9wT0NYTTcwOXRUWW05WEZjOWtlQ0JfT2hoN1NLYWRLc2FFaUFaWms2Q080dnZuQVdJN3dIbkMzNUdPM3FydVZIdURYYnkydFdBcXNpeGlldndSMEs2TzVxWkdjZ2toX0NCMnZ6VExFS3MtZ0VJejhfOXI5ZGdWNXA0TE0zM1k?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "08674c36c323",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - News-Topic",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNa1gyekdtZGRJcEkxM0ZCelIzMFNnSjU3eGx3MklnSzk3WnhpQ2NfcWUwN0d2S2VkU21SMjM0UWtzM3pJTjUxRnhVVTVJbWt5M0dkem42bWZxR3QxWDQ3Y1Boam8weXBPcDdjeVdIMjRsQUlJNm43MDFmSktHZVRYUGh3cmQ2bFBfRS1Kb0xjLUlKZmNNYU01bW9vVWRyc21va3hUSXBhU2dId3lkZEQ3a0otM09xRmg3Xy1GUDExUE1EQ0J5VG0wdnVPbG8wdEtwNFlQVU96b041aXlUa190S2E0UVVhekF0Yi1BOE5nU3I4S0pOT18xdEdLekN5UVozMldieHRzY1BWbHhlVmNjMXNnalM?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "f280038fbe1d",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Williamson Daily News",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdl9oazhuV0xSaVlUYlNoeWxXMFV6SkFodC0zZDhWTTV3V2kyX3lRY3ZaTGlRYUhDZHJlZ01TMUdyLTM2MUdLZFBzR196SmJ4aUlSUHp1QVJKYmFQTjB6bmc4cnN4REltNU5OWExDS3ozbVdGLXVQN2ZaN3ltZWVnZ3NfNmFfWXEzdUpiOGV3eDZzX2x0LU9zQWxoRDJVcFZVYndacnZzM0xMZndvZkZ2QXpsSEtnOHlVTEp5MnlxYkYxOERnYUNQaHg0NllZZXdrV2xxSDhxdXZUQ2pQbnNVZXpYNGJGNnNhMkduUVdBYkFXTmpnbVdtODFacEVDeUhmWC1mVnk0V04xdlFKaW5lWGg0T0k5TXZlbnZONg?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3aa8db5ffe3e",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - KTBS 3",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTVczZ2pDTko2Y0dvRGJYY3FrdkYwMk02UTZ5ODlOcnY2TG1uNnB5eDZndXJZRW01Zl9oTmltSU55cnp0R1A2bXRsclRyRHBKRDNmUWpqcjk4QU0zdzJBTUlYdWpCWTdraWxfU3FSZzlQQVc4VEZJamlSZldWUHFPMnN0Uk85eXZ2N1I5Wmo4cF9lSVZVb2ZJZENkcGpOX3Q2SThhN0lLcEx2VkdIQlgzRXlSSXZuMDdDN3NEcC11Y0IyelVNYVlsMFI2eVBvWDQxdDJFdVAtLUlrWFBLVWZmenVtaC1LSFRXWUxtdzBqTGM1RHdDMlM3NjdENjhMbXdQMGZWeVA1UGY?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "f809bbd9ba7e",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Omak-Okanogan County Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYXNJaTNtLUljVFdtNG1EcjR2dmlZeWxvc0R3UDViMFNkU3J2eVoxd0V1ZUI3S2dvbW5iZW5Yei0zQnNlRDR1aEZzVlZEOXRtX24yMy02MEs1YWlYS1YtZnBQeko2TzVsdmJaM3FqaXJQRDVQNXh3R0psT2dTcDVGSVMtUFhOWHJEOHc3ZmZrM0hKcjQ1VjZzSEJOTTRTNi1ENlFJSTBpNmhjSWsySXNDVk9LQ3JnMkx1V2lCUnJOUDlaekExcjFiSFlCWkFDWXNDTW92cVdjVl90bFkzMzkxS0dlOXpPR2xKN1ZnTnJmeVdnRHBQY2xqOUNfUkhFeVhuWE9LUk5fNmFtY04waC1tX1NEZVY?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1811351b15a9",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - KITV",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdVM3ZlNEVGxKUlRoVDIwNk4xbldMRG5MbDZfUmhvQm9ISVJ0M2RPZTlfUE51VGdOX0hKVXVlODJ0a0V1Q3BwVXRVUjAxUmh0YnNMalZoOGN3UmR3aFR6SzNEUnk2cC1zdnQ2RVdOLVlqQUlNMnhEYl9uRWhaU2VBdmpvRVJTYm5xV2hKYTYwYkJiXzhWeUVNRUNuNmx3ZGRkbFE0Tk05Z3d3dGY4MmlvT29rNVF4Z1prYklyYktXZldhdzAzX2IwVTFxVEF2bWdDdmxlX2RsMzhYWFdpSEYzUm9xYi1PN0k0QUxOUVZVVzAyNVk3NzRXZVU3TVdKSkJIVnoyZ094Ulg?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "9bc855ff2730",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - WKOW",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeEVpVkF5eHI5STVPNVZtR3RieUJKUFZORF9IWUVxNDRwVFBDSFNvbU94b0hqc1o3RHgtV3EtSDRicXlqdGlPUEdvOGhLVWI5c1ZtMGdONExOSDFROHhvTzQ3RE1BOGJlTzAzaFd0ZnhtZmljVUJSTkp6NG50dU0zNF9ZT2pkb1RKd3lQNUVraXA1bUtTN09ZYkg1engzNUFlb1BibmtGM0xWQzVfTmZZcVFaSWZuX2djT3pQVDBTdE9xMTZ0S3Rxa2dtZTd0NWIxeUpGY0V0c0NxLTZETGFaVVBqN1Rkd0hJaFlOSTFzMkd4aUtKeUIzN01vMVl5aTRxR3VBOXdhNkg?oc=5",
-   "date": "2026-10-06T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
