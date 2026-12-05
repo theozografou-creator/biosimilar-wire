@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:52:02.802462+00:00",
+ "updated": "2026-12-05T20:26:00.829686+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,18 @@
   }
  ],
  "items": [
+  {
+   "id": "fc9adf9cfea5",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech wins FDA approval for Simponi and Prolia biosimilars but gives no launch dates - Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0g4RnJGQWY1cXV0QUZGY0oxNHdTM05hMGd0RW1vVkJpSmxfaTBvdFUzX3JvZFZJZnZTOWdLOEhreTBydmdFRGtnWTNHX2NINnkwdEpUTjBSaHlLSW9XR0tNb3BIMGdvM05LbnppMVVSRlVoVTFKMHF3V3pOWWlvMkhnNVdIRmRsVGFhWg?oc=5",
+   "date": "2026-12-05T14:53:22+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
   {
    "id": "bd73834b5803",
    "source": "Endpoints News",
@@ -881,6 +893,18 @@
    ]
   },
   {
+   "id": "f8a0ac2a29b4",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Wins FDA Approval for JYELEI Biosimilar - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZEdSTlVfeTNEam9iUFdUcGNMczh5dmhBRlRIeDktaGZkNnZYby1GeTBJdm9Ca3NER2FQeXkxYWlUNEh0SUJlaHZjcC1XZjZVUWhiY0hnalU4d3hURk9pVzh6QzJQQ0RuZVZaRmc2YkVKaUc4cFMtX1BkZ2N5OE9CUnlmbHE5VGQ2M1o0RTE2amUyZkowX056V3lmMUhhaHd3blY5dmZLS05kbXVTNkE0b2V3b3YwOGJuT1V3OUpmNExORm9zb2o5bHVFY0ZodTV6cVY2UmtpZHNjV0E?oc=5",
+   "date": "2026-12-04T08:52:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
    "id": "4694c2434d29",
    "source": "Google News: biosimilar",
    "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea® - The Manila Times",
@@ -1144,6 +1168,16 @@
    "date": "2026-12-03T14:53:27+00:00",
    "snippet": "JeYou Pharmaceuticals has raised a 1.7 billion Chinese Yuan (about $255 million) Series B to advance its pipeline of more than 40 assets, including at least 10 that are already in the clinic and one ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "a4ece0fea16b",
+   "source": "Google News: biosimilar",
+   "title": "MS Pharma - The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NaTRCSGlsUm16NmtZX2lNMXh5S3ppenFhbko2bW5NdGxaLWdIYTZ4cjZmUGhDS184MXBkeEZfUWNkSUtrSjZOV1diQk1jdy1lenh0blVIMHIyT3JSWko2aEd2Q0JqZw?oc=5",
+   "date": "2026-12-03T14:19:40+00:00",
+   "snippet": "MS Pharma The Pharma Letter",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -25759,318 +25793,6 @@
    "link": "https://endpoints.news/utah-steps-up-ai-prescribing/",
    "date": "2026-10-06T20:26:16+00:00",
    "snippet": "Utah is way ahead of the rest of the country in embracing AI in healthcare. Now it’s doubling down. Utah’s Office of AI Policy operates a regulatory sandbox that gives startups and other organizations",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "73241701244b",
-   "source": "Endpoints News",
-   "title": "In DC, a secretive new thorn has appeared in pharma's side",
-   "link": "https://endpoints.news/in-dc-a-secretive-new-thorn-has-appeared-in-pharmas-side/",
-   "date": "2026-10-06T19:00:20+00:00",
-   "snippet": "What do the Seattle Latino Chamber of Commerce, the Venezuelan-American Republican Club of Miami-Dade and the lower-tier professional men’s soccer team Akron City Football Club have in common? They’re all listed ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "70a198afc09a",
-   "source": "Fierce Biotech",
-   "title": "Abbott nabs FDA approval for new CardioMEMS HF System that allows heart readings to be seen at home",
-   "link": "https://www.fiercebiotech.com/medtech/abbott-nabs-fda-approval-new-cardiomems-hf-system-allows-heart-readings-be-seen-home",
-   "date": "2026-10-06T18:30:37.723892+00:00",
-   "snippet": "Abbott has been given U.S. clearance for new updates to its CardioMEMS HF System that allow for patient-facing capabilities through its CardioGuide HF App.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d2b35fa41eef",
-   "source": "Fierce Pharma",
-   "title": "ViiV girds data package for Cabenuva in competitive HIV treatment market",
-   "link": "https://www.fiercepharma.com/pharma/viiv-girds-data-package-cabenuva-competitive-hiv-treatment-market",
-   "date": "2026-10-06T18:30:37.723892+00:00",
-   "snippet": "As competition in both the HIV treatment and prevention fields continues to mount, GSK’s ViiV Healthcare is looking to expand the reach of its long-acting Cabenuva, homing in on the combination treatment’s potential to help people whose infection isn’t adequately kept in check ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e763d5d20730",
-   "source": "BioPharma Dive",
-   "title": "Forbion, a prominent biotech investor, raises $2.6B for a pair of venture funds",
-   "link": "https://www.biopharmadive.com/news/forbion-venture-capital-growth-fund-fundraise/832254/",
-   "date": "2026-10-06T18:04:00+00:00",
-   "snippet": "The fundraise is the firm’s largest to date, providing a lift for a European biotech industry that’s fallen further behind its counterparts in the U.S. and China.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "175ca95bced1",
-   "source": "BioPharma Dive",
-   "title": "ArriVent collapses on disappointing lung cancer data",
-   "link": "https://www.biopharmadive.com/news/arrivent-furmonertinib-egfr-lung-cancer-study-results/832220/",
-   "date": "2026-10-06T16:12:00+00:00",
-   "snippet": "More than half of the company’s value was wiped out by findings that appear to erase a chance to battle Johnson & Johnson and others for market share.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0a276cc57597",
-   "source": "BioPharma Dive",
-   "title": "Dual-acting drug from AbbVie, Genmab scores in frontline lymphoma trial",
-   "link": "https://www.biopharmadive.com/news/abbvie-genmab-epkinly-dlbcl-epcore-study-results/832241/",
-   "date": "2026-10-06T15:42:00+00:00",
-   "snippet": "The better-than-expected results could make Epkinly the new “undisputed” treatment standard in newly diagnosed DLBCL, according to one analyst.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "96ce162e9f7f",
-   "source": "Fierce Biotech",
-   "title": "Biotech’s peptide shows promise as ‘bait molecule’ to treat neuropathic pain in mice",
-   "link": "https://www.fiercebiotech.com/research/mimetics-peptide-shows-promise-non-psychedelic-method-reducing-neuropathic-pain",
-   "date": "2026-10-06T15:28:34.173126+00:00",
-   "snippet": "While psychedelic drugs may be capturing all the attention when it comes to finding fresh ways to treat neuropathic pain, research with mice has suggested a peptide approach may also be effective.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "26ffd7d711e5",
-   "source": "Fierce Biotech",
-   "title": "ArriVent’s phase 3 lung cancer trial flops, sinking stock",
-   "link": "https://www.fiercebiotech.com/biotech/arrivents-phase-3-lung-cancer-trial-flops-sinking-stock",
-   "date": "2026-10-06T15:28:34.173126+00:00",
-   "snippet": "A phase 3 lung cancer study of ArriVent BioPharma’s EGFR inhibitor has missed its primary endpoint, sending the biotech’s stock down 57% in early trading on the Nasdaq.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4690dda21861",
-   "source": "Fierce Biotech",
-   "title": "Kairos seizes moment to push prostate cancer prospect into earlier setting",
-   "link": "https://www.fiercebiotech.com/biotech/kairos-seizes-moment-push-prostate-cancer-prospect-earlier-setting",
-   "date": "2026-10-06T15:28:34.173126+00:00",
-   "snippet": "Kairos Pharma is moving prostate cancer prospect ENV-105 into an earlier line of treatment in response to midphase survival data.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "cdb14fafcd42",
-   "source": "Fierce Pharma",
-   "title": "AbbVie, Genmab score first-line DLBCL win for Epkinly, teeing up challenge to Roche's Polivy",
-   "link": "https://www.fiercepharma.com/pharma/abbvie-genmab-tout-ph3-first-line-win-epkinly-mounting-rivalry-roche",
-   "date": "2026-10-06T15:28:34.173126+00:00",
-   "snippet": "Epkinly plus R-CHOP cut the risk of progression or death by 51% compared with R-CHOP alone in newly diagnosed DLBCL, setting up a potential first-line challenge to Roche’s Polivy.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4d42b9950eac",
-   "source": "Fierce Pharma",
-   "title": "Genentech celebrates 50 years of 'The Impossible Bet' in anniversary documentary",
-   "link": "https://www.fiercepharma.com/marketing/genentech-celebrates-50-years-impossible-bet-anniversary-documentary",
-   "date": "2026-10-06T15:28:34.173126+00:00",
-   "snippet": "Known as the \"original biotech,\" Genentech is unlocking its archives to shine light on its past, present and future in a new documentary celebrating its 50 year anniversary.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9cade7c8c294",
-   "source": "Fierce Pharma",
-   "title": "Proposed nuclear safety rules threaten to stall Novartis’ Pluvicto expansion",
-   "link": "https://www.fiercepharma.com/pharma/proposed-nuclear-safety-rules-threaten-stall-novartis-pluvicto-expansion",
-   "date": "2026-10-06T15:28:34.173126+00:00",
-   "snippet": "Novartis’ flagship radioligand therapy Pluvicto entered a rapid growth phase recently, driven by FDA approvals in earlier-stage prostate cancer and broader uptake in community settings. But a regulatory overhaul proposed by federal nuclear authorities now threatens to derail ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "52a966090c14",
-   "source": "Endpoints News",
-   "title": "AstraZeneca heralds new R&D facility in that ‘other’ Cambridge",
-   "link": "https://endpoints.news/astrazeneca-heralds-new-rd-facility-in-that-other-cambridge/",
-   "date": "2026-10-06T15:28:00+00:00",
-   "snippet": "AstraZeneca prides itself on investing roughly a quarter of its annual revenue into research and development. On Monday, the company inaugurated a 570,000-square-foot building in Cambridge, MA, that it says will soon employ 2,000 workers ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2942faf29135",
-   "source": "Google News: biosimilar",
-   "title": "Stifel reiterates Kamada stock Buy rating on biosimilar expansion By Investing.com - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZGdEVFdSYVd4LXJ6N0J2Qm5LX1FSLTZtVExlMWZyRzRTYWRueVE4SXd6RFJuem03Wm95VmFORlRvbm4yVklDeGtwZFdWakZOVVFYZnZrbzY5TnFWc3VCYWIydjVqTDk3OWZOSTBMQ1FsMDRPTWhUNEZGTWJhOHIxUDJucVRVaFU3Tm14bGt6VmEyX084WFo0Q2pSMmphMlBZbGM0OWp4ckxhcHRPb05jWDQ0cGFaeks1ZHhvTUZsWndIekZt?oc=5",
-   "date": "2026-10-06T15:17:11+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b53f3c65e71c",
-   "source": "Google News: biosimilar",
-   "title": "Stifel reiterates Kamada stock Buy rating on biosimilar expansion By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYmhYYnNVbWIxSkU3YmNmY000MndqdXhuOEpoOWRqSFJFQTN4MWhrRG03YS1kdXo3dmpyMkhhSVY1bUZiMi1rcmZsYmNIZHVGWm5VQ3A2VmJsSG1rTlY4R1dKeWd0RnJPTFhRRTRFeXdNZXdHMS1HMkx2SUY2TnJmV25CdE9yN05aTDFDNEFIZk5fZk5sWUN3X1R0eGIxRXJuZ0NfV2RtWGs1elYzVGRyTUFlbjVVb3pQbE5PLXB0a1RqaXlu?oc=5",
-   "date": "2026-10-06T15:14:32+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "779b31eea01e",
-   "source": "Google News: biosimilar",
-   "title": "Stifel reiterates Kamada stock Buy rating on biosimilar expansion - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXVFTTR6eG1tNjZmNkR2Uks5V25mcFJIRlc2SGJiMVJSUkV6OWJYMXItSHVSSElTNDlWSm1jYm9pMWdwTnJzazFmOVJfVzJtbEpzMjhuZ0I5WnRvcVZobTdFVzRrdEVUa2Q0eVlXLUhSVzR6ck9uVEtJMkZQTnRHRV9ZUzdKU3JheVRLYUxVS0gzclhmYThBUzFGM2EtQzlDMUZJeHVQTTViNkFSSXNBaUx0dDhINlFWZl9zZERMTjNjOUk?oc=5",
-   "date": "2026-10-06T15:06:53+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2e3ca409b78a",
-   "source": "Endpoints News",
-   "title": "ArriVent's lung cancer drug firmonertinib fails key late-stage trial, stock tanks",
-   "link": "https://endpoints.news/arrivents-lung-cancer-drug-firmonertinib-fails-key-late-stage-trial-stock-tanks/",
-   "date": "2026-10-06T14:47:37+00:00",
-   "snippet": "ArriVent BioPharma, an early adopter of the China licensing model, reported that its lead lung cancer drug failed a Phase 3 trial. Firmonertinib, an EGFR inhibitor, was first approved for lung ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2e8bbda68b92",
-   "source": "Google News: biosimilar",
-   "title": "Kamada launches two biosimilar products in Israel By Investing.com - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUxLYTBNLS1zVms4c0U5VXdicXRaRVh2NG1YcHBZazE4blJXRUhiTTZDYVR1bFdnLVRWdmpLazJ1QWM2ekZqR3lwdGhtM3hsZnZBekVrZml2M1VkV3hscThsOXRDOXFOMk1nWUJXbk9JaWJMUHgwMElYRGJJbGVhWmlTODJlempfUG1kdXo2U2l2TGxMc284czdqUVF5czB2d2JOZUx6MFprOUZ5d0JV?oc=5",
-   "date": "2026-10-06T13:50:01+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6eed510afc15",
-   "source": "Google News: biosimilar",
-   "title": "Two markets after the cliff: Rewriting the post exclusivity playbook for generics and biosimilars - PharmaLive",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVjA5eXJFOTBkMFBDSHc2WXNDSTdpMk9WbHpXZDM1SVUwWXBWQjh1b21GMXFFWEt1Qk9LbENfMmZvUkltZnVBd1dwS2s5a1V5djlJeEdhem1TWlZSamxGVDcxaFBTYzhkdmw5UXBmR3A4QTRaWHNsR1NuZHd6YmdYYV80TE1TRkx5em12VXRhRVhFTzRwcWRoUU9MZHBic1ZETEhFYjZUUDNNWXNtUTdJRlVueU9zY0MxbkpnUG4wZHVVQQ?oc=5",
-   "date": "2026-10-06T13:49:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0282fde187aa",
-   "source": "Endpoints News",
-   "title": "KymaThera, Rouge raise VC funding; Vaxcyte, Spyre do public offerings",
-   "link": "https://endpoints.news/kymathera-rouge-raise-vc-funding-vaxcyte-spyre-do-public-offerings/",
-   "date": "2026-10-06T13:33:07+00:00",
-   "snippet": "KymaThera gets $80M: The San Diego biotech raised the Series B to develop its pan-mutant selective PI3Kα inhibitor called K-1728. The experimental oral medicine is slated to enter Phase 1 this ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1cb3591a0dfd",
-   "source": "Endpoints News",
-   "title": "Forbion gets Lilly's backing in Dutch VC's largest-ever fundraising haul",
-   "link": "https://endpoints.news/forbion-gets-lillys-backing-in-dutch-vcs-largest-ever-fundraising-haul/",
-   "date": "2026-10-06T12:46:45+00:00",
-   "snippet": "Dutch life sciences investor Forbion has collected its largest amount of capital to date, pulling in €2.3 billion ($2.6 billion) across two funds. Forbion will use the capital to back about 30 companies, it",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "99abbe40de5a",
-   "source": "Fierce Biotech",
-   "title": "Forbion’s ‘landmark’ €2.3B fundraise to benefit 30 ‘high potential’ biotechs",
-   "link": "https://www.fiercebiotech.com/biotech/forbions-landmark-eur23b-fundraise-benefit-30-high-potential-biotechs",
-   "date": "2026-10-06T12:34:11.022185+00:00",
-   "snippet": "Forbion has touted its “landmark” 2.3 billion euro ($2.6 billion) fundraise across two funds as a new record for the European life sciences-focused VC firm.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d1eff210c1ad",
-   "source": "Fierce Biotech",
-   "title": "UK unveils new policy to constantly monitor AI-based medical devices",
-   "link": "https://www.fiercebiotech.com/medtech/uk-unveils-new-policy-constantly-monitor-ai-based-medical-devices",
-   "date": "2026-10-06T12:34:11.022185+00:00",
-   "snippet": "The U.K.’s drug and medical technology regulatory body the MHRA will continually monitor all artificial intelligence-based devices.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6b4462695498",
-   "source": "Fierce Biotech",
-   "title": "How NIH’s Nicole Kleinstreuer is working to reduce animal testing while avoiding a ‘backlash’",
-   "link": "https://www.fiercebiotech.com/biotech/woman-behind-reducing-animal-testing-curtain-nicole-kleinstreuer",
-   "date": "2026-10-06T12:34:11.022185+00:00",
-   "snippet": "In the past 18 months, the National Institutes of Health has been working overtime to push new policies to reduce animal testing with the help of one woman at the helm: Nicole Kleinstreuer, Ph.D.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4fe1c28599aa",
-   "source": "Fierce Biotech",
-   "title": "AstraZeneca hopes to ‘achieve amazing things’ with new Kendall Square R&D center",
-   "link": "https://www.fiercebiotech.com/biotech/astrazeneca-hopes-achieve-amazing-things-new-kendall-square-rd-center",
-   "date": "2026-10-06T12:34:11.022185+00:00",
-   "snippet": "AstraZeneca executives touted the benefits of further establishing themselves in Massachusetts’ biopharma “ecosystem” as the Big Pharma opened a new R&D center.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "eceae65b8b13",
-   "source": "Fierce Pharma",
-   "title": "BD commits $19B amid US onshoring push, with $3B earmarked for manufacturing growth",
-   "link": "https://www.fiercepharma.com/pharma/bd-commits-19b-amid-us-onshoring-push-3b-earmarked-manufacturing-growth",
-   "date": "2026-10-06T12:34:11.022185+00:00",
-   "snippet": "With a substantial multi-year investment in the offing, BD has joined a wave of healthcare companies upping their commitments to the U.S., this time focusing squarely on medical technology and the essential consumables used daily by doctors and patients.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0309fe1d61c0",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech Wins FDA Nod to Double U.S. Manufacturing Capacity for Humira Biosimilar SIMLANDI - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRGhESWxpTkg0MW5jOXJDR3FPLTV2M3Raa0x3R2tjQ25GWGwxNjhyZE9BQjBCOXphVnBhZmFWdVZVRDJPWjdaMU80cGJCRjA2VjdDX0RDelRvQjltT0pjSXVzVDE0S2k4aHc0YWg1X3JJcE92VmxrdDM1c0NWYTNHTUxlMGVPdEdqSFQydnM1QWl2SEFZbm9MVm9jNS1pSzlxekNlMlJURnFYZE9fdDY5dXlkV1NZVlJ6ZVk2bkhwUjdabEdweHJZUkh4SkhTclNneFpBRUdVZWNvcE9NbGVVUm82ZFVRTmpYMFpkbFlROWxwdzluOURkT2dhaEZNaHJ2TVNV?oc=5",
-   "date": "2026-10-06T12:24:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "6e6e2f33de79",
-   "source": "Google News: biosimilar",
-   "title": "Kamada launches two biosimilar products in Israel - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzVpcHE5aTlZTE9CLXIxaC1WSkhTS1hQRUpHSXo2ZWt4UHZPTG1NMlZBRy1TY1NVZWRCSWlaekNEYTZhOVBMSnNkWlNmOVE1MGpkaFF1M0hlZ2tBM1pNODRzZnkyUXFRc0VZSUZaNGZBOGc4NlRiM0RMZG8tZ3U3d3IxYlZpc3RoZk9vcjlhRzJVVERYZE0xMEtfTVJXUC1ocjFCdTJjeXEtdw?oc=5",
-   "date": "2026-10-06T12:08:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "def032c739b8",
-   "source": "Endpoints News",
-   "title": "In healthcare, AI investments are paying off faster than expected, survey shows",
-   "link": "https://endpoints.news/in-healthcare-ai-investments-are-paying-off-faster-than-expected-survey-shows/",
-   "date": "2026-10-06T12:00:43+00:00",
-   "snippet": "AI is changing healthcare faster than executives expected, according to a report published Wednesday from Bessemer Venture Partners. But the biggest returns are still in using it to take care of paperwork rather than patient ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4812f1c52a16",
-   "source": "BioPharma Dive",
-   "title": "The top biopharma conferences in 2027",
-   "link": "https://www.biopharmadive.com/news/top-biotech-pharma-medical-conferences-2027/832075/",
-   "date": "2026-10-06T12:00:00+00:00",
-   "snippet": "Medical meetings often feature important clinical trial results, making them barometers of biotech and pharma companies’ research progress. Here’s a list of conferences to watch for in 2027.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "48a937198164",
-   "source": "BioPharma Dive",
-   "title": "[Podcast] (Season 2) The Progress Profile: Alzheimer’s Research in Focus",
-   "link": "https://www.biopharmadive.com/spons/podcast-season-2-the-progress-profile-alzheimers-research-in-focus/822189/",
-   "date": "2026-10-06T12:00:00+00:00",
-   "snippet": "This podcast explores how leading Alzheimer’s experts are working to bridge the gap between clinical trial design and frontline care.",
    "biosimilar": false,
    "watch": []
   }
