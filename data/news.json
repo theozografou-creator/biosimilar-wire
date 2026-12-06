@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:26:00.829686+00:00",
+ "updated": "2026-12-06T02:18:54.467921+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -593,6 +593,18 @@
    ]
   },
   {
+   "id": "654768b37638",
+   "source": "Google News: biosimilar",
+   "title": "Amgen Discovery Bid Revived in Sandoz Biosimilar Drug Dispute - Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGl0eE5zZUpJbkh4V0Fzd1pHRmVDYkdVMnNDZkpveC1CSlhsLVU0NkkzRWZTRkF5Q0xTd0R4Yk5NN2J5aDdIR3VhYVZfYU5QeDBRSVhFY2tUMHI1Rkh3Sm93dDhnTmFBTVR1bW42em1RalJPZXFtc1hiclJ1cVJFcXpvbnF1U0pYbzJhTGQ0MjIxME1BRzJuMWhiZHk2dE0?oc=5",
+   "date": "2026-12-04T17:25:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
+  },
+  {
    "id": "0b63cf5c2437",
    "source": "Google News: biosimilar",
    "title": "Alvotech extends rally as FDA approves biosimilar to J&J’s Simponi - Seeking Alpha",
@@ -946,6 +958,18 @@
    "title": "Alvotech Receives FDA Approval for JYELEI, an Interchangeable Biosimilar to Eylea, Advancing U.S. Launch Plans - Quiver Quantitative",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaEE2TFBieEZLSXhZZDJpbThjc0N2TDBTbHRQaEpPcHdqYWVxbEJfb0RWakZEZ3VZaGh3bUE5Qm0xb3JLNmlUaWNIRVoyRGk4Y0FUbmV5aS0tUnpxczZ6bzBZOWMyeWVtcFZmaEpRYnpKaHU0eG1wTndwaDZWWlpib1dILWNsWDc3cHNPR3FRbS14U1VmTnRyN2lvUkcwYnFiSnNtbFROb3ROVWV2T3h6b1hhcWpDUHozQkU3eFY2RWR5VmJsQmZ4WlRyanpJV1FndzhmWlBUaDNNRFA4UU1ieQ?oc=5",
    "date": "2026-12-04T08:40:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "7f26d8ddf214",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea® - Bluefield Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnVJYUwxcmRneVdzXzltVmVjYkpCX05GMWpLb0tTZ2FpR3Uya0NJVksxMWxjWlNsdEF0OWZBRUZ3dUVabWhHY1B4MkZmT1h3a1NfNlN3MkoySk4yT3RRQ2t3d1RLMTZBc3Y3b0g2RURXaU9SN3lfQXRuSFpNYnpwakduSTZBSVotR1hGczRNZ2VuMjE4aGlQVlNMYVFORmxUZVI0SHBaOXJLSmk0SElUdjhIcEI0N3hZcHNicXFxdFlaZDRCOW1RWi1UNkpQU090a1R2TDB1RDNITVVGSXdMMEUtVFFEZw?oc=5",
+   "date": "2026-12-04T08:31:03+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -25668,132 +25692,6 @@
    "date": "2026-10-07T02:20:36+00:00",
    "snippet": "",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7c6a8b1b82bd",
-   "source": "Google News: biosimilar",
-   "title": "Lotte Biologics to manufacture Alvotech antibody biosimilars at Syracuse plant - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iTmM2UmRVb2N4anc3d2E0WE16WmVwY0tja2lsWFBKcW5LZm1mNG02NFNFajdfMXhEemlqQnN1RUVTckpkNUdieU1wRk5fTGtkaWdGYWI1ekdPbndoMFpMaVJzUUZYX0haWlQtRG5n0gFyQVVfeXFMTU00UXE0dFJVNmRwYVR0YklEcXRuY1ZVNmZpV2o0RHVVWW9ybVVCQmI4ZUtMQ2pDYVZldWc3Zy1zLWdBXzQyYWtVUl9PMW5FMENPVldvS1FJUU9XWHBUNXhDVzBlMkJFRXlLTE1JR3RCdVZn?oc=5",
-   "date": "2026-10-07T01:32:46+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "db30eb225f69",
-   "source": "Google News: biosimilar",
-   "title": "Lotte Biologics Wins Contract to Manufacture Alvotech Biosimilar Drug Substance - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2UDhFOUJPcVBidGJaTkdUR2laTlF3bGhSLWsyODhqUUdUMzlIMGkzWEtJM3RhQlkwT0FzcjBvR05HbzltaHNLUGc1SDIxeTM3MFFDa1NBRzZicnZmdEhDZXJ0Z0x0R0w1MUtiNWkwWm9fd3hqNGc?oc=5",
-   "date": "2026-10-07T01:06:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "7382e3a3c2fa",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion wins US nod to prescribe Aptozma to kids 2 and older for COVID - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWhwR1NrZjVDVW5pRkxWWnB4MktNaGozYnlZOXJDbWxyNzJmRWtFZXBUMHFPSE4td1UzNnZlOXpVX2xsTVBnVlZKRmozS2tlOWl0TC1pN2diQl9GaTdYMm03U0h3NXh1LXpjWWp0VWdJOWF5VkZKNGxnQ3Rtc1g4a9IBlAFBVV95cUxQejhEa2F2VDh4N2pSZ3NwVWN2bXFpMlpJQ2tDZ1YxVFlaNXpMVk5Zek1JdE5NRTlxV2szbktzWVhvOVVKajNtQjdNRm1GU1MtdDNwU09ZQ25RWkphZU9KdjdfLVdRSmJ0cklQMEtfT09SODZYcUtjZ2psYll2N0RvN3dlNEYwUG5xOFRNM3U2S2lPQ0Z1?oc=5",
-   "date": "2026-10-07T00:35:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "cb0c9d9cb703",
-   "source": "Google News: biosimilar",
-   "title": "Lotte Biologics Wins Alvotech Biosimilar Order, Expands U.S. Syracuse Output - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDFCcnRVdmRqOHV5UEpISk95QjlwX3BZZmU3R1NIZ19xMUZYZDh5ZWg4T05vRzJlVzJ2ZTRTbmRTYURHZWpSTEE4LXowc200YklGVFpKWERVRTliUzZHMWxqckI4eVRmc000ZmZSU0Ezc1ppaHh5eklRR25zYzF0dXZmMlBCUjhidXRoRHJHUFVxc09EY01RcWM3QVV6RnVQ?oc=5",
-   "date": "2026-10-06T23:53:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "6bbc0c1556d6",
-   "source": "Google News: biosimilar",
-   "title": "Omlyclo, First Interchangeable Xolair Biosimilar, Launches in the US - Dermatology Times",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkZ3b21jMl80cGp2cjRGSG9fM0pVbXp6dC0xcjdqWXBiTFpiSUJTQ1RFY3labldNdDY2bTlGYTNadmc4VzR1bTJQRzJLd2VxR2ROelIwdzJiR0tJWkF2S1FPeWNPcWl5bnBHMHFXTWcxcmRCME1QaEpsR2gzamtKZzNCV3B0LWV4VXpkRnpLa3lmQng2LXNHbVVZZ1lkSlFDNDhPTkI1SQ?oc=5",
-   "date": "2026-10-06T23:06:07+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "34166ea71849",
-   "source": "Google News: biosimilar",
-   "title": "Lotte Biologics partners with Alvotech to make biosimilars in New York - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZndvNEpnR2tETUk1TlBzYXVuMVhiLTJNV3FuRkhlLWtLbU5UWW54TDN2ZjJfRFJJYjhIZGJyNm5ENTBFQ01LQW9taUtLeUJ3WC1uWEJJZWtEV2w3enQtc2haWGppajViZnhhbWpmR05PSzNMVXJneE43Rk96a3hmatIBlAFBVV95cUxNNzh0QUdYdnhCM0Y1Ql9SNFVHMnhZQjRENkhpd0ozdl9HNmQwaE05SU5DTGpCYjdHeDQxVl9lUUNmVWhVeFcwTTFKTHQtblp1VEF4Qm1qQWotWmRJUmYxcC1NSE1kaHpQanAwdWtCWG0xTVQ3LTd3VGM1Q1ZGTkRMTHI4MW94ZDV0SWtzOFdTcjJfLVo2?oc=5",
-   "date": "2026-10-06T22:56:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "914460146b6d",
-   "source": "Google News: biosimilar",
-   "title": "Lotte Biologics signs long-term biosimilar drug substance supply deal with Alvotech - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VV3Mya3dyNWFUQ3M4bXdUVHZSdVZjNExQaUFRNENLeXgwZXBXbUJ0amlNSUt4NVRzdndKaHd4V1BKUlFWN2F2bVBrejFjSVRaX2VleGlEZw?oc=5",
-   "date": "2026-10-06T22:53:08+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "8a8d63acaf46",
-   "source": "Fierce Biotech",
-   "title": "Big Pharma-backed Nuvig halts development of lead fusion protein in rare autoimmune disease",
-   "link": "https://www.fiercebiotech.com/biotech/big-pharma-backed-nuvig-halts-development-lead-fusion-protein-rare-autoimmune-disease",
-   "date": "2026-10-06T21:26:52.151902+00:00",
-   "snippet": "Big Pharma-backed Nuvig Therapeutics has halted one of the two trials for its sole clinical asset after determining the program wouldn’t be able to advance quickly enough.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1ef23c7eebf2",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech taps LOTTE Biologics to support growing biosimilar portfolio - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3JVXzVMUFBjX01OdDJJOWN0RW1ISTF5cXN4czdfaEFJUTJWaDVheGZ1Vkc3V210TzR2VXB5YmpXU01yR25oaGZ6aWc1Q0VOcUh5aTNkb0dBSTBZWVBRSnpsbGh3a3l2a1ZrTEx0M3B1NWNJd3Bzeld1RXEyODVrVW0yY19JcWF4VkFFOXp1RTlzSTE2YUQxZW53OW96UjhTQUVvMHFEVWZ1Mm1SNW5BT3hWQ1BrdjZ6RjY5TG03TllwdGN0QmdSd21iU3Y?oc=5",
-   "date": "2026-10-06T20:53:36+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "b9370fbca0ea",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech and LOTTE Biologics Announce Long-Term Manufacturing Partnership for Multiple Biosimilar Products at Syracuse Facility - Quiver Quantitative",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONXdvSlpMQXAwM3dEY3FTallhRzFqRy1EQTNfMWczOEtmc1d0YmxSbHc3b18zb3RMaUt3YlJHYzJmY201TGZMdUZ3NlYxQW15WTJGU3ZuZ1FWdzlDYUN6d0tBT3JqdmhmMXpoejNoN1diRDdaeVZkRVlFVGdZbGZNMnJKcC04QWtEUnhsa25lRHhVa0pRdG1mM2VQQWJvQXFYbm53U2pFV21OZkpReDVpWmM2VkdCbmlRaVJRTnByMGZOb1FiNFVYVElFUVFVclhhWXM3MVdWVkhLNERjR1IyMl9aakM5bWhNNDRCTmxmWTdqQQ?oc=5",
-   "date": "2026-10-06T20:50:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "5292f6ef604c",
-   "source": "Endpoints News",
-   "title": "Utah steps up AI prescribing",
-   "link": "https://endpoints.news/utah-steps-up-ai-prescribing/",
-   "date": "2026-10-06T20:26:16+00:00",
-   "snippet": "Utah is way ahead of the rest of the country in embracing AI in healthcare. Now it’s doubling down. Utah’s Office of AI Policy operates a regulatory sandbox that gives startups and other organizations",
-   "biosimilar": false,
    "watch": []
   }
  ]
