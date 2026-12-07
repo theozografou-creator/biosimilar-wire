@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:31:35.281107+00:00",
+ "updated": "2026-12-07T13:15:17.711878+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,172 @@
  ],
  "items": [
   {
+   "id": "6d2242a0b7da",
+   "source": "Fierce Biotech",
+   "title": "AI’s Real Value in R&D Is Finishing the Hard Part of Science",
+   "link": "https://www.fiercebiotech.com/sponsored/ais-real-value-rd-finishing-hard-part-science",
+   "date": "2026-12-07T13:15:17.711878+00:00",
+   "snippet": "The industry has spent two years grading AI on its answers. The work that moves a pipeline asks for something more.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "21ad38860f4b",
+   "source": "Fierce Biotech",
+   "title": "What Turns Model Intelligence Into Scientific Work",
+   "link": "https://www.fiercebiotech.com/sponsored/what-turns-model-intelligence-scientific-work",
+   "date": "2026-12-07T13:15:17.711878+00:00",
+   "snippet": "The model supplies intelligence. The system around it decides whether that intelligence produces science that R&D can review and use.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "86e619c43758",
+   "source": "Fierce Biotech",
+   "title": "China’s Mabwell racks up pair of phase 3 cancer wins for ADC rival to Pfizer’s Padcev",
+   "link": "https://www.fiercebiotech.com/biotech/mabwell-racks-phase-3-wins-adc-rival-pfizers-padcev",
+   "date": "2026-12-07T13:15:17.711878+00:00",
+   "snippet": "Two phase 3 trials of Mabwell’s Nectin-4-directed antibody-drug conjugate have hit their primary endpoints, positioning the Chinese biopharma to advance its challenger to Astellas and Pfizer’s Padcev.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "f7574ba65305",
+   "source": "Fierce Biotech",
+   "title": "NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research",
+   "link": "https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models",
+   "date": "2026-12-07T13:15:17.711878+00:00",
+   "snippet": "The National Cancer Institute has unveiled a repository of more than 2,000 patient-derived cancer models that closely mimic human tumors and could help researchers test experimental therapies ahead of clinical trials.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "c5cb206e42c3",
+   "source": "Fierce Pharma",
+   "title": "The hidden cost of fragmentation in pharma manufacturing",
+   "link": "https://www.fiercepharma.com/sponsored/hidden-cost-fragmentation-pharma-manufacturing",
+   "date": "2026-12-07T13:15:17.711878+00:00",
+   "snippet": "Pharmaceutical manufacturers are investing heavily in new technologies, more efficient processes and increasingly sophisticated capabilities. Yet some of the biggest barriers to progress have little to do with the capabilities of individual teams. They arise when those teams ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "07ab7d1a6440",
+   "source": "Endpoints News",
+   "title": "AbbVie, Genmab seek fresh review of Epkinly lymphoma data, delaying FDA filing",
+   "link": "https://endpoints.news/abbvie-genmab-seek-fresh-review-of-epkinly-lymphoma-data-delaying-fda-filing/",
+   "date": "2026-12-07T11:48:44+00:00",
+   "snippet": "AbbVie and Genmab said Friday they are pushing back a planned filing for Epkinly in a certain type of blood cancer so they can order a new review of registrational data following “feedback” from the ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "f65edc8bd9aa",
+   "source": "Endpoints News",
+   "title": "Lilly builds case for obesity drug retatrutide with head-to-head win against Zepbound",
+   "link": "https://endpoints.news/lilly-builds-case-for-obesity-drug-retatrutide-with-head-to-head-win-against-zepbound/",
+   "date": "2026-12-07T11:38:57+00:00",
+   "snippet": "Eli Lilly’s triple agonist retatrutide already looked better than its established shot Zepbound on a cross-trial basis. Data released Monday put this on an official footing. While Lilly is the biggest name in obesity and ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "641cbb5eb76f",
+   "source": "Google News: biosimilar",
+   "title": "US FDA clears Dr. Reddy’s denosumab biosimilars - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lSm9FbVpWQ2NOQk5WVHdEZXE5X3V5amVpRTlkck5kQmU0cGstMDNzZVZWbnhQV005Q0NqZHdpWWZERFNNaDdQcjdhemRYSkY4RXd0eVczZzBUX04wb0JvVlk3aXZkcUJ3MzhSRGhjVTNKRHRzOVR3?oc=5",
+   "date": "2026-12-07T10:39:13+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
+   ]
+  },
+  {
+   "id": "15abcd43c874",
+   "source": "Google News: biosimilar",
+   "title": "Zydus to acquire global rights to Richter's romiplostim biosimilar, strengthening its global biosimilars portfolio - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84ak5Wd3RTWHhnR212QmVLYWREM19rcmY3amtMeDFST0dDMkI4SXZPa1dXbm9ETkdoUDQ4?oc=5",
+   "date": "2026-12-07T10:00:43+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "6c4519b97dca",
+   "source": "BioPharma Dive",
+   "title": "Why a trial that is 90% powered can carry close to a 50% probability of success",
+   "link": "https://www.biopharmadive.com/spons/why-a-trial-that-is-90-powered-can-carry-close-to-a-50-probability-of-suc/875817/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "snippet": "Checking assurance alongside power is one step in a nine-domain review of any phase 2 or 3 program.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "fb1bb7e89cd8",
+   "source": "BioPharma Dive",
+   "title": "Adherence isn’t just a patient problem. It’s a design problem that can affect therapeutic outcomes.",
+   "link": "https://www.biopharmadive.com/spons/adherence-isnt-just-a-patient-problem-its-a-design-problem-that-can-affe/875813/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "snippet": "Missed doses aren't always on the patient. Often the culprit is how the drug is designed.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "658074c383bc",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Signs Deal To Acquire Global Rights To Richter's Proposed Nplate Biosimilar - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcEstbHJobEhsY09DYVU3SjdwQzdBXzJvTG16Q0g2b05nYTJEQS1RejZHYU9XY1U0dGp3NVZWMmt0aF9TS2NKUU1xYUI2dTVab3B6YjRMVFYyR0hydG1WXzREWVhJZ1p6N1FjbHRXaU0xZnRnM1I0dExCSHNtcWlsdkZUalFkdDFFcEI0V1NhbTN1SlYyYWVFdU10c3o3SFpxNHA1Z24xcXdHZw?oc=5",
+   "date": "2026-12-07T09:25:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "eda545d58e33",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences Acquires Global Rights to $1.5 Billion Nplate Biosimilar in Deal With Gedeon Richter - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM3BoZXNucGJoWnd0X2I0MnVzcFpqUk9wdHdsd0VXMVo5bllUaWtuaWdQYmJtZFpiTVByNFltakdFakxNN0lyLUV2UHphZ1dCLUhTUW1SdDBqVmQxb2VEeWdsU0g2OXRRMVlYSGxMSGFhaFJBVzFzWERUcjNfdTdQV0Y4RjhaNlROYi1BeVg5UGdjUENUU2dua0lwVlE3VVI5Ymx5VmhNVjJrWmhYMV93eVpWUHFoY3pDY0MwS1dXX0RxSlFDXzBfaGpjXzFFTjhUQnJaX3g1NA?oc=5",
+   "date": "2026-12-07T09:23:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "562b7a54537e",
+   "source": "Google News: biosimilar",
+   "title": "FDA approvals for Teva’s biosimilars to Simponi and Eylea - The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHMxQkhIUFpKX3UtMXIwZURoZFFYdVVwOHFuRDBwMFRSaWhHd05FY3hFNzVlSnYtZ3A1TE5CWEMwVnFTb1JXdzFVLTFOa1lSeUIteTQ1TlRjOVBsT196SmlOSE5seklZcFdZTEVrR0x2NTdOU001UG1zQjJMUnltX1JhazY3eDVGUmgwU1pKaW5VcTB4UUE5RlFkampPckNhX0RBbGVxbmk?oc=5",
+   "date": "2026-12-07T08:59:05+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
+   "id": "d1321de9f71e",
+   "source": "Google News: biosimilar",
+   "title": "Zydus to acquire global rights to Richter's biosimilar of $1.5 billion drug - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzFlajVaa3Vob29FVThsdzlhb0t4RFBkQy0wRjdHRVRJTGZHWXMteTMybHhmMEZwNzNwdUp0M1VMXzctNy1FZ05HZENQY2xWSVF1ZkJoTV9mTDFMWElCd3JfbUZjU3htbENDcFNXc0s0dklXUUFiVXg4bnJjQnoyamtqYnZLMmVZem9aRGVfYS1PclRkQXZ5dFk4djJJZTMzalpWOUVjSGpZQV85Q1E3anRDQXVrZXhLak1yY1lYTGRxUURsU2RMU21KNNIB0AFBVV95cUxOYU9pVXpxVnB0Y2RwSXU3YzFnUk1WdFEzbmVSLVhLZ2p5OGJCSzZ5RERxY09mMzBhajBYa080NEZpOHhVSVVDZDZXMkVHTXdCT3luQ0NyU1JHNU9fbXBjZnBqcXJ1eUZaRzJLQ2p5RV9EUFp3ckxmR2VRLWZkQkdVMm5ReGZFa3E0VFFMbGNacVZrZmVrOVpBRU1uenQ1dU5PdHpZd25TV0pqbkxSQXJNdmFKLWNNUERqcEFfZHBGUGNXYnJRZEFJR0FDX0pRZjUy?oc=5",
+   "date": "2026-12-07T08:55:42+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "fae83a0557a9",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves Biocon’s PEBRILZO (Pertuzumab-qcay), A Biosimilar To Genentech’s PERJETA - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcVZVU1Z3YmNqN3A1RTFBbm1mbVI5SXlGNW5lbHpuVGViaFF6b0QwTnlvd3FRQUdGM2tYdUNEMjZ1OEp1ODVrMmtlM0xMLXBRUVFTbS13OEw0YnROWXJMaTQ4d0pGRm9YUUVHaFBubEsyX1JqYjUzRHpzMTB3ZFBDczhEUXRfdG5lLUM1b28tdDJvdUtyYU5ZYzNNbThkNlNfNEIyTkFXYW8tZ09tNFpocEZBeW9leW1wTVRNMGNwR0lvc1BKdjdXRmxWRWdxTGZHSU14SEZGVFFHVTZncjFNVFFWSDN2M1VNNkktek95bk1sNmJtSHlEWS0xUjg?oc=5",
+   "date": "2026-12-07T08:22:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
+  },
+  {
    "id": "2427cdb71dc9",
    "source": "Fierce Pharma",
    "title": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win",
@@ -72,6 +238,18 @@
    "biosimilar": true,
    "watch": [
     "Celltrion"
+   ]
+  },
+  {
+   "id": "fd37fbf1d01b",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars (RDY:NYSE) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnNrN2hXMHNybVdfZVQwLVVENmJBY3VlaUYzUHdlbUYtZldTd0tKUmhZenpfNGtmM0d1dlhnaGstTWwtcVlHMENBWHlDSmZjZFdDWmcwY21LcFQ5NHA5MXVReXpGN1h2d2NCaW5zTkhVeGZyR2F0SUYtV3NQTDhNbnN4UENCNy1XR2VicGxoMjdoWEFyODFtcXI2dFI?oc=5",
+   "date": "2026-12-06T22:20:48+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
    ]
   },
   {
@@ -25108,168 +25286,6 @@
    "date": "2026-10-08T13:25:15+00:00",
    "snippet": "General Medicine wants to be a one-stop shop for healthcare — whether it's AI or a human doing the shopping. The one-stop shop is not a new concept. Many health tech companies, like Hims and Ro ...",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c689255b6f4b",
-   "source": "Fierce Biotech",
-   "title": "‘It’s just survival now’: Why is almost a third of Boston’s life sciences lab space sitting vacant?",
-   "link": "https://www.fiercebiotech.com/biotech/its-just-survival-now-why-third-bostons-lab-space-vacant",
-   "date": "2026-10-08T12:36:22.682228+00:00",
-   "snippet": "Vacancy rates for lab and manufacturing spaces in Massachusetts increased 11-fold to 31% between 2021 and 2026. So what's gone wrong?",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "eff38fd67eba",
-   "source": "Fierce Biotech",
-   "title": "Ono pays $80M for regional rights to trio of Biohaven IgG degraders, including phase 3 Grave’s asset",
-   "link": "https://www.fiercebiotech.com/biotech/ono-pays-80m-regional-rights-trio-biohaven-igg-degraders-including-phase-3-graves-asset",
-   "date": "2026-10-08T12:36:22.682228+00:00",
-   "snippet": "Japan’s Ono Pharmaceutical is paying $80 million upfront for the regional rights to a trio of Biohaven’s IgG degraders led by a phase 3-stage Grave’s disease prospect.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "04b75f59cc96",
-   "source": "Fierce Biotech",
-   "title": "Zealand, Roche’s ‘intriguing’ weight loss for amylin drug soured by blood sugar data",
-   "link": "https://www.fiercebiotech.com/biotech/zealand-roches-intriguing-weight-loss-soured-blood-sugar-data",
-   "date": "2026-10-08T12:36:22.682228+00:00",
-   "snippet": "Zealand Pharma has reported more phase 2 data on its Roche-partnered amylin analog, linking the drug candidate to competitive weight loss but a lackluster effect on blood sugar.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1848c39accea",
-   "source": "Fierce Pharma",
-   "title": "PhRMA launches new legal challenge as CMS brings 'most favored nation' pricing to Medicare Part B",
-   "link": "https://www.fiercepharma.com/pharma/phrma-launches-new-legal-challenge-cms-brings-most-favored-nation-pricing-medicare-part-b",
-   "date": "2026-10-08T12:36:22.682228+00:00",
-   "snippet": "As the Trump administration advances plans to bring its “most favored nation” drug pricing model to Medicare Part B, the pharmaceutical industry’s top lobbying group is pushing back in court.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d549c2d3eaa6",
-   "source": "Google News: biosimilar",
-   "title": "Will Biosimilar Deal Change Orion Oyj's (HLSE:ORNBV) Narrative - Simply Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNmtLenhHQ3dPSmc1amt1b1JVREpWNHBidFpGODZDMHU5RkVxR3JEVDQ0R0dodFcyLVpKZzB5eFExWGVob2Y3eEU2ZzF3UUZWMkp6eU0yZG5GSlFwcXhnUWttYVJTbV9acGo3bThnTTk2VVJrS1lxZUlVanJHUzRZVE9ZN25fcnJpamM0aWRZNlpQZGNreXZ2cERJeVE5elJqNnJoY242QUd1bXh6aGlvdW5uX08tSW9TTDY3cWd6SEtmMjV1ZmNrNzZKUVlKR2ZWSnVCeFFqRzhrcEI0amdheWs4RUPSAeQBQVVfeXFMUDZrS3p4R0N3T0pnNWprdW9SVURKVjRwYnRaRjg2QzB1OUZFcUdyRFQ0NEdHaHRXMi1aSmcweXhRMVhlaG9mN3hFNmcxd1FGVjJKenlNMmRuRkpRcHF4Z1FrbWFSU21fWnBqN204Z005NlVSa0tZcWVJVWpyR1M0WVRPWTduX3JyaWpjNGlkWTZaUGRja3l2dnBESXlROXpSajZyaGNuNkFHdW14emhpb3Vubl9PLUlvU0w2N3FnekhLZjI1dWZjazc2SlFZSkdmVkp1QnhRakc4a3BCNGpnYXlrOEVD?oc=5",
-   "date": "2026-10-08T12:04:43+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0a357e63205b",
-   "source": "Google News: biosimilar",
-   "title": "Will Biosimilar Deal Change Orion Oyj's (HLSE:ORNBV) Narrative - Simply Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZlVFNHlPRUx2ZVloaHpROUJmSkpMcEdFNDVFTWdTZ056Wk1iSnR3YUlNRHlGY2h1R19DMUVFRG9tZ2ZXOGE2SGRVTjNLSUUySEc4SGZWRzZUaHRwVEI4bV9PQlU5YXJQb2xMRW5WRU9yOVNQQ0sxajV0dzRZdUo0RlIxQzZES3dXS2IyNW5ucWxoazl0amdRYXFHWmpja21UYklldUVaQ0hGODNLWDRXNEVIN2ZRR1kxdkRYVGhWbHZaeHJvdE4weXFkektaM0VwQ1ZoVUE2RmVHWFhsU0NB0gHkAUFVX3lxTFA2a0t6eEdDd09KZzVqa3VvUlVESlY0cGJ0WkY4NkMwdTlGRXFHckRUNDRHR2h0VzItWkpnMHl4UTFYZWhvZjd4RTZnMXdRRlYySnp5TTJkbkZKUXBxeGdRa21hUlNtX1pwajdtOGdNOTZVUmtLWXFlSVVqckdTNFlUT1k3bl9ycmlqYzRpZFk2WlBkY2t5dnZwREl5UTl6Umo2cmhjbjZBR3VteHpoaW91bm5fTy1Jb1NMNjdxZ3pIS2YyNXVmY2s3NkpRWUpHZlZKdUJ4UWpHOGtwQjRqZ2F5azhFQw?oc=5",
-   "date": "2026-10-08T12:04:21+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "74fe49bc2e16",
-   "source": "Google News: biosimilar",
-   "title": "Thyme Companies Launches First New Venture, Thyme Therapeutics, To Build a More Sustainable, Lower-Cost Oncology Biosimilar Model - PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdS1RVkNsdG5JdVJjSU9EeUYyMEF4ZEJhSUlHc0ZpYlRhcmdBTnRmclp1R0VseENpTXF0MTdyZ3ZENmUtQkJtYnJURkpFNUlsNFpfV2tkM3VkOVNEVjFZa0NZWEpQRFlzRW5Fd05hNkJWZUl4SE96UElBVnc3R0p5VjIwZ2tuYU14Y0YxdDVPMndHdWg3dTc5OFpOWXcwTWtnTngzLUZBOXNkdi16YXlEM2JmZWUzaWYtSnM1RTFfVlNUdmdMZ3FpSEVCdVFkRjkxaFRySy1Cd3EwVUVBWGNXNWJoOXpLQXpneWxRSWJUVUNtZVhMZWY1OW92azBIVWlCMm95WC02d2tlWTM4ZFBz?oc=5",
-   "date": "2026-10-08T12:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5cb831dae248",
-   "source": "Endpoints News",
-   "title": "Argenx's study flop in Sjögren's overshadows a win in celiac disease",
-   "link": "https://endpoints.news/argenxs-study-flop-in-sjogrens-overshadows-a-win-in-celiac-disease/",
-   "date": "2026-10-08T11:00:06+00:00",
-   "snippet": "Argenx on Thursday reported one success and one setback in its autoimmune disease pipeline, sending its shares tumbling. The Belgian-Dutch pharma said it is shuttering a Phase 3 trial of its ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "87764a90ed44",
-   "source": "Fierce Biotech",
-   "title": "Argenx digests phase 2 celiac win for $2.2B drug, preps pivotal run",
-   "link": "https://www.fiercebiotech.com/biotech/argenx-digests-phase-2-celiac-win-22b-drug-preps-pivotal-run",
-   "date": "2026-10-08T09:30:09.335927+00:00",
-   "snippet": "A phase 2 celiac disease trial of argenx’s FB102 has hit its primary endpoint, delivering a boost to a drug candidate that the biotech acquired in its $2.2 billion takeover of Forte Biosciences.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "023c2d85ad20",
-   "source": "Google News: biosimilar",
-   "title": "The landscape of the biosimilar (bio-pharmaceutical generic drug whose patent has expired) developme.. - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4ycG0tMjhIdWJ1RlhMSDNXWGZiSl9YcGFFc2tKRkQ4UXhGM3pNcjFRX3ZjZUNOV2hSd2swYnlfMjFLM1RocHMzNE94bw?oc=5",
-   "date": "2026-10-08T08:39:56+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3731d37d3346",
-   "source": "Google News: biosimilar",
-   "title": "Lupin Strives for First to Market Opportunity for Biosimilars to Novartis’ Lucentis® (Ranibizumab) in Australia - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaHUxNlM4YmdNeGFMU0p0TzZVWVdxMlpscnI1Yk03NE16R3E4QUVLdjB0LWRWbEViZkMyMkNZTXQ0ZlBIR1BLSmZGQ1l3Mzg3emF0aXQzYXFVS3Y0UktCZWFDZ2NPT09reTl1TmZ3aTBzd1ROZVdHRklfcFRMa2Vfang0VVVNUXlwVXF3TjctbzhucGFkY2VBUHNvZFNpM3NmYnRpNVlsNEpjaTZMTUVDQU5HNzZZZjRNZWZRU1ZRXzBIMERhLUg4ckpRMTBDX0V0YUVmZDFJNHYwRWZG?oc=5",
-   "date": "2026-10-08T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "87fb34968af2",
-   "source": "Endpoints News",
-   "title": "Roche does fourth China deal since August, teaming with Defand on degraders",
-   "link": "https://endpoints.news/roche-does-fourth-china-deal-since-august-teaming-with-defand-on-degraders/",
-   "date": "2026-10-08T06:44:11+00:00",
-   "snippet": "Roche is teaming up with a relatively unknown Chinese biotech in a deal worth a tad shy of $1 billion, if all milestones are achieved, according to a source familiar with the terms. The Hangzhou ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fd731c183928",
-   "source": "GaBI Online",
-   "title": "HHS push to ‘genericize’ biosimilars sparks backlash - Generics and Biosimilars Initiative",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlRSXzRmS1dGTVZKRkJHOG9QNzh4bGpOemVPTjdsMmdoSVhIZFhjYkFEbHh3dWxmZXRObS1nWU1feVlyWm9mNk1xbnlzUU8zcERoU1c1RE50TkNNRjBsLVZkZlJkSmZpaExRb2w4cE4zSnBndUtlbW9LUzM4dEpyckJKVVRXNXNES3NJYW1RLTNlNXFtaFFkdG9n?oc=5",
-   "date": "2026-10-08T06:23:56+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "81906169ef47",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz Group (SWX:SDZ) Opens Lendava Biosimilar Facility, Is The 7% Undervaluation Still There? - Simply Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNjBuZ3VvVEpRdG9pMXlnRkNKWXlfR1pHNzZLR3poWHdUNWoxTDdUNHFmVlVHNk43MzAwMW50TFF0NzEwU3VHRTc2QUR3X2lXNG1NUmFDNV9rWjBCY2xvV2kzZ2UwSXRWTkN0WGNKQktpdUdCcE1uaG50NVZ1dzZodFlvTkZlZll3WjgzUlZjVnNzSGc4dGlfMUdpMnJBb0Z5Zy1ZcFE4VlhVVHRmWU1aX1k0ZVVJYS1iVkRkXzBzczJ5bk1RY00xX2sxTjRaT3I4Z1N0OWhPWUtFVzFrWlR2UWdkRdIB6AFBVV95cUxPc01uSVBNdU1NNjR5SGtfWEkxRS1sTjFRcEZPNVJ0OTI1dGNqWGtYYjhWVUEwaWQ1c0lNcXFQbTZBa01PTDVMRHZ0cXlRMUMwN2pSTVhoNUVielVzVEM0U2UzSmVsSklhYktNTk9fN2swLUpmMXJ0MndTMm5ubTMxcXRMdC03dU1GaWE3ZHFvVHptTmp3Q051M0ZTb1h5ZTZVRmlLbkVDZlp0bjNfLWNPYWxQaktNTnVYeERuS1NSRGU0YkxKUF9uS2JlTGw4YnJZZ3c5ejE3WVhESkVRTnJLamZyQzhlak5F?oc=5",
-   "date": "2026-10-08T05:27:43+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
-  },
-  {
-   "id": "c150ba395365",
-   "source": "Google News: biosimilar",
-   "title": "FDA Approves Degevma, Biosimilar to Xgeva - Pharmacy Practice News",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNDZRWEt4LTUtRzZYNV9CNkNMN2o0cVpWVld1b1VKSXhPRTlSMkkwS3pwRW1razdQTDVseG9DWUN6NXZIRGJfelExdy03T1dESnI0WXlQVkNDRnhtVWc4Z25QV3BtYUJ2Zno1aE9KSXQyVndLVFlQXy1ZNkZ4Ry1tX2dKUERxY3Fkd1d1eHR4ZUlodUlZUGNXWFhVRFVjd2FjbDBsVjBwOUQtZkh5dHQ4NEdxZkhPMVlFLW1GdFZLOHhBWUdOVlZB?oc=5",
-   "date": "2026-10-08T04:58:40+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "65276c41e2cd",
-   "source": "GaBI Online",
-   "title": "FDA approves Ennumo as eighth pegfilgrastim biosimilar - Generics and Biosimilars Initiative",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0FOWUU0V201ckNyTzZOb3BDZ1FoVWVLVktQb3V2bFV4QkhSQVNKekJicTE4cEFVUEpTU3FkUzFndFBBRkI3UDZNcnE3b0ZueklDeGlZamhwSkduY1dJa0lPTDZZdHZsLXUxUjBrS25teXNSUGc1cTM3NGVPdGM1ZTgtTTk2NmxaX0xnaHBhNFk4VnlOZURmZmlpeWtrMzQ?oc=5",
-   "date": "2026-10-08T04:26:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
