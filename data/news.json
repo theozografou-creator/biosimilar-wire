@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:27:29.777040+00:00",
+ "updated": "2026-12-07T02:31:35.281107+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -52,6 +52,28 @@
   }
  ],
  "items": [
+  {
+   "id": "2427cdb71dc9",
+   "source": "Fierce Pharma",
+   "title": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win",
+   "link": "https://www.fiercepharma.com/pharma/abbvie-genmab-pump-brakes-epkinly-combo-first-line-dlbcl-seeking-confirm-ph-3-win",
+   "date": "2026-12-07T02:31:35.281107+00:00",
+   "snippet": "Despite positive signals from a highly anticipated phase 3 this fall, AbbVie and Genmab have decided to take a wait-and-see approach as they assess whether to advance their bispecific T-cell engager Epkinly alongside the immunotherapy quintet R-CHOP in first-line diffuse large ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b7dc763d41ae",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion’s subcutaneous Herzuma meets pharmacokinetic equivalence criteria in phase 1 trial - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVd3VfUVRKcXlPMk56SFl3WHV2U2txcHVqYVV3b1dQaE9CLTlHUGN3M1YxZ0hQSURaYUdmOFlzM1dPYm1MQzBCQzlEV2cyMTBtejQ1ZllyYXlDR0xLOURfWHFsc1dhSURnQ05Zb2Fn0gFyQVVfeXFMTmtLNlhjajB0eGVyeWNHSWdLSmwwS2FwZDI4S01fdjc5OVBTMlZFTVJMVklaY2ZaX1ljTzVaS3pqdXhPUUd6eXJoRHpOR3UtX09CdGRKbzUxV3ZrdVpWTHFRZ0NtRjVVSW1KX09Wc0lRaTZB?oc=5",
+   "date": "2026-12-07T00:46:57+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
   {
    "id": "87d530a899fc",
    "source": "Google News: biosimilar",
@@ -134,6 +156,16 @@
    "date": "2026-12-05T11:00:43+00:00",
    "snippet": "Welcome back to another edition of Endpoints Weekly! We hope your Thanksgiving holiday was restful and just what you needed. For those who celebrate, we also wish you a Happy Hanukkah, which started last night. ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "54b2c1a6f2f4",
+   "source": "Google News: biosimilar",
+   "title": "4th District Cong Auchincloss Co-FIles Prescription Drug Cost Bill - Franklin Observer",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PT0lqbklxa2lmMzhVdzZnc0pfeU5Xa0g0WTQ1NGdHSmp3dUlTZVRVTUtXS3duTW9hekJndXVmeUhIUXYxaV9uaDNocXlWVWpMUnNmS1U5MzE5VFBJT1h6TUlLWlA1cU1RU1NqUGJMeUZTQQ?oc=5",
+   "date": "2026-12-05T08:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -25236,36 +25268,6 @@
    "title": "FDA approves Ennumo as eighth pegfilgrastim biosimilar - Generics and Biosimilars Initiative",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0FOWUU0V201ckNyTzZOb3BDZ1FoVWVLVktQb3V2bFV4QkhSQVNKekJicTE4cEFVUEpTU3FkUzFndFBBRkI3UDZNcnE3b0ZueklDeGlZamhwSkduY1dJa0lPTDZZdHZsLXUxUjBrS25teXNSUGc1cTM3NGVPdGM1ZTgtTTk2NmxaX0xnaHBhNFk4VnlOZURmZmlpeWtrMzQ?oc=5",
    "date": "2026-10-08T04:26:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7c34e2be24d4",
-   "source": "Fierce Pharma",
-   "title": "Sanofi drafts NY Knicks star Karl-Anthony Towns for COVID, Nuvaxovid awareness push",
-   "link": "https://www.fiercepharma.com/marketing/sanofi-drafts-ny-knicks-star-karl-anthony-towns-covid-nuvaxovid-awareness-push",
-   "date": "2026-10-07T21:28:25.899728+00:00",
-   "snippet": "New York Knicks champ Karl-Anthony Towns is sharing his personal experience with COVID to encourage others to talk with their doctors about vaccination options.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "268e45896d8a",
-   "source": "Fierce Pharma",
-   "title": "Novartis' Rhapsido tackles 2 most common forms of chronic hives with swift FDA expansion",
-   "link": "https://www.fiercepharma.com/pharma/novartis-rhapsido-tackles-2-most-common-forms-chronic-swift-fda-expansion",
-   "date": "2026-10-07T21:28:25.899728+00:00",
-   "snippet": "A little over a year after landing its flagship approval in chronic hives, Novartis’ oral BTK inhibitor Rhapsido is expanding its reach with a new FDA nod that comes with a notable ‘first’ for the field.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bf2e27225636",
-   "source": "Google News: biosimilar",
-   "title": "The BioPharm Brief: Advancing ADCs, Biosimilars and CAR-T Therapies - BioPharm International",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS1FGa0xjUWl1VW5lYWdfZkI3ZURKeW5iSjNodG1nckRNbUdjQy16TWM2c2YyUXdadWJVN2xwajVZWDU3M1pJMHVSZEFvMjlYOEpOM0kwUzNDblh3blhrV1ppTTE0blNPXzhYMWpyeDRodFpPN2FOeTN0TjR3UHVsZG1xdDNOU2JNREM4Ri0wYVhmT3FkaS1VR19ZOWVILXhYREE?oc=5",
-   "date": "2026-10-07T20:38:46+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
