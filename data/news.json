@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:47:06.019792+00:00",
+ "updated": "2026-12-09T20:50:55.918428+00:00",
  "ai": false,
  "feeds": [
   {
@@ -41,7 +41,7 @@
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -52,6 +52,208 @@
   }
  ],
  "items": [
+  {
+   "id": "f1bee22df087",
+   "source": "Endpoints News",
+   "title": "Ro secures up to $2B from General Catalyst to get more customers",
+   "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+   "date": "2026-12-09T19:24:20+00:00",
+   "snippet": "Health tech startup Ro has secured up to $2 billion in funding from General Catalyst to drive customer growth, as the GLP-1 business booms. Instead of giving Ro the sum upfront, the venture firm will ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "211ca96921ff",
+   "source": "Endpoints News",
+   "title": "Head of congressional panel plans new lobbying firm in 2027",
+   "link": "https://endpoints.news/head-of-congressional-panel-plans-new-lobbying-firm-in-2027/",
+   "date": "2026-12-09T19:00:32+00:00",
+   "snippet": "As a key congressional commission focused on US biotech competitiveness winds down, the group’s executive director is plotting her next steps. Caitlin Frazer, who helps lead the National Security Commission on Emerging Biotechnology (NSCEB), is ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "67cb99c9144a",
+   "source": "Endpoints News",
+   "title": "Drug industry heavyweights push back against Treasury rule",
+   "link": "https://endpoints.news/drug-industry-heavyweights-push-back-against-treasury-rule/",
+   "date": "2026-12-09T18:32:57+00:00",
+   "snippet": "A divisive, yearlong debate over whether the US should restrict deals with Chinese biotech companies culminated in a wave of public pushback from pharmaceutical companies, trade groups and investors to the Trump administration's plans. After ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "46ab47143a68",
+   "source": "Endpoints News",
+   "title": "Sobi bets up to $4.4B on China’s Ribo, siRNA partner to Boehringer, Madrigal",
+   "link": "https://endpoints.news/sobi-bets-up-to-4-4b-on-chinas-ribo-sirna-partner-to-boehringer-madrigal/",
+   "date": "2026-12-09T18:32:37+00:00",
+   "snippet": "Sobi is turning to a popular siRNA biotech in Suzhou, China, for a broad development spree in cardiometabolic diseases, nephrology and hematology. The Swedish drugmaker is paying $100 million upfront to its new partner Ribo ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "0acda26585a9",
+   "source": "Endpoints News",
+   "title": "Six takeaways from Belén Garijo’s pipeline cuts and reorganization at Sanofi",
+   "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+   "date": "2026-12-09T18:05:29+00:00",
+   "snippet": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "cddcde13ddba",
+   "source": "Endpoints News",
+   "title": "Exclusive: Siddhartha Mukherjee steps down as Manas CEO",
+   "link": "https://endpoints.news/exclusive-siddhartha-mukherjee-steps-down-as-manas-ceo/",
+   "date": "2026-12-09T16:44:05+00:00",
+   "snippet": "The idea for Manas AI emerged out of dinner conversations between physician-scientist Siddhartha Mukherjee and tech billionaire Reid Hoffman. Mukherjee, the Pulitzer Prize-winning biographer of cancer and serial biotech entrepreneur, then agreed to step into ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "1a67b3ba81df",
+   "source": "BioPharma Dive",
+   "title": "Sanofi cuts down drug pipeline in an ‘R&D reset’",
+   "link": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+   "date": "2026-12-09T16:24:00+00:00",
+   "snippet": "The company is trimming about a fifth of its clinical research, won’t pursue new investments in common brain diseases and plans to accelerate China dealmaking, executives told Wall Street analysts Wednesday.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "bc4e2d580f54",
+   "source": "Endpoints News",
+   "title": "Sanofi gives up on Nurix's STAT6 work; Dianthus' shares rise on neuropathy data",
+   "link": "https://endpoints.news/sanofi-gives-up-on-nurixs-stat6-work-dianthus-shares-rise-on-neuropathy-data/",
+   "date": "2026-12-09T15:51:28+00:00",
+   "snippet": "Plus news about GSK, MBX Biosciences, Clywedog Therapeutics, Pheno Therapeutics and Amatica Health. Sanofi ditches Nurix Therapeutics’ STAT6: The French pharma, currently working through the largest industry acquisition in 3.5 years, is",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "49df6bc4a904",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilar leadership in the UK: a \"golden decade\" at risk - Manufacturing Chemist",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmozeUxET1RaY2ZvQmtqZGVMczhkd1ltNzI5ZVlYekhvd1g2WnJMczloM3Y4YUI2ckhQRktBZmltRjZmVnFwZHNmMGkySElYanNkbExPbVg0REZNTThtOXlRZXVndXRMNElwQkZtM2puX2pEOUZDbWxaTWtuUXBGbGxyZzZuT2pZemxoUEI1LXpHUQ?oc=5",
+   "date": "2026-12-09T15:44:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "1a47fe1d992a",
+   "source": "Endpoints News",
+   "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+   "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+   "date": "2026-12-09T15:31:11+00:00",
+   "snippet": "Otsuka and Ionis fleshed out a Phase 3 dataset on Wednesday for a drug designed to treat a rare genetic form of ALS. After 72 weeks, ALS patients with a mutation of the FUS gene ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "7115de741e5f",
+   "source": "Endpoints News",
+   "title": "State medical board group proposes framework for overseeing clinical AI",
+   "link": "https://endpoints.news/state-medical-board-group-proposes-framework-for-overseeing-clinical-ai/",
+   "date": "2026-12-09T15:17:29+00:00",
+   "snippet": "The Federation of State Medical Boards (FSMB) on Tuesday published a proposed framework to oversee AI that performs certain healthcare functions, such as selecting treatments or renewing prescriptions, without a clinician reviewing each decision. It’s ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "2a29e4a5b1ac",
+   "source": "Endpoints News",
+   "title": "Cash-strapped Inventiva plummets on delayed pivotal MASH readout",
+   "link": "https://endpoints.news/cash-strapped-inventiva-plummets-on-delayed-pivotal-mash-readout/",
+   "date": "2026-12-09T15:08:02+00:00",
+   "snippet": "The Phase 3 trial of Inventiva’s MASH candidate hasn’t succeeded or failed so much as failed to do either. In a release published after the market closed Tuesday, the company said ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "bca379a4e40d",
+   "source": "BioPharma Dive",
+   "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
+   "link": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+   "date": "2026-12-09T14:32:00+00:00",
+   "snippet": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "8d17c814cd39",
+   "source": "Endpoints News",
+   "title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
+   "link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/",
+   "date": "2026-12-09T12:30:03+00:00",
+   "snippet": "Sanofi's new CEO is swiftly and aggressively making her mark. The French drugmaker under Belén Garijo is fine-tuning its R&D apparatus, slashing 16 of 77 pipeline assets this year as it shrinks to fewer therapeutic ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "e096f7f67e28",
+   "source": "BioPharma Dive",
+   "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+   "link": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+   "date": "2026-12-09T12:18:00+00:00",
+   "snippet": "The Progentos deal, which could be worth up to $1.45 billion, continues a trend of back-half-of-the-year acquisitions for Roche.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "97cef8147414",
+   "source": "Endpoints News",
+   "title": "Roche bets up to $1.5B on Progentos to expand MS portfolio",
+   "link": "https://endpoints.news/roche-bets-up-to-1-5b-on-progentos-to-expand-ms-portfolio/",
+   "date": "2026-12-09T12:00:16+00:00",
+   "snippet": "Roche is devoting as much as $1.45 billion to acquire Progentos Therapeutics, giving the Swiss pharma another arrow in its quiver for treating multiple sclerosis. Progentos announced the deal Wednesday morning, about two and a ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "547f3908c75e",
+   "source": "Endpoints News",
+   "title": "Source Bio raises $38M to reverse liver fibrosis with gene therapy",
+   "link": "https://endpoints.news/source-bio-raises-38m-to-reverse-liver-fibrosis-with-gene-therapy/",
+   "date": "2026-12-09T11:30:04+00:00",
+   "snippet": "Gene therapy’s roots are in rare disease, but the latest startup in the field of one-and-done medicines is aiming its engineered viruses at a common liver condition known as MASH. Source Bio launched Wednesday with ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "ab8b7116e978",
+   "source": "Google News: biosimilar",
+   "title": "Alvotech Chairman Says US Patent Office Must ‘Step Up’ To Preserve Biosimilar Competition - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdGhfRlB5blhlSUw5VkxvdXAzU0JwcXQyTEk4ZUI1cjdobV9kNHJfZEpHLV9GbUxnUl8tVVFpMngxUnJZVzFlcVU4Y3BXdW1tU3ZKcE1Ga1RMUmYzV1NyWFpYUzBJcGFONzkwamRPRGV5dDZlczRIejdOd0hJTnBPcm8tOGZaam9lcExDaEt5d3A0ZWNxckdkeURmZ2xacDZGNWhyaURJeVJIQVFaem41N1NJcDlqMVJzanNpMVlPZDAxd05RMWo0N09LNFJqQmdCd0dpY2lmam4yb3paemdjSnpTYWc2aURRcDVsZDNuWlNhUzhMNXlqbHEwcjg3R3VOcmZrRml1MUIwNjlkLU5weDg1WQ?oc=5",
+   "date": "2026-12-09T09:44:36+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "fb45533e1ba0",
+   "source": "Endpoints News",
+   "title": "UK biotech Enara lands $117M for T cell engagers",
+   "link": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
+   "date": "2026-12-09T08:00:33+00:00",
+   "snippet": "An Oxford, UK-based biotech working on T cell engagers has corralled $117 million to get into the clinic in the coming months. Seven-year-old Enara Bio disclosed the Series C Wednesday morning. The new capital, nearly ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "eadcb84e56e4",
+   "source": "BioPharma Dive",
+   "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+   "link": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+   "date": "2026-12-09T08:00:00+00:00",
+   "snippet": "Enara is making bispecific T-cell engagers — en vogue among oncology drugmakers — that home in on previously undiscovered cancer targets.",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "d398db1d6f4f",
    "source": "Google News: biosimilar",
@@ -25461,46 +25663,6 @@
    "watch": [
     "Celltrion"
    ]
-  },
-  {
-   "id": "52c7a7e7c64f",
-   "source": "Fierce Biotech",
-   "title": "Parkinson’s-focused Aspen and bispecific biotech Bambusa plan IPOs",
-   "link": "https://www.fiercebiotech.com/biotech/parkinsons-focused-aspen-and-bispecific-biotech-aspen-plan-ipos",
-   "date": "2026-10-10T18:29:25.747593+00:00",
-   "snippet": "Parkinson’s disease cell therapy-focused Aspen Neuroscience and bispecific biotech Bambusa Therapeutics are the latest drug developers to eye up a public listing.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "98e02a1602ab",
-   "source": "Fierce Pharma",
-   "title": "Arcutis' Zoryve sticks the landing with gymnast Simone Biles in new awareness campaign",
-   "link": "https://www.fiercepharma.com/pharma/arcutis-zoryve-sticks-landing-gymnast-simone-biles-joining-new-awareness-campaign",
-   "date": "2026-10-10T18:29:25.747593+00:00",
-   "snippet": "World Champion gymnast Simone Biles is a Zoryve user herself, advocating for long-term treatment for conditions such as seborrheic dermatitis and atopic dermatitis.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "276f2cffb739",
-   "source": "Google News: biosimilar",
-   "title": "Novartis Braces for Biosimilar Pressure in Radiopharma While Advancing a 46-Abstract MS Offensive - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNUZqNEptSDBubFd2TjhVQlpGa0E4b2drMmJfckp5T3lMOGhMR05CNzg3YWNZQy1Kc21jT2lGbEtmZzIzZktGZ0pqMmJlRjZuRUhvdnRyNXpxM3lvQVJWSEJkY2JaaHpKdVFPTlJUaElzSm5nVVFrcGF4QWRxVUlzUmVoWE5sQ3pfTHlIOWphZUNNSUVhRDMwOXY1bmRqX1o1WFh5Xy1TakVkTUxKSnZiNkVNU1pXeExPUEhKemo1RHpWZ1dMMlhHcERDY09jMDNqMk9QdjFka3BwbmlsUnp4ZnBYVEdZOWJ1SUlHRDVza1ZzOVoxbUZxblZ2cEluUQ?oc=5",
-   "date": "2026-10-10T14:21:11+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "598de0c7c88f",
-   "source": "Endpoints News",
-   "title": "Women in Biopharma 2026; A secretive new thorn in pharma’s side; and more",
-   "link": "https://endpoints.news/women-in-biopharma-2026-a-secretive-new-thorn-in-pharmas-side-and-more/",
-   "date": "2026-10-10T10:00:12+00:00",
-   "snippet": "Welcome back to Endpoints Weekly! We unveiled our 2026 Women in Biopharma special project on Monday. Our team pored through nearly 200 nominations to reach this year’s list of 20 honorees. You can check out ...",
-   "biosimilar": false,
-   "watch": []
   }
  ]
 }
