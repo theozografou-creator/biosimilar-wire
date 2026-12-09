@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-08T18:16:24.264274+00:00",
+ "updated": "2026-12-09T03:47:06.019792+00:00",
  "ai": false,
  "feeds": [
   {
    "name": "Fierce Biotech",
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Fierce Pharma",
-   "ok": true,
-   "count": 25,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Endpoints News",
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 5,
+   "count": 2,
    "error": ""
   },
   {
@@ -52,6 +52,58 @@
   }
  ],
  "items": [
+  {
+   "id": "d398db1d6f4f",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion says allergy drug Omlyclo to replace Xolair on US regional insurer’s formulary - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iazZsSVFMbG8ySVlYM0VseGNiM2tCRVlPZmdLNEY0Y2hBY19VVDFjTzAxMENzRzRrR05jbTJ6NmZMVFh3S1pYOV9hUkEzcEV0MUctMTVoYTk3ejhuX2k4dzFxbHpwem85eHBBNkVueUExZ9IBckFVX3lxTE9iazZsSVFMbG8ySVlYM0VseGNiM2tCRVlPZmdLNEY0Y2hBY19VVDFjTzAxMENzRzRrR05jbTJ6NmZMVFh3S1pYOV9hUkEzcEV0MUctMTVoYTk3ejhuX2k4dzFxbHpwem85eHBBNkVueUExZw?oc=5",
+   "date": "2026-12-09T01:18:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "fd4a0f2f4aba",
+   "source": "Google News: biosimilar",
+   "title": "How Pharmacists Can Optimize Biosimilar Switching and Improve Patient Access - Pharmacy Times",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHBtNzZzVVFYNjJPall3SW9abWZ6SW5iTVA4SXVOaVcyclBNQ091MEtWZ2FJejVhMThxOGlWOU1fQUZEOXlsQ2dPWVZfeERlblB1Tkh0c2wxYkpZZDVDd2ZBOG9mclY5NFdBZktHRnJfeFdnbHJON2JOS0RrdmJQMnNRWjBnaVFOT2hZcDNKZzduOUh2QjlWODdRM2VnS1ZuNVBmV1FfdS1aLUZwVksyXw?oc=5",
+   "date": "2026-12-08T23:39:16+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "8bc4b7b8999c",
+   "source": "Google News: biosimilar",
+   "title": "Paul Glynn on how Prime Therapeutics moved Medicare members to Stelara biosimilars - Managed Healthcare Executive",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1pfcXM0ckNhVG5SbGxNdDlSN1lrdFlJOFFETHNCbFJ1OE1CVmRXS0xfTEVQVDBvbnVCdGRqelBob1NVam1fOUdqRGp5OUh4NzdhQllyb1M5MHpPV2U4a0FwTTZBQUhkYlU0ZWRPNWVlaWpBQTN1dTFQNWQ1aVYxZmZCS2FTSE50YVpVc0IzVkJWRGR1cEhlM0E2UkJDaGhld1FNdi1YcU1LbGkzVkJR?oc=5",
+   "date": "2026-12-08T20:56:31+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "15d28c52dff2",
+   "source": "Google News: biosimilar",
+   "title": "Not Giving Up on Biosimilars—Not Yet - The ASCO Post",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlQ2R0JVT1M1LVZoY2JLUWdiWGxQRXZLR2FyME0yLWhPSnd2MVFsdkRKcmROSk1ZSlZoRE41ZFdjNzItOVUwRDR1MDVoNkI3RHpIOVdTY2d0dzZ5YnRmLTFuem1KeVI2WTJKM001WUFpdDBlUnIwdkhaV0tSSlpQa1FuS3V0bjNSSEpVUw?oc=5",
+   "date": "2026-12-08T20:50:18+00:00",
+   "snippet": "Not Giving Up on Biosimilars—Not Yet The ASCO Post",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "6cc078baa96c",
+   "source": "Endpoints News",
+   "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
+   "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+   "date": "2026-12-08T19:27:23+00:00",
+   "snippet": "An experimental psychedelic drug developed by AtaiBeckley, a company that Eli Lilly acquired for $2.8 billion upfront earlier this year, has succeeded in its Phase 2 study. The treatment, known as VLS-01 ...",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "f788a43709f8",
    "source": "Fierce Biotech",
@@ -333,6 +385,16 @@
    "watch": []
   },
   {
+   "id": "5391c317aee2",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves Biosimilars to Simponi, Simponi Aria, and Eylea - Specialty Pharmacy Continuum",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOajVsQ1N3YkNBWXpOQjNzcXV1a0xLY2dhTHVoU1NsdXlCTy1DaGJUdVpyUUoxVlNLSjZVNXItYTZJM1BpV1k1QkpnNGh0Rm5sTm5jT2FINzJHaXhjcVowd0tYcTRoUVluT3F4R0hlaE9pNFU5X01GMGlkODRNTm9CY1VJQUF2YjVDTFFsbENtM1RFYjNMTzdRTlBfRnNyNDhRN2R0OUZfRnZ1aUpVS2FJb3FXY3k0TlFWWjBFc2FJOE9Ud2tBdU9MTEhn?oc=5",
+   "date": "2026-12-08T16:28:39+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "b33244986977",
    "source": "Endpoints News",
    "title": "Lilly outlicenses cancer drug to Andrew Lo-backed Khora Therapeutics",
@@ -350,6 +412,16 @@
    "date": "2026-12-08T16:15:37+00:00",
    "snippet": "Plus, news about Cytokinetics, Fortitude Biomedicines, Alltrna and Ipsen. Immunic’s multiple sclerosis drug fails both pivotal studies, shares crash: The biotech’s drug, vidofludimus calcium, missed the primary endpoint in two Phase ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d24dd59eadfd",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Sets Up Adalvo Clash With Richter’s Nplate Biosimilar, Stacks US-First Platform - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNajgySU9Xd1QwUjRuWVVnU0RzQ2hnTGFYRnIyTEg2dndBa2VqYWZZbUx4V2hURFJlNWVmbHpHQVVXYXltVTVCOEVuYnB0TWF2dkQwZzVJeGo2RWM1dkpGZldrM2R5dXIwSXgtOXMtd096dHdhSVZfdFBBbVhFcmlSY1FLZnJ3Wk9LS01JZzNBWVFTdnJvRE8yNzd0OFlPQUNZVHVWRGxiVjhXQmtnaTRtSU54Z0hwY19fRHBnWGhoTERmLVAtQ3pSRW5SSGZYLUFBZk9NamswS0NhZjRaUWhHclMwWnBMTk1UY3BBTndYZ0pfbTJ5M1pVUE44TFNXOFBuM25JbQ?oc=5",
+   "date": "2026-12-08T15:39:08+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -951,6 +1023,16 @@
    "watch": [
     "Biocon"
    ]
+  },
+  {
+   "id": "6fca3d86e3a2",
+   "source": "Google News: biosimilar",
+   "title": "India's Zydus Life to buy global rights to Richter's biosimilar for blood disorder - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVnF3OGlrcFZfekZhQ2NVVXdmQldQYkFLaGplNGNHSElMNzBHSHpaNWpGTTBXcVNBZlljWjlHcTZ1SUdFbzFOaVE5VDZZNF9KRWNEWF9la1FWYWhZUHdpd2ZvLUQ0VWhJT2pLZUpTTm1ZMXl2amZ2SkdxaUgybjg2QURxQUxzWDNWczBwRktDSWJmNHJIeU9aNDVyUHlVSkVTSEZLTWp5VUQxNVdtVGVqcW1vX1hxaWxpLVBXUFowUVNra0g3Q01hUzRGdjZUZzJPRmtmd2VxVTBTWmhNcUw2LVJuTWc3Wmc?oc=5",
+   "date": "2026-12-07T06:38:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "610fb6887563",
@@ -25417,86 +25499,6 @@
    "link": "https://endpoints.news/women-in-biopharma-2026-a-secretive-new-thorn-in-pharmas-side-and-more/",
    "date": "2026-10-10T10:00:12+00:00",
    "snippet": "Welcome back to Endpoints Weekly! We unveiled our 2026 Women in Biopharma special project on Monday. Our team pored through nearly 200 nominations to reach this year’s list of 20 honorees. You can check out ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0b854b90c849",
-   "source": "Google News: biosimilar",
-   "title": "New Biosimilar Legislation Addresses Inflation Reduction Act Delay Provision - JDSupra",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORlNpb3dhSnVScFFod3kycTJfQ2RwTERtaU1qX3ExQW5tcTcwTHdhXzRDN0RTRHhjX3g1ejJLZzRnOUM2VFZuN3AydFZUeGcxR0w3NW90aGNQTnFKeXJHbXJLaHppZVNsOWUzbG5SbGlJWFRYWXhKSU15bF9ad3o3MFI5UHV3QQ?oc=5",
-   "date": "2026-10-09T23:18:14+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "23e115173833",
-   "source": "Endpoints News",
-   "title": "Parkinson's cell therapy biotech Aspen and I&I startup Bambusa file for IPOs",
-   "link": "https://endpoints.news/parkinsons-cell-therapy-biotech-aspen-and-ii-startup-bambusa-file-for-ipos/",
-   "date": "2026-10-09T22:48:48+00:00",
-   "snippet": "A Gilead-backed cell therapy maker and an I&I biotech from BioNTech vets are looking to ride the biotech industry's IPO momentum. Aspen Neuroscience and Bambusa Therapeutics are the latest drug developers to ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d9a99739a60c",
-   "source": "Fierce Biotech",
-   "title": "Ferass Abuzaina named Worldwide President of Surgery at BD",
-   "link": "https://www.fiercebiotech.com/medtech/ferass-abuzaina-named-worldwide-president-surgery-bd",
-   "date": "2026-10-09T21:27:55.698056+00:00",
-   "snippet": "Becton, Dickinson and Company has named Ferass Abuzaina as its new Worldwide President of its Surgery business unit.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fb4189d58bf6",
-   "source": "Fierce Pharma",
-   "title": "GSK commits $800M to R&D, manufacturing hub, as Pennsylvania bonds deepen",
-   "link": "https://www.fiercepharma.com/pharma/gsk-commits-800m-rd-manufacturing-hub-pennsylvania-bonds-deepen",
-   "date": "2026-10-09T21:27:55.698056+00:00",
-   "snippet": "As GSK works on a nearly-$1-billion expansion at one wing of its Pennsylvania operations, the U.K.-headquartered Big Pharma is unveiling a similarly sized outlay to soup up another site across the state.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "08373ac688b3",
-   "source": "Fierce Pharma",
-   "title": "Hospital industry sues to block HHS' 340B rebate pilot (again)",
-   "link": "https://www.fiercepharma.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
-   "date": "2026-10-09T18:30:35.909997+00:00",
-   "snippet": "The American Hospital Association and others have launched a legal rematch with the federal government over the second iteration of a pilot program swapping out safety-net hospitals’ upfront drug discounts for after-the-fact rebates.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d8edc0b0f4ba",
-   "source": "Fierce Pharma",
-   "title": "Quince relaunches as IRulya, going all in on lung disease after Hail Mary merger",
-   "link": "https://www.fiercepharma.com/pharma/quince-relaunches-irulya-going-all-lung-disease-after-hail-mary-merger",
-   "date": "2026-10-09T18:30:35.909997+00:00",
-   "snippet": "To close the book on a tumultuous year, San Francisco's Quince will now operate under the name IRulya Therapeutics, becoming laser-focused on advancing LAM-001, an investigational inhaled formulation of rapamycin being tested in multiple pulmonary diseases.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ead21c2b42c5",
-   "source": "Fierce Pharma",
-   "title": "HHS launches 4 new vaccine injury research, reporting initiatives",
-   "link": "https://www.fiercepharma.com/regulatory/hhs-launches-4-new-vaccine-injury-research-reporting-initiatives",
-   "date": "2026-10-09T18:30:35.909997+00:00",
-   "snippet": "The U.S. Department of Health and Human Services (HHS) on Thursday announced a series of actions aimed at strengthening the federal government's response to vaccine-related health concerns.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0a2423e21e2c",
-   "source": "Endpoints News",
-   "title": "Curium prices generic radioligand at 5% discount to Novartis' Lutathera",
-   "link": "https://endpoints.news/curium-prices-generic-radioligand-at-5-discount-to-novartis-lutathera/",
-   "date": "2026-10-09T18:28:05+00:00",
-   "snippet": "Curium has set the list price for Bexlutry, its radiosimilar to Novartis’ Lutathera, at $63,524 per infusion — about a 5% discount to the cost of the pharma giant’s drug. Challenging Novartis in the tricky field ...",
    "biosimilar": false,
    "watch": []
   }
