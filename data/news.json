@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:50:55.918428+00:00",
+ "updated": "2026-12-10T09:31:33.421079+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Center for Biosimilars",
@@ -52,6 +52,16 @@
   }
  ],
  "items": [
+  {
+   "id": "3f14df6fb00d",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Polpharma Strike Commercialization Deal for Guselkumab Biosimilar - Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLTRuN3duRkFVMTJvc2Q0TUU4TEtQWkpZNDI3XzRRQnpOdVRxa3AxWXgxbVYyNnFUMmktTWlSa0FsNk14YjdVR2FUbUZaNG1LclJIeW9URTF4c3hralBVaUFwT21pNkxHUVR1SXlBeUZXY2RydEpyaDNtTnI0SXBQMTE1Y0phZnprSzFtakIyNUNHYTg5Um1aSUZmTFg2ZmRHdE5VUEt2aE5XNkQwRDdHRExIc09VTGNY?oc=5",
+   "date": "2026-12-09T20:51:46+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "f1bee22df087",
    "source": "Endpoints News",
@@ -180,6 +190,16 @@
    "date": "2026-12-09T14:32:00+00:00",
    "snippet": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies.",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d9418e88677e",
+   "source": "Google News: biosimilar",
+   "title": "Zydus to buy Gedeon Richter's romiplostim biosimilar RGB-17 - AllSci",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY2NTajBxSkluZHc4WjhINzRYT1BmR0Uzcm1pY0tLODdFTElib1FmTGthU284YVBheWRqb1ZtYzdKczh1ak9lNVRnSmtyNVROLTBqZHJOeVBVR1dkWk5BOU1UUUJab09HTkxjelBxZHVpMzFrNF9scHo4MENWamFWOEpjcXBXZw?oc=5",
+   "date": "2026-12-09T13:04:48+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -1841,6 +1861,18 @@
    "snippet": "Discover how NS Pharma and Zevra Therapeutics leverage longitudinal claims data to find hidden rare disease patients and shorten time to treatment.",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "1ad257336281",
+   "source": "Google News: biosimilar",
+   "title": "U.S. FDA Approves Alvotech’s AVT03 Biosimilars to Prolia® and Xgeva® - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmx6YmNlWFlOOTRTenk3dFhpcFVJNmxRMnhQZ19ONDZ2YTZ2eE5TWXRuOHYwOW1EZ3c5S1pFc2prVUdIVTM4S1FKcEN1aVZDZEpfU2I2cmFWTDBLYnhpY3B5UVdBRUpYRkt4SU5aOENaRzMyb0xDNHJCdG9ERllld1BqQzN5T2Z4NzJ3alIzckw2YUhP?oc=5",
+   "date": "2026-12-04T20:15:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
   },
   {
    "id": "fc4e639aa610",
@@ -25641,28 +25673,6 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
-  },
-  {
-   "id": "fbe27718e2e0",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilars race amid $400 billion patent cliff - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXJucF9SMDhhb05kZEJaeHgtV0tNTTBNa21taVQ2VERjTjVQRC04Z3BJOUx0Vlh4Z1VaWVFjd0dzeTBRLXlnSjVPOGJ5eWkyU0dwOVQ0SnFtM2dWakk4a21XQl90aDdhLWhuM0JmN3lJZG9BM0k3OTJaaDJHV2t1YnpxOE5IdGwz?oc=5",
-   "date": "2026-10-11T07:18:33+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bd5b94dc20cd",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion’s Actemra biosimilar ‘Avtozma’ wins U.S. approval for added pediatric COVID-19 indication - 더바이오",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Cdkt2dEhtM1FjVXRrTjFkUHNBeVRyWlZaTXdwUkZpdHdqTnlNc1dQVmRHWW1seDRwRndhbF83NDloLTJtMTBMVTVGcWNPTFczeFpsODZ0WTRUVVZCa0NxX3pUV2R4X1ZXcENUbm81NWrSAXBBVV95cUxOQnZLdnRIbTNRY1V0a04xZFBzQXlUclpWWk13cFJGaXR3ak55TXNXUFZkR1ltbHg0cEZ3YWxfNzQ5aC0ybTEwTFU1RnFjT0xXM3habDg2dFk0VFVWQmtDcV96VFdkeF9WV3BDVG5vNTVq?oc=5",
-   "date": "2026-10-11T00:59:42+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
   }
  ]
 }
