@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:31:33.421079+00:00",
+ "updated": "2026-12-11T05:49:32.663359+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 2,
+   "error": ""
   },
   {
    "name": "Center for Biosimilars",
@@ -52,6 +52,231 @@
   }
  ],
  "items": [
+  {
+   "id": "055829874994",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilars Offer a Proven Path to Lower Drug Costs - RealClearHealth",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUldrT25uVTIxbTUyWkFTbW5GTkJNLWh0UmM4V2xVSmJla1RhMHVTbjVzb0JiaG1Fc0MxN3dMNGRsbnl4TDNQd1ZWaDBXd0dpSFduUUFhOGdlN3JrdHhNR3BuNlhLbHVVM3FNOWcwazEyU1NNenItLVo3VE9tcTZUNFVWRHQ5LTVPV0FxZUZjLWRQaHlHbWlQeEJHdWFSMkdnYTB3OEFUeFQzV0U?oc=5",
+   "date": "2026-12-11T00:32:36+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "caeb90fa67a3",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves Alvotech's Eylea Biosimilar Jyelei - Medscape",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVW8ydGxNa2w1S252NHd0c05Icm9WNVpQTWFuNzg2Z1VIQzV1Wi14bFc1SzZMQTVKRzJXd2psUTVJVTVBZV9NdXlDY1RYdmtkbFRfbEtNbDV6N2JVTkZyRHlFLUJvUW5zay0xMmNrLWNndFItcWdWaUxMZmF4XzJ2bm5EdlVLOGdUUUNIR1MtTlAyd01vbVdwLXAtbTU?oc=5",
+   "date": "2026-12-10T20:00:19+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech"
+   ]
+  },
+  {
+   "id": "2d272ceb9d08",
+   "source": "Big Molecule Watch",
+   "title": "FDA Approves SIMPONI® and SIMPONI ARIA® Biosimilars From Teva/Alvotech Partnership",
+   "link": "https://www.bigmoleculewatch.com/2026/12/10/fda-approves-simponi-and-simponi-aria-biosimilars-from-teva-alvotech-partnership/",
+   "date": "2026-12-10T19:19:31+00:00",
+   "snippet": "On December 4, 2026, both Teva Pharmaceuticals and Alvotech separately announced FDA approval of AVT05 as GOMOSDI™ and GOMOSDI VICI™ (golimumab-akft), biosimilars to SIMPONI® and SIMPONI ARIA®. GOMOSDI (golimumab-akft), a biosimilar to SIMPONI®, is approved for subcutaneous ...",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech",
+    "Teva"
+   ]
+  },
+  {
+   "id": "98befc2debc5",
+   "source": "Endpoints News",
+   "title": "FDA tech chief eyes more postmarket oversight for gen AI-powered medical devices",
+   "link": "https://endpoints.news/fda-tech-chief-eyes-more-postmarket-oversight-for-gen-ai-powered-medical-devices/",
+   "date": "2026-12-10T19:14:39+00:00",
+   "snippet": "The FDA is considering the role of enhanced postmarket monitoring for generative AI-enabled clinical technology, Jared Seehafer, the federal agency’s first deputy commissioner for technology, told Endpoints News in an interview. Accepting more uncertainty before ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "91686d38f226",
+   "source": "Endpoints News",
+   "title": "Why investors are embracing Lilly's biotech buying spree",
+   "link": "https://endpoints.news/why-investors-are-embracing-lillys-biotech-buying-spree/",
+   "date": "2026-12-10T18:46:45+00:00",
+   "snippet": "Eli Lilly’s unprecedented biotech buying spree has the backing of shareholders, who see the company’s extraordinary financial strength as an opportunity to take scientific risks that many of its peers cannot afford. The",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "4d1128d1dd52",
+   "source": "Endpoints News",
+   "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
+   "link": "https://endpoints.news/mercks-sac-tmt-trial-win-rani-offers-up-to-1-4b-to-license-innovent-antibody/",
+   "date": "2026-12-10T17:13:43+00:00",
+   "snippet": "Plus news about Kiniksa Pharmaceuticals, AC Immune, ImageneBio, MBX Biosciences, Dianthus Therapeutics and ProKidney. Merck’s sac-TMT gets another Phase 3 win in China: In patients with triple-negative breast cancer who hadn’t received any previous ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "148d3aa239d7",
+   "source": "BioPharma Dive",
+   "title": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+   "link": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+   "date": "2026-12-10T16:58:00+00:00",
+   "snippet": "Voyager’s “VY7523,” a tau-directed antibody, didn’t slow growth of brain lesions, forcing the company to halt development and focus on a gene therapy that’s just entered human testing.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "3b8767f7b472",
+   "source": "Endpoints News",
+   "title": "Vanda says no to Bausch Health’s M&A offer",
+   "link": "https://endpoints.news/vanda-says-no-to-bausch-healths-ma-offer/",
+   "date": "2026-12-10T16:45:07+00:00",
+   "snippet": "Bausch Health wants to acquire Vanda Pharmaceuticals, but the DC drugmaker does not want to be bought. At least not for the price Bausch is offering. Bausch Health revealed Thursday morning ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "fe95c9cc334d",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves Biosimilars to Simponi, Simponi Aria, and Eylea - Pharmacy Practice News",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMHo3YS13ZjVkNmhBaFRIeWVrdmNPdDdBUnloNTdpb1JQZVZ5TFRmWW9OdGFfRXdndHZoSXJ4MjdMNklKSFNLTDJfUWh4WHZnTWRqVEE3b1hWb05xOXZjUkJJdTQ2cFJEVllWY2hMTXN4SjdYNDdaQXR1RUxOTUc3ZFhCaElLWE1UYjVadk9nMjhDb2lWR2dJb1lTRkVfYXg4VVpBVmFzN1AxdFBSVFRUb19KQllXQXdqakZaNVRZZEtMYnZYa19XVV9sNlRTMmttVm1ReXZUVHFxUlE4aHg4?oc=5",
+   "date": "2026-12-10T16:28:18+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "182776d1eb3e",
+   "source": "Endpoints News",
+   "title": "Neumora, Aligos, Alumis and Voyager shrink ambitions, with some laying off staff",
+   "link": "https://endpoints.news/neumora-aligos-alumis-and-voyager-shrink-ambitions-with-some-laying-off-staff/",
+   "date": "2026-12-10T16:05:20+00:00",
+   "snippet": "Neumora, once referred to as the \"Really Big Neuroscience Company,\" is quite small now. On Thursday, it announced plans to lay off 66% of its staff to go all in on an NLRP3 prospect that ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "a320f17c560f",
+   "source": "BioPharma Dive",
+   "title": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+   "link": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+   "date": "2026-12-10T16:04:00+00:00",
+   "snippet": "Described by one analyst as a “savvy” move, Bristol Myers’ first purchase since late last year complements a lucrative, existing drug franchise for myelodysplastic syndromes.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "0f0d26560778",
+   "source": "Endpoints News",
+   "title": "What’s next for AI scribes",
+   "link": "https://endpoints.news/whats-next-for-ai-scribes/",
+   "date": "2026-12-10T15:36:06+00:00",
+   "snippet": "AI scribes have been one of the hottest products in health tech over the past few years, promising to save doctors time by writing their notes. Startups flooded the space, investors piled in and hospitals ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "fa8e72e45e69",
+   "source": "Endpoints News",
+   "title": "AI scribes lost their edge. Now they’re trying on new identities",
+   "link": "https://endpoints.news/ai-scribes-lost-their-edge-now-theyre-trying-on-new-identities/",
+   "date": "2026-12-10T14:00:46+00:00",
+   "snippet": "Ambient scribes rank among healthcare’s most sought-after AI tools. But as the companies that offer AI notetaking evolve in increasingly similar ways, they're having to get creative with how they make money. ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "742d85e3e992",
+   "source": "BioPharma Dive",
+   "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+   "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+   "date": "2026-12-10T13:52:00+00:00",
+   "snippet": "New study results suggested to some analysts that Dianthus’ autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech’s shares collapsed and GSK formed a major academic alliance.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "63ef01093fd2",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Polpharma Deal for Guselkumab Biosimilar in US, Canada - Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNck4wRnFIS0JiTkVGazIySXVPa2RzWGRJZFpDVFJBdi1sN0lHMkk0cEw1UUtlUU1Ucms4OVFQaWxLdjI0WTBwb3VnWHE4b0lUaXBkSExhM1FEUW5wWFUxLW00eXgyTVVrVUFaUW9Fc2lMZ25tdy03UG5YLWwzQ0c1MVh6bUNlaGtJeXc?oc=5",
+   "date": "2026-12-10T13:06:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "e9c97a4a5259",
+   "source": "Endpoints News",
+   "title": "For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal",
+   "link": "https://endpoints.news/for-epicrisprs-ceo-fshd-is-personal-now-shes-taking-it-public-via-spac/",
+   "date": "2026-12-10T13:00:03+00:00",
+   "snippet": "Amber Salzman used to get bombarded with drug development requests at her husband’s family parties. Many of his relatives have facioscapulohumeral muscular dystrophy (FSHD), a muscle-wasting disease with no FDA-approved treatments. They knew Salzman worked ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "57eeec0f3fa8",
+   "source": "Google News: biosimilar",
+   "title": "WuXi Biologics poised for ADC biosimilar wave after Fresenius deal - The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa3dqZ1dBdEd1ZTUxcThLamkyVDZHRHRIQ1JFU1dhOUdkMVl5QW5hdFdsWXhfdlhhS0RwSUxTMlRxbFRJRUh0OW03ZFVUX0FoRTQ1WEdaYUtjSVdlOG9fazhncVhqUW1ncGp3SUNSckc1V18wWXpTY05EWlVPX1d4czVyVERzQ1Rpai1MdzVrOVA0Zm0yQ3hFQ1N3N3UwNGtNVENKQlQ5RHlvZS1CWXpMUmdveTlNQQ?oc=5",
+   "date": "2026-12-10T12:22:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "1397d6698a29",
+   "source": "Endpoints News",
+   "title": "Endpoints 100 survey: Biotech execs aren’t partying about their prospects for 2027, but they’ll do",
+   "link": "https://endpoints.news/endpoints-100-survey-biotech-execs-arent-partying-about-their-prospects-for-2027-but-theyll-do/",
+   "date": "2026-12-10T11:30:13+00:00",
+   "snippet": "If you had to boil down the C-suite’s outlook for biotech next year, two words emerge: Pretty good. Following an upbeat assessment from H1, when execs were breathing much easier following the dour feelings sparked ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "33ded2770b92",
+   "source": "Endpoints News",
+   "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+   "link": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+   "date": "2026-12-10T11:19:13+00:00",
+   "snippet": "Holiday shopping is in full swing, and Big Pharma is filling its cart too. Bristol Myers Squibb said Thursday it will pay $1.8 billion in cash to scoop up Halia Therapeutics, getting its hands on ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "8c04734825ba",
+   "source": "Google News: biosimilar",
+   "title": "Russia registers R-Pharm’s ocrelizumab biosimilar Reprizak - Новости GxP",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaElrbDdOdTc1b2JHV21VSGtFZklucVhDemF5MmhHLXh1ZEhtSzFZUTBMUUJRc3dmRXVab0M3VFRaSE1sdjY5clZqOHVlaEUtdVlzMTdNSXFfOC1JeHRzVlBkVThINkx2bWZ4Y0VKRkF6aURLdlhfZmhwczl0RXN1SzltT29jWlFLU2JMM3M3bnJob3PSAZMBQVVfeXFMUGhJa2w3TnU3NW9iR1dtVUhrRWZJbnFYQ3pheTJoRy14dWRIbUsxWVEwTFFCUXN3ZkV1Wm9DN1RUWkhNbHY2OXJWajh1ZWhFLXVZczE3TUlxXzgtSXh0c1ZQZFU4SDZMdm1meGNFSkZBemlES3ZYX2ZocHM5dEVzdUs5bU9vY1pRS1NiTDNzN25yaG9z?oc=5",
+   "date": "2026-12-10T09:05:18+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "c547cc5d8d1d",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Polpharma Biologics ink agreement for proposed guselkumab biosimilar in US and Canada - BioSpectrum India",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNjZPWDV0YVVYdUhDNXFta3dzVV9ITTlmTlVGOE5oMUw2emlpSC1ieXE1NEFZVmk1YTFGVHMySC16NDRsQWRXOWpMQWpkMWdPTm5RNmJtSXU3dE0wb1RkdHhGd0R4MnpuRnowdlZESThpeDgxZ3BvNlgzMDk1bkpYbm9FXzYxVGY4UWtzS21pYmhiNWhyVVVaa2sxYlB3dWtRclV1Z0xLdGNRMUYwdUNlN3F1VWhaMVlBbHJpYVJ2NVMyb3pMemJzZ29DbEU3aFRqSVlzUC1LN1R1UzlyZHBhcA?oc=5",
+   "date": "2026-12-10T07:27:58+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "1fd4152ed6ea",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences, Polpharma Biologics ink pact for guselkumab biosimilar in US, Canada - ET Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSDhwWjYyeWRiSTVDd3Y4c3lucGJYZmVQb3E5Wm4yYmQ2aWI1bkpHd0pwblRjaEZRVHNOaW9yZlZBa0hzQUFoY1Y1bjloUFBwanpoWjNyM3FGOGZUWkpPVnllTW9uTjdnRzdKRTZ6U1ozWkFoMnQzNUxwVHctZk9RYmxVcUg2QVpuZkRhZTBoQVFFU29aMG1jRnh1T2ZkangzZ2JzT0ZZbE5NY2tQbndDNkRsWG94MzhWZnpybDYxbzFmU1d4c1RiQnYwaXNLdzhZc2tTc19tOWpKazZPQ09fd3BtWktZQzFwUnBMZ3BGM0NPeTlneHdSajVB0gH_AUFVX3lxTE8yQS1GdVlZOUhFeXZ5Q0hPRzluZHRaLXpoSE1zUE5XS2Q3aGxXSEI2OXNpV2hVWHhlckpZbC1EWlB2bmt4LTZMb3R3amplWXhqYWJ1UmxRSkQ1OHdhQmtWUTJQR2FRSHJ1dC1YaUF4Vlc1RWFNeGVQMmRnNmZSeE80VmJjdmtwbXpnNmVxbjBoOG9vNWNVZUduODJQbV9qdGtqNUFrZ1pNa1JvVkxsNjFIZUpyMTNFT2ZrYUlnT0NzVEZWM01tbUVZbW1kMERZcHZQdjIyUV9Nam9nMmhnNEFBNnJtWlluNDI4TEkwY1Z0NUhWdnlIZXowS0pJTG5TUQ?oc=5",
+   "date": "2026-12-10T07:25:43+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "3f14df6fb00d",
    "source": "Google News: biosimilar",
@@ -110,6 +335,16 @@
    "date": "2026-12-09T18:05:29+00:00",
    "snippet": "Belén Garijo is far from sentimental about the Sanofi she inherited in May, when she took over as CEO. Wednesday’s strategy update included a decisive retreat from oncology and non-rare neurology, eliminating ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d6e220064556",
+   "source": "Center for Biosimilars",
+   "title": "FDA Clears Simponi, Simponi Aria, and Eylea Biosimilars - Center for Biosimilars",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1NDQkR0ZzQ5a2tYajlNOWdQbENwNjRQX0thbjFhYmY5MlZzM2hQdnR3ZlRRRUx1cHI0RFNudzdZQVFfVnU2N0taMEFPQTJUeUN0bWZIeTU2M1EzcnNMeUJnM0UxMEpZZlBsWVcwN3hVMHFKSEFNOWxQWHZrR1QxRlloQUZDdVF6SFVUNUphUFNZVnZEbkVpRUg1MA?oc=5",
+   "date": "2026-12-09T17:27:07+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -183,6 +418,16 @@
    "watch": []
   },
   {
+   "id": "1fe00d5bcab3",
+   "source": "Google News: biosimilar",
+   "title": "Prestige Bolsters Global Tuznue Push With North American Success - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGVla0dxcDhJbEc1R1ltcUpscnEzYzhVd2FoRURGYTBSQ3dhRmZyT21RWWJSSUN1c0R3Nmo0SV9JbW5jTGdnemhvODRQc3dnTzJhY2ZNa29uUi1KUUVVal95cFdlTDd0QTRvbjE3NUlvM2FSQTg2Qkd1M2FKVGxkU1FSOERHcXE0Z0o0NnZZelBuTnNKMXU2T202TnRuZjJvcVY5R1U0UGlEeWk1SllGaXhhMndJUENrMURVSW05SUxuVTdTUFdWRnZPNnNRWUZPazRnZVJzZ3J2bkZTOERSTjJTa05fSm9QSk00?oc=5",
+   "date": "2026-12-09T14:42:21+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "bca379a4e40d",
    "source": "BioPharma Dive",
    "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
@@ -190,6 +435,16 @@
    "date": "2026-12-09T14:32:00+00:00",
    "snippet": "Source Bio is making a gene therapy that durably boosts levels of the hormone FGF21, a drug target that’s the focus of at least three other recent pharma acquisitions of MASH therapies.",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "a9f246804bfd",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSW1sT0lGZjBPUVJTODVSUUhfbEdKcUhsTk05bm8zT3YwUm1jTE40ME9wdGZHMHFYQ0JZOExrWjF2UUxydFByOXpQVUdmWTBsdmRzRExyNjVJNG1Idlp3QW5QNjVWbVk4V2k5Q21ZaEJ2aEJfWU1jM1NfUElyN0FNWkhwMW5JZndrZl84ckExVGtWMnV5akVCS3dfUmZxWDZpaFkzM1kyOWxua2ZYcGhINldLTHc5SlJWWXpJMG1KUGY2SzQtNFo5WXRyNlhaQlhhUXVRUmZjQUhmYkhQWnNBR3Q4WXdVRUpOVUd2MTZEdXhjX1R5WFhWZEo0Rk9Gb3M1RGJ1WkJnUXVYY2FyaWFPRXNfejNEVTdZd2dkMVVLLUJDWnpWWWljQXFXUQ?oc=5",
+   "date": "2026-12-09T14:02:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -719,6 +974,16 @@
    "watch": []
   },
   {
+   "id": "2e9c112b04cf",
+   "source": "Google News: biosimilar",
+   "title": "Zydus agrees deal for Richter’s RGB-17 romiplostim biosimilar - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3ZxNVY3WTdJd0FjZDVhdnRWb2dDWk9fMGFHbnljTi1EelhMa1ByXzFWN1lJVUltMEZvM08wS0VNRTE5bVRPVjdZME9uTnJ1cUdCNnc2cEpzekpEUnp3M2h0aEE2RmhOT0xBVi1aellwSHAwWktwTVlPaUxVNktIVQ?oc=5",
+   "date": "2026-12-08T12:02:18+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "5977fd4215db",
    "source": "Endpoints News",
    "title": "Epana launches with $118M to develop precision immunology therapies with AI",
@@ -808,6 +1073,16 @@
    "date": "2026-12-08T03:08:43+00:00",
    "snippet": "Eli Lilly’s weight loss drug windfall has catapulted the once-sleepy Indianapolis-based drugmaker into the ranks of the world’s most valuable companies. And it has no plans to slow down. On Monday, the company made its ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "3d5dd3726b5f",
+   "source": "Google News: biosimilar",
+   "title": "Shilpa Biologicals Licenses Its First ADC Biosimilar to Cristália for Brazil, Latin America’s Largest Pharma Market - BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT0hsZmZYa3pjUXRmMEU4QlpNTTVaelFmNzA3aXQxZ2JHLWRwMXNJc01xSzdDUkUwd1lsS1EwVjZUcGsxZTI4VnB6eDlWUWtDSm04OU51ZFhDOWtTcW5UWVpvUmF2NURlVGc0aUN6MkliSWZEb1YzUUR1cGM5YlJVNnNQOWtGWHdqMEhtMVZzSmpVamtKNkdxbTAzVXIwM2VvbkVNMXg3YllKYnVlTExYZElDSGFlaVJHdjlwQnA4NmpuTnZGcm5TelNFMmNkOGVRNDVGaU03TXdsLURNRGMxSXpPT3Jaam9f?oc=5",
+   "date": "2026-12-08T00:15:29+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -1340,6 +1615,16 @@
    "date": "2026-12-06T11:48:43.180852+00:00",
    "snippet": "Nominate up-and-coming early-career pharma marketing pros here to be featured in Fierce's \"Rising Stars\" Q&A series.",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "36d41a992b51",
+   "source": "Google News: biosimilar",
+   "title": "Pharmacokinetic, pharmacodynamic, immunogenicity, and safety study of BP14 (pegfilgrastim biosimilar) in healthy volunteers - springermedicine.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmw3X2FUSmdvQnMwVHlRdGFJSWFvY3pTWDZKLTdFSEtlTjE0Rkg4S2txSEMyMEl0UjdrcmlUbFkxOU1Od05LNWFVVFZfR2pHTkIyc1JqYjY0MjlSU2VJWTgxTHdZTTFGX0hFckFldE1la3RTVjZtZTJxTGE3MHk2NExLZ0FMMVNPUU1lenNZWjhwZ29Qc0FId090Y3hSQzBtRlVvdkVXUjRlX0VYVDJJcjV5TVl1T2FvSzZlVGh3WFV6RW1DN2Z6b3ZxeFM5VFk?oc=5",
+   "date": "2026-12-06T08:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -25502,176 +25787,6 @@
    "date": "2026-10-12T06:39:38.742044+00:00",
    "snippet": "Within3 leaders discuss why ownership, insight sharing and human judgment are critical to faster decisions.",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "68006dc5b004",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST Launches Darbecron in UAE - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hZzR5VHdQSTlaeFZzdUloMlZBb0I0Nmp6cEZJekJlVG9EdmYyaDB1blNlUXFwcDVxdFhFaUM2YVlMYzVURkwzMjczcUQyNmNpT2hweHU0NWZlSEI4cW00YkFUa0U0Z0xLdDI3WDA1dTNjcGtp?oc=5",
-   "date": "2026-10-12T03:56:16+00:00",
-   "snippet": "Dong-A ST Launches Darbecron in UAE Businesskorea",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "dbf96f7d4fc7",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST takes anemia biosimilar beyond Japan with UAE launch - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNlEzNk91Z1lPVkNUNVNkRkplZllaZ2oxYXVjMTJwelVZR0w4dDh2dkxTRFpQVERabE1fMXptNjhSNDNNMzdUeVZtWDlJZ0t3UGgxMGsyaVczRTVURkJOYTE1NjhVNjZBU3JDNXF4aV9tZ9IBckFVX3lxTE5iNlEzNk91Z1lPVkNUNVNkRkplZllaZ2oxYXVjMTJwelVZR0w4dDh2dkxTRFpQVERabE1fMXptNjhSNDNNMzdUeVZtWDlJZ0t3UGgxMGsyaVczRTVURkJOYTE1NjhVNjZBU3JDNXF4aV9tZw?oc=5",
-   "date": "2026-10-12T03:48:26+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "9dd10bd30199",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion posts first W500b quarterly operating profit - The Korea Herald",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QVEZEYWY0X0NjX1hHbnBlc0dsTjJ2U0lFT2luaUtqbUxOZ0F1RmFOS3pMR2xMeERHZ25BMGhnd1JqelhhNXZsSTNuZHFuWXFvVkV4WVFrdw?oc=5",
-   "date": "2026-10-12T02:27:25+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "e392a397fbfb",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST takes anemia biosimilar beyond Japan with UAE launch - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZRDdPekE0R2doTkJEaGp0bGJZRjRYaHh2eHlEUGotOUM3akJNQ2lFNkpIT1JuYWxiSVZ2X1dYbVdvRmJiM05GMFd1Mzd2QjhQZWJaZ0d3Z1V1dmhqWURNWHNwckhScG9BMkRMa1N30gFyQVVfeXFMTmI2UTM2T3VnWU9WQ1Q1U2RGSmVmWVpnajFhdWMxMnB6VVlHTDh0OHZ2TFNEWlBURFpsTV8xem02OFI0M00zN1R5Vm1YOUlnS3dQaDEwazJpVzNFNVRGQk5hMTU2OFU2NkFTckM1cXhpX21n?oc=5",
-   "date": "2026-10-12T02:01:35+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "06cf54ffef1c",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST Launches Anemia Treatment Biosimilar \"Dabecron\" in UAE - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbjBKOUUtVktabHpQckNaYmU0WFQwYXhPbUhPd2dlbEFzUC1TRXFZUXk4akJkUWZPQlZtMk05UXdLbi1QYk1hWWx1blYtV3NhMmxhVnpIbXo4U1A3NkNVbzJXdWI?oc=5",
-   "date": "2026-10-12T01:33:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0516096ad8a8",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST Launches Anemia Treatment Biosimilar \"Dabecron\" in UAE - 아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zNHg3cnJMNmpCNWQtNGdsMWNzdkRTNGVGSTk5UmhkWGU3aTdMOF93dWczMFFzRmx0cmJ6Q21WNmdrVm1yMWdBN055dVlXQzhUZnQ0QV9XMnVFU2JtazZ1SVlBc0RHQnhzSHRtN0g4NXFfTTA?oc=5",
-   "date": "2026-10-12T01:33:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2e6105ae29c6",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion posts record quarterly profit in Q3, sees growth holding firm - KED Global",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iclFvQ21taHhSTWowNENTMEJ5QnNaZTVmY0ZDaEVMZ3dDbF9JY0Z2c1o4X1lkb1pTWkFFR0V1MzNZYTdHN0lfMlBBNTZOc2tHME1sZlFZVThxQnNiNlZnaF9GUjlTZkV2QmNB?oc=5",
-   "date": "2026-10-12T01:32:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "9f95ceaac197",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST’s Anemia Biosimilar Darbecron Launches in the UAE - Korea IT Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lU0JQZ0VuQTZlTDJENjZ5X0pHS1JrcjFOTWU3cEdtbTJVSTdqUzJIMDhLZ2F3R253cWk1SE5DU2k2RmxJTXZRaS1jVjFjQk9tV0NEYmM2YUJCaVM0ZEVoTGhoYmdkX25mOHhQOGJBRTM?oc=5",
-   "date": "2026-10-12T01:26:18+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bd7ef180a786",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion's profit outpaces sales growth as newer biosimilars gain ground - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sZ3VQcTlFNk1iUE8xT2h0UUxhUlozZGIzalhjREg4ZE0ySm5nQVNVX0Z3N0tjZ1g5MzlmNzNiTEd0RlpBc2MwYm9WTnVoZUZSajJDR0h3Y3F5aS0xZHpOWXlqZjF0c3VKR190ZlJ30gFyQVVfeXFMT05sbE1fdGNMMlh1RUNldVFYZEpzUm9HeDVicFdWN2lwbHJNSkgtNVA3RUFiVjEwV1hjZXZHZ2MwWUxEVnNtQ2JsWUFJNTN6ZWJEbXVTY011RElwcUIyWmhZal9HSXgzMXhTVWU3cE5vTWx3?oc=5",
-   "date": "2026-10-12T00:35:03+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "5845026de9b5",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST Launches Anemia Biosimilar Darbecron in UAE - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFNoeWZSY0RXalVOcHcybUlSVG53M3NRNElFd0didVN5MDFuVy1ZSWJZNGZkSHphNUx3c0hVSXhfQTlZSGRWeGVJSkFGa0VrWVYyeFRfMHJLaGlqUXlZa2RaZDRhc0lmMnBITVJBNmJhUWo5QjlCOFhUM0MyQzNXVTRGTlh0ZkxSSF9NV1dDYzU4TmlwVjVydEN5Ny16VkU?oc=5",
-   "date": "2026-10-12T00:31:03+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "e1969ffa9411",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST debuts anemia biosimilar Davecron in UAE, targets MENA growth - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM19ocGY2Y0JhdTZ5amczVkhuM1RqazN4V2hXclRuMGh4RFJaNW5KZVhKekJGRkhiZGZUYzRkVHhNcG1VbE9XOFNTWGhvSmM2YUxsZWwzRmFFeURvTmxQeUxkS3phVm1LT3FvNk0tSk9Rek9PanJ3SHRnWnFfdWxzR2F5endDYzc1Q1VmU3ZWTVliMy1O0gGUAUFVX3lxTE4zX2hwZjZjQmF1NnlqZzNWSG4zVGprM3hXaFdyVG4waHhEUlo1bkplWEp6QkZGSGJkZlRjNGRUeE1wbVVsT1c4U1NYaG9KYzZhTGxlbDNGYUV5RG9ObFB5TGRLemFWbUtPcW82TS1KT1F6T09qcndIdGdacV91bHNHYXl6d0NjNzVDVWZTdlZNWWIzLU4?oc=5",
-   "date": "2026-10-12T00:17:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "67b724b272a0",
-   "source": "Google News: biosimilar",
-   "title": "Dong-A ST debuts anemia biosimilar Davecron in UAE, targets MENA growth - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdEFKR3NHSkpMNnp6a1MxdGt5R3hLVF9jWmdiYnVNWE04UkcxWWxxSlZQRVF1aUlycGFJZ1l1Ui1McjBpeTdLc3J0ZW9FSV9rMWlwc2xEeDNoSExPeDZoQlNiT25CTDZzUG1pNkgzV2VNR05hcElaLTZEcUNkN1cwSNIBlAFBVV95cUxOM19ocGY2Y0JhdTZ5amczVkhuM1RqazN4V2hXclRuMGh4RFJaNW5KZVhKekJGRkhiZGZUYzRkVHhNcG1VbE9XOFNTWGhvSmM2YUxsZWwzRmFFeURvTmxQeUxkS3phVm1LT3FvNk0tSk9Rek9PanJ3SHRnWnFfdWxzR2F5endDYzc1Q1VmU3ZWTVliMy1O?oc=5",
-   "date": "2026-10-12T00:17:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2b88c8adef9d",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Posts Record 510 Billion Won Operating Profit - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHNjeTA4b2x5WjkxaVdVb0pDX0RvUU90cFVjNlUtMFNlUHp1aHFGWmltdXVOX3NSVnpjZGlsUmhVX0ZlS0RreFpqTEF0ZnRtenU4eE5TdVpVNVVxM0ZabDNDMEpTZVkzTE9NOGs1b1hSd3pXVWhGMmtweXBsOGRwNmpFSnBJa19P?oc=5",
-   "date": "2026-10-11T23:56:32+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "8651e9d0c31c",
-   "source": "Google News: biosimilar",
-   "title": "Celltrions Q3 profit hits record on newer biosimilars - Aju Press",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiZ0RVRnR1Q0lsZjgxV29RZFlFc0ZfYXA2bk1tVkxwaWREOEMzQ3RCSW5HRjVaYUNfXzBadUl0REdseTdUU0dCa0hXXzRJUTZlYmJ1YWp1UdIBV0FVX3lxTFBiZ0RVRnR1Q0lsZjgxV29RZFlFc0ZfYXA2bk1tVkxwaWREOEMzQ3RCSW5HRjVaYUNfXzBadUl0REdseTdUU0dCa0hXXzRJUTZlYmJ1YWp1UQ?oc=5",
-   "date": "2026-10-11T23:36:25+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "76a2359b139f",
-   "source": "Endpoints News",
-   "title": "AstraZeneca blames trial design for Phase 3 failure of bone disease drug",
-   "link": "https://endpoints.news/astrazeneca-blames-trial-design-for-phase-3-failure-of-bone-disease-drug/",
-   "date": "2026-10-11T21:00:05+00:00",
-   "snippet": "New details from AstraZeneca's failed Phase 3 trial of its enzyme replacement therapy for a genetic bone disease suggest the test missed its goals because of how the trial was composed, as the drugmaker seeks ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "25f9a19889c4",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar Firms Race for $400 Billion Patent Cliff - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZEJsZU1fc1l6TTZPWDNiRTZUNnQ2TGlIWnhTT2JncU9ldzY3MjF2MnNNeFRoOGtnM0hoRVNXanBrNzMyYnV5SGNQR1l1b2VuTlZlcUNDSXhfU0wxdVNpUlhXWFZaT3ctb1NGY010Q3MwVHA1V1RmenBabmdQVUhzYVBoSGhOYjhQ?oc=5",
-   "date": "2026-10-11T15:37:38+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
