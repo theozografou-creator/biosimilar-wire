@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:23:19.547436+00:00",
+ "updated": "2026-12-12T14:44:33.672749+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -52,6 +52,56 @@
   }
  ],
  "items": [
+  {
+   "id": "b1766f355ff6",
+   "source": "Endpoints News",
+   "title": "#ASH26: BeOne outlines Phase 3 win for Brukinsa in mantle cell lymphoma",
+   "link": "https://endpoints.news/ash26-beone-outlines-phase-3-win-for-brukinsa-in-mantle-cell-lymphoma/",
+   "date": "2026-12-12T13:01:23+00:00",
+   "snippet": "BeOne Medicines detailed its Phase 3 win for a new Brukinsa combination on Saturday as the company gears up for another potential approval in patients not eligible for a stem cell transplant. In the first-line ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "e341fa9698f0",
+   "source": "Endpoints News",
+   "title": "Sanofi's shakeup; Lilly's patent cliff plans; and more",
+   "link": "https://endpoints.news/sanofis-shakeup-lillys-patent-cliff-plans-and-more/",
+   "date": "2026-12-12T11:00:38+00:00",
+   "snippet": "Welcome back to another edition of Endpoints Weekly! We're fast approaching the new year but that doesn't mean the news is slowing down. Make sure to keep it locked in at Endpoints for all the ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "e3fe4898a8fb",
+   "source": "Google News: biosimilar",
+   "title": "Mike Lee Leads Unanimous Senate Passage of Biosimilar Bill to Lower Drug Costs - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBBVWU4eGJwTWluTTJhN1hZR2VJRUFLMkwtQTdnR3pheUU0cmpwbmRQNll5YThRVE4wd0h3cTQzemhLOGpRWmgySk1GWS0xTDZPRlRvdlFoS0Y0OTFzOUdLdldzR2ZDRnR4TXc1WG1Rd2lOUXdvbWt4THFkbDlVQmpUN01qUzdmNlpOR3gwUktJZlVmX2FNUmprdWNTMXRSbGdLQnZRTkVJNk9mN1ZJbUVVczdZSE0?oc=5",
+   "date": "2026-12-12T07:13:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "ff9afb037ec8",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Polpharma Biologics Sign Guselkumab Biosimilar Deal for North America - Machine Maker",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzlZalBJTmFRaTg1M3E3eVlmY3E1VFpZY1lnbU5kcHZYTnZ0M25ENl9NekZSQkpoSjFNZXhZeUt0LWhzSi1FQjRGVG5iMDVKUS1UZS05eUNMeS1RTWxHRWhYV0U1TUlZclBSNERGMWc4V3ppTjhmQldnX3RvX2k1Unh6YWNjUHlWR2pobXA2UURQOHhBZzctLXE0XzdKdzQ0OVhkbmRKelBrcGVxLUE?oc=5",
+   "date": "2026-12-12T06:18:22+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "312dcd59a0cc",
+   "source": "Google News: biosimilar",
+   "title": "VICTORY! The Senate unanimously PASSED my Biosimilar Red Tape Elimination Act to expand access to generic medications and lower prescription drug prices for American patients. https://t.co/ty8jaxBcXQ - Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xSkM0anBjMHYzWEdockxOVnE1eUNiZHgycWRXSnVXN2FGREF5dW1Hb09WMTJ1T0JTMTZpeEt1aUZDZTQ2S0E0bDIyQXFPNExOc0lHVkhFQTFsNTNHVDFrNGo0QU5RcXJjRGNKOQ?oc=5",
+   "date": "2026-12-11T23:04:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "b96c41ac2a73",
    "source": "Endpoints News",
@@ -223,6 +273,19 @@
    "watch": []
   },
   {
+   "id": "e8c8674d7505",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves SIMPONI® And SIMPONI ARIA® Biosimilars From Teva/Alvotech Partnership - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEtJQXIxS2E0alpyQ2RTamw5Y0pRMXZTWmtaelRKNWE1V1htN0pQVnVMbE9va3duLUhabVphX21idDhGR0pmYWJ2Q2JfWkZsQzgxb0NRZ1AxQmNRSXRvbmhmVEtyUDYtelFGUWdJaHdGYVlCMGJ1RDlEdFdDNmVWZGJMZ3pNZU5LLVBYRE9GTy16VGp5VVBHOHBvMVk2eE84VFh0dTFmY3pHeU50UkJlOUp1M1BlN3dCX2stZktSRVVFN2JtSXF1SlpEbkFWRmt1VDBYTFUtUEJDQmotVGpkN2w3aDhNX2otczhRWW5sTU1Ya1ZNelo3b0ZYaTI?oc=5",
+   "date": "2026-12-11T08:49:31+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Alvotech",
+    "Teva"
+   ]
+  },
+  {
    "id": "d6f4f96cc939",
    "source": "Endpoints News",
    "title": "Priothera gets $90M for leukemia candidate shelved by Novartis",
@@ -298,6 +361,16 @@
    "watch": []
   },
   {
+   "id": "1a70d3186cff",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences Inks Deal with Polpharma Biologics for Proposed Tremfya Biosimilar in US, Canada - Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMXg5c2dlcTNUVjVnV0lBUU5rWmNfaUNqLWpTSGo3OXc3MmY1NVVxeEhFV3YyNTdXMGhrUUFuU2F0RUQ1ak9Gc1hpcVdXaXg1aUJLTHdoLTF2Q0FFTzVMTXJaM1J6b1dqWEJTTFgzVnVkLVpFVlNQZTE2RHRDaXFLTGhvWDlBU3JHRGFzU2x6Rk1tSDRicjFGaFgtSXBDc0xWYnhFU0VoOXgycHZ6YlpUMjdiQTEwaXAwMFVvNGhKQV9sbGIwZ0c1Xzd3UF85MWNzTjlEeWVpa3dldGgwMXV1NElsTUF5b2xCa0HSAe8BQVVfeXFMTlNYX3NKdTdnaHRJbS1MU0d2VUpzTGdoQW1xVzBqR2loV0xkX1RMZlpxWUYtY2JhZktnQjFlWGlPaHp1UWhLbmxuLWFvYUozc3pONWRmMDZKY0tsRWpIZUlSRWRMQ2lFeENNaDYwNC03OENMb2Jrc29CSUhJMG9wbDdMNVd3andDMUVkY29jeXpabVktQWJOLWNNbnJnYlczTFdjYVh5MElMSExrMFloVkdVbWVrX3FmZXlHbjJucXRTS1d2UVM5b094REcxUnItVEE5bjAyX3BvYm0tc3JLdG1udkZ2YVoyb2JUYW1iY3c?oc=5",
+   "date": "2026-12-10T17:47:42+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "4d1128d1dd52",
    "source": "Endpoints News",
    "title": "Merck's sac-TMT trial win; Rani offers up to $1.4B to license Innovent antibody",
@@ -368,6 +441,16 @@
    "watch": []
   },
   {
+   "id": "1634e66ccffe",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Polpharma Biologics ink pact on biosimilar - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcWx5YVRGdU4zR09yckFHdmxOTEpsSUdxMlU3VDlPZXVtWEdrNENpN0lPaW11OUxoTzdXQ3N2RVdwdEM1ZVhfN3VXOGJQWHAxZ0FTM2V1R25iNGVfTV9jc0VhVFNRNDY4TkhGc0xORXMyZGJuYUYwN0wzSWhzeVE2bGhEajlRRzhRSElTeElRRkM0QjRiZFJvUnpfMTFybGo4LXg3MdIBqwFBVV95cUxQREQ0dk1OR2ExdEEtM3lTb3pXd21WNUJMQU5MY0xuSWZObW5lUUd6ZjBsaGprbzJvVHc1cFgyTDZHZ2QwZDlwdFE3V1gtdTFZU1hibVpsUTROREpQTVpzdGQ4SmNrakdteFNhN1JwZXFTWDB2Zm1vM0kyVThUc00yOS1kOS1QZ0NDTjRHYlRXc2RWQWhzdklWS2dqVlNrbGZiZjJVd0ZGNDB0cGs?oc=5",
+   "date": "2026-12-10T15:05:47+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "896262a8bbac",
    "source": "Google News: biosimilar",
    "title": "Zydus sets sights on J&J's psoriasis stronghold with Tremfya biosimilar - pharma.economictimes.indiatimes.com",
@@ -385,6 +468,16 @@
    "date": "2026-12-10T14:00:46+00:00",
    "snippet": "Ambient scribes rank among healthcare’s most sought-after AI tools. But as the companies that offer AI notetaking evolve in increasingly similar ways, they're having to get creative with how they make money. ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "8bf0983fea5f",
+   "source": "Google News: biosimilar",
+   "title": "PharmaVentures advises Cell and Gene Therapy Catapult on its collaboration with Ena Biologics to manufacture a low-cost GLP-1 biosimilar in the UK - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWpVdklrdHRURlRHQWZEdWlRUXVPNG5DMm5Lb0Q0WU9DTUhnMmNnOVFOX2pQRWc3Y3VGR2J3SDhqTlVuQ2lveE0xZ2hwUVE1Q0RZSDFwV1lKNUFKRGJhcF8zVThFV0txQ3FWTDlhdmVKWDlLRmZXdGNXM2VwVkU3RVl3TXJZQ1dvMDFpNlZ4ZUxMTnhCdVJ1VHdLUy1zNUE1Rlc0?oc=5",
+   "date": "2026-12-10T14:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -652,6 +745,16 @@
    "source": "Google News: biosimilar",
    "title": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada - PR Newswire",
    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSW1sT0lGZjBPUVJTODVSUUhfbEdKcUhsTk05bm8zT3YwUm1jTE40ME9wdGZHMHFYQ0JZOExrWjF2UUxydFByOXpQVUdmWTBsdmRzRExyNjVJNG1Idlp3QW5QNjVWbVk4V2k5Q21ZaEJ2aEJfWU1jM1NfUElyN0FNWkhwMW5JZndrZl84ckExVGtWMnV5akVCS3dfUmZxWDZpaFkzM1kyOWxua2ZYcGhINldLTHc5SlJWWXpJMG1KUGY2SzQtNFo5WXRyNlhaQlhhUXVRUmZjQUhmYkhQWnNBR3Q4WXdVRUpOVUd2MTZEdXhjX1R5WFhWZEo0Rk9Gb3M1RGJ1WkJnUXVYY2FyaWFPRXNfejNEVTdZd2dkMVVLLUJDWnpWWWljQXFXUQ?oc=5",
+   "date": "2026-12-09T14:02:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "0984fe7fc48e",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3dqcEF6em1SVHVYOG44WklJbDJId1BYbUNWRlNsWnFKX0lMeXhINl9Ja3Yza0xhMzVvVWF1cS1jeGJMR1VXZTJSNUtLMndlM2E4WFdkVGEtam00N1RGTUZiZDNZZjlhQ0Z6dUs3cGRnVEh6XzlaUUg2R3NpOUE5R2pieGlGb1ZLNHNGdmM3ekVWVkU?oc=5",
    "date": "2026-12-09T14:02:00+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -25121,378 +25224,6 @@
    "snippet": "Health tech companies have been racing to grow AI scribing tools into software that health systems can use more broadly. Some are leaning into medical billing. Others are serving specific ...",
    "biosimilar": false,
    "watch": []
-  },
-  {
-   "id": "a8b512eb4e55",
-   "source": "Google News: biosimilar",
-   "title": "USFDA accepts Zydus-backed Keytruda biosimilar for review - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc21QdzVwcVBOU1YxUjVYOElieEN0ekZRWDJXUlVhRUNSeXdOTEZUVkF5TEJhcTd6cjN1bFEyTVl6QWF5RWxBNEozWW1DeEtrUzJEZU4wczRkRlROSVdGSmV2dkNwNlNUa19OTzhCQlBrNVhmVlBEeG1vSU1sdkdEdE1MSWxNdEE4RV8yQXY0TUF5RmVlUHdPNlh4Wm5iNW1qaG1tR2dabXZnQVl3cVhHNUF1aE50RmFIMXBaRFp6MDFYcUtzUkxDcXNRSjM1RGfSAdQBQVVfeXFMUEZyRnNtSlBDcVJDVlRxV096TXlKWlp4ZXNtZWdwX0htc1FUWTktWnZiUHhpd2dRYXhvUFBHMmFLLU1qOVh3ZUg1eW55TEp0aXNpSUpHU0dvV0JvRmVQME9QTkk0eXVSTnFJRUVtN2RrR0ItS09tdTQwNG5seENwY2VDOGJ5V0h3WUphYmVJNkdlOE1KZkQtNGJsRHEyZ3FoUFN2bDB0dnY0SDF6Vmdsa3A0cWM4UTliUmRkanhTeldWWXd4bFZxQ3dGQUJGdHFFTDRLbEg?oc=5",
-   "date": "2026-10-13T13:40:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "9492ed360874",
-   "source": "Google News: biosimilar",
-   "title": "'Maximising off patent medicines and why the PBS needs a biosimilar strategy' - PharmaDispatch",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGZjSFg0TFZJd2NmRGJabEp4b0dTTHNDUVdSWUZGa0V5MjJoc2E3U0xlaWN0MkFOVVR4emIyTElaMUw2RGZUWjhrUWFVZ3pPQjg5d05abjZyNWRadU5zSTlZa1JBazFocHB6YXl2Qk1zNjNmVm95Q093aGI0b2tGeUpQVnR6SUszWTM5dGU3YXFXLXhoOFNYUGhWLU1ZZFZZbTM3V0tn?oc=5",
-   "date": "2026-10-13T13:33:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "fb06a8839e6a",
-   "source": "Google News: biosimilar",
-   "title": "Zydus and Formycon: FYB206 Becomes First Publicly Announced Keytruda® Biosimilar Accepted for Review by USFDA - PR Newswire Canada",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWGd1RW02RUN0R3JrVlpsQklQZVFVck1odHMzc19uX0lRR1NCZlJUXzBTVFFad25xelFQS1dDVjZrVEplbGl3WE04ck40Wmx6YjBULUlhN245Q0ZJSy1LY0pobzZNOUo1MV82SnZMb3Vqd3pOYjdyRDBqTV9HbTNzMWdqdEVmR1JuQ1NsczJXYjQxUHE5X3dVR1lTdHduNk9KTC0yeXJEY2VTYlFCc24tRVBjRXBGU2RHOEg1NjE2elk2ckZET3BhaWc5a3VOR1JONExJZVVHTWdLSnJmUEZNVDdOODJyTnA4WWhMdFlldlpWOU52?oc=5",
-   "date": "2026-10-13T13:30:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "0fb67fc2eb6f",
-   "source": "Google News: biosimilar",
-   "title": "FDA accepts Zydus and Formycon’s first-of-its-kind Keytruda Biosimilar for review - Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkNFZW1FeXc0N2lDc3dDYmd1Snc4MXFPZjlDeEJVOTcyV0hyMGp2eWFFQmZmNjJLUy1VQzk1YjdkLUVjZlZzOUJNSGFfeXhBN21mTTROaVNNNjlsSzNEODhZc3pyM0dMbU5saER3ejI0NnItWVpLQjhoUHEyUlRmZVdzLUZOdFZhYUpUZWFyWDZlUWVGby1jaWJXZFRVQWVSNWRqLWIyanBRaWdFbElhZnE2eENiNHY4UDBSS2NJVWxCY012YlJ3T2Zn0gHQAUFVX3lxTE9SRUhOMnJqRGZoYUF4dGp1TWF4X0tjYWxmLXNNaWZ1cEw5V0FKalAxTl8yX0VMLWhFVUcwdkx2SktJVzhpMEhDYkV3Z3JWRlczRnNnLTRkVkloeG5YTkQtdzljdVMzcmZEV3ZQUHpFSFpoUzZlRzhRdTBhQjN2TEJiRFBVSEZZdTRHcHdTTjY2V3IzU1hHTXVXZ0lXNTBoMWlhX3ZQN1QtWks5SmdONTB6d2ZELV9DcU1JMHdIbzFQSGhLYlBNTE5kcUVHSjhrYjk?oc=5",
-   "date": "2026-10-13T13:30:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "40800e293780",
-   "source": "Google News: biosimilar",
-   "title": "Zydus and Formycon: FYB206 Becomes First Publicly Announced Keytruda® Biosimilar Accepted for Review by USFDA - PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNa1o1ZEd0NVlsQ2cwVGRObWR0LWtJZVNJZnNzaWxjdFZ6Q19ZdU1ZM08tZE94UmNXUDhTU05kT05DM0pMZWR3X2NYV2V5SXV0X2FJTnBkTEVlbU15NnpvdUJiSGgzaU4tQ3VWcDJXWG1UN1JxS3VpR2VUcTlRdWlNcl9wWDJ2N0xaRXM5WFNxQjFzd3pKdElDUHFURjNGT29ac3VQVVV1Sm5FYjk4d3VHQUM0MFdHcXBLYmlXQXVPY0g1VTdXSFBETTVFdUh4WDJ5aF91aWxlYzd4cGg5aTBsMW9jWGpkZ1ZnRGMwakVkQ1RLZ0dwR1E?oc=5",
-   "date": "2026-10-13T13:30:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "8ea98510fc58",
-   "source": "Google News: biosimilar",
-   "title": "Zydus, Formycon Hit Major USFDA Milestone for First USD 31 Billion Keytruda Biosimilar - Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY1ZJZHlDMzFCYzJYeGJMVFAtZndiV1BBblRaRGdoQUYxWlZ2QV9BeWNDU0JYZmUtMGZmNUFGQWpFb2s1Yld5dTE3b2dtdTV6TGRCYnF3ekVhS2VObTdKRmpydHlMZ2NTbndsMi1ZLXVXNHBMTm1tYzE3OENCMU4tUFdWbWxRVjJleHBHT196ZnQ2RmlkX1JzTWtPeHpNRVlhYzhSWEI1bWIyOHBVNTZhS2dvVGlmU3lyNWhWQWl4eVBXcU9ieGh2VWpHRmhDV1BRcVY5RXNnN3fSAd4BQVVfeXFMUEkyLUREdlBNQU41WEpfWGh5Y2dpSEVjYmd0WTVXVTJlMV94UkU3a0VxT2lraGZfd0U5QUhxY0ZxenplUGRSMm9iVXk3WkFEMGo0SUxYdTE0VEhKVW02SUJMMmhnemJZT1pqOVJ0M1NwNHNLZlR3WVFOM3lFWjZvUkp5dWt1WUktSmkxQmpDS002MEdHVjA2T0hkOVJ5YW16VUpyWWFBZXBiejMzYVNpbUFJS0dTZThqS1Uyb19lSDk2dHpXYUlydUJyWGdJbFJoWk9NeUdCYWROOVZyem5n?oc=5",
-   "date": "2026-10-13T13:03:19+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "35173ba8ed85",
-   "source": "Endpoints News",
-   "title": "Readily raises $11M to help insurers stay compliant",
-   "link": "https://endpoints.news/readily-raises-11m-to-help-insurers-stay-compliant/",
-   "date": "2026-10-13T13:00:59+00:00",
-   "snippet": "A startup that uses AI to help insurers keep track of changing rules and stay compliant just raised $11 million, Endpoints News learned exclusively. San Francisco-based Readily tracks and flags changes in government regulations for ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1b9f62183a15",
-   "source": "Fierce Biotech",
-   "title": "Roche inks $1.2B deal with China's Rona to enter emerging ALK7 obesity race",
-   "link": "https://www.fiercebiotech.com/biotech/roche-inks-116b-rona-deal-enter-emerging-obesity-race",
-   "date": "2026-10-13T12:38:58.217570+00:00",
-   "snippet": "Roche has committed $100 million in upfront and near-term payments to license Rona Therapeutics’ ALK7 drug candidate, joining Alnylam, Arrowhead, GSK and Novo Nordisk in an emerging obesity niche.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "292b6decd4a9",
-   "source": "Fierce Biotech",
-   "title": "Pfizer inks $500M Enodia pact to join Lilly in emerging protein degrader field",
-   "link": "https://www.fiercebiotech.com/biotech/pfizer-inks-500m-enodia-pact-join-lilly-emerging-protein-degrader-field",
-   "date": "2026-10-13T12:38:58.217570+00:00",
-   "snippet": "Pfizer has followed Eli Lilly into the Sec61 space, inking a $500 million deal with Enodia Therapeutics days after its Big Pharma peer formed an $870 million pact with Gate Bioscience.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b35c5b126abc",
-   "source": "Fierce Pharma",
-   "title": "ARPA-H program manager talks 'first-shoring' philosophy behind $125M RNA manufacturing network challenge",
-   "link": "https://www.fiercepharma.com/pharma/arpa-h-program-manager-talks-first-shoring-philosophy-behind-125m-rna-manufacturing-network",
-   "date": "2026-10-13T12:38:58.217570+00:00",
-   "snippet": "Rather than another instance of on-shoring enthusiasm, ARPA-H’s personalized RNA drug production network project should be viewed as more akin to a “first-shoring program,” said John Schiel, Ph.D., program manager for GIVE at ARPA-H.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "03916dd1ad95",
-   "source": "Google News: biosimilar",
-   "title": "Zydus unveils first publicly announced acceptance by USFDA of Keytruda® biosimilar application - BioSpectrum India",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX2tBVVJyNXliTG1qSExsT3B5bHhJRTVkY3JNWnhrX0xZbmpvakt5M2dJWWdhVDJ3bTE5eXV6WDBZeUFtYnpyME1xZnhnQllCeUlZcmNib2d4cTVRc3lfbzNPclBVdEk2ZWlVekwyQ0c2U1hMaU1ZQlpyckM0a1hrcW5GaExDOF9JU3h4SkI2Smk2VGVQMUVfcE9ud3NnVUN6WU52UG9VZnE3M3EyUU9rT2pOOUw4eWJPdTUtWTlXM2s5SjZZUFI1dnBOVWlUOWZWY3k2Ty11aXpzY084SXc?oc=5",
-   "date": "2026-10-13T11:33:56+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bed0c0ffdce0",
-   "source": "Google News: biosimilar",
-   "title": "FDA accepts first biosimilar filing for Keytruda - Новости GxP",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3dDSl9ZRVZrd1hoVVZZYS0waTA2dlpsY1lvcFhyNV9rano0dzZRRHVJcGd3Z0c0SnozS3luSk9xeVNWOFJwNHhfQjNBaS0xY053RlhSVEs4S3ltRUllNmxBYmc5WEg1dkY2ZnRPbThSZFM5ZTR4X1lIVmhxaVFjcEJ3dWRrT03SAYcBQVVfeXFMTnd3Q0pfWUVWa3dYaFVWWWEtMGkwNnZabGNZb3BYcjVfa2p6NHc2UUR1SXBnd2dHNEp6M0t5bkpPcXlTVjhScDR4X0IzQWktMWNOd0ZYUlRLOEt5bUVJZTZsQWJnOVhINXZGNmZ0T204UmRTOWU0eF9ZSFZocWlRY3BCd3Vka09N?oc=5",
-   "date": "2026-10-13T11:08:56+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "17bb2ea271e8",
-   "source": "Google News: biosimilar",
-   "title": "健友股份(603707)：生物类似药商业化元年 将驱动公司更大成长 - Futubull - 富途牛牛",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGd5WWl6WXJHYUZaNDF1YWdUVV9ldzlsSWhwanZucFFPZmZlZWJHX0JVSjNubXc0d3RQOGNaWjU5akdjNVpIZGM2MjFnTDBiU1hBaENsa2Y0NlVzMFMyc0FINl9mV3ROVU53R0JBbnlONElDTjBLVm9RWXhWdU43ZXhyV0tGcHVMRnFhUDV4S3VHazV3OWFjdXpuMi1ka0l2bV9MOURPQ1E5cjNveXJ6em02d1F5Wk53Wnc?oc=5",
-   "date": "2026-10-13T11:03:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2e98f58c120d",
-   "source": "Endpoints News",
-   "title": "Paragon spins out ninth biotech, sending cardiopulmonary drugs to Alaunos",
-   "link": "https://endpoints.news/paragon-spins-out-ninth-biotech-sending-cardiopulmonary-drugs-to-alaunos/",
-   "date": "2026-10-13T11:00:48+00:00",
-   "snippet": "Paragon Labs has created a ninth company, using a reverse merger model that it’s honed over the past four years to send Velaris Therapeutics straight onto the public markets. Velaris completed a transaction on Tuesday ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "62bb0469611f",
-   "source": "Endpoints News",
-   "title": "Apogee execs join Paragon to scale its R&D, company creation engine",
-   "link": "https://endpoints.news/apogee-execs-join-paragon-to-scale-its-rd-company-creation-engine/",
-   "date": "2026-10-13T11:00:35+00:00",
-   "snippet": "Some people would think about taking a break for several quarters after selling a biotech for $10.9 billion. Michael Henderson and five of his fellow executives from Apogee Therapeutics are not fading ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6b9fdf12a837",
-   "source": "Google News: biosimilar",
-   "title": "Formycon Breaks New Ground In More Ways Than One With US Keytruda Biosimilar Filing - insights.citeline.com",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYmxWSV83UUlxcVhvRGFQT1JfcUp0d1RPYW5la19ORXlsOWgySVpFdmU1Ym5EOTV5Z0Y1R2lydklWMHl4NFUxei14VUNFQ2RwR1V0b2g0RWZaRlF6U0p5WVZoV190eXRGY1RscEJrYV83WDJ5YnVEMnBlZ1R5RkFXZG45OVhVcDZ6SkdQWDVMUk5xNmYyaEUzSUxXb09CRU1uMjhJakkwV3dGQ19RVVNpcWZ2Yk9rRFdydThabUZzQmRKT0tscmVtbklIUE44UzlYd3htMk5HTE5QcC1NQzU0RWJXN05UMHl4T19LZDB6VGZZVERkaW01VWlBZW9yT2RkS0FTNms2TEl4VjF0?oc=5",
-   "date": "2026-10-13T10:44:32+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "31cacecc3e62",
-   "source": "Google News: biosimilar",
-   "title": "Zydus’ Keytruda biosimilar application accepted for review by FDA - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX0dQNktTRWdSQ3BTd0gtVUd1LTVEMXFwUXVqQzdkWXdPRzgzbFhFYk9BZ1JrdkpiSHBFYVFWRmxRamNhSnV2bzRyLUtkWWVNb0E4cjdrekp3ZE0xQ3preFF6OTFtRTdRV3c2cld1Q1o2OFpwekZxZ0JleVJwY2dZdjR2QUQ4aEtJVHUwMmh2YlVVS2FLOUpscS1GUk9MQTBMVXd1c2FDR3ltY291X3R2cWVIRHBlREp6Z0hCdVJHQkFsMXFhVE5RVUNIOUE2UHJUQmFCZ09Zcko3aDjSAdsBQVVfeXFMTV9HUDZLU0VnUkNwU3dILVVHdS01RDFxcFF1akM3ZFl3T0c4M2xYRWJPQWdSa3ZKYkhwRWFRVkZsUWpjYUp1dm80ci1LZFllTW9BOHI3a3pKd2RNMUN6a3hRejkxbUU3UVd3NnJXdUNaNjhacHpGcWdCZXlScGNnWXY0dkFEOGhLSVR1MDJodmJVVUthSzlKbHEtRlJPTEEwTFV3dXNhQ0d5bWNvdV90dnFlSERwZURKemdIQnVSR0JBbDFxYVROUVVDSDlBNlByVEJhQmdPWXJKN2g4?oc=5",
-   "date": "2026-10-13T10:42:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3b3636904280",
-   "source": "Google News: biosimilar",
-   "title": "Zydus’ Keytruda biosimilar application accepted for review by FDA - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczZCNnBXdU5nb2pmeHRpUHZrcGlBeC1ia0k3VkY4djZ5QkdtVEZTVVBxa292VEppV2dmLU9nSFl6SkZoUEtpMDFGenBFSUZXNUlwbmtBeWwtMUtDbHZnYnJ4WFN2N1F4R0JBQTJ4NzBoOXZ2VndwM0xQWnVQSWpJQWxqYmxkdzk3VzV1NkhRaUk3YzBfS1JpdnI4SW5PY1Q1UkVUTFQyb2JXalpkOTJDM0x6S3Jxd2xhaHhQT1RyZmdlYWpRNUNMeUJaamlNRFhkbHBjbFZn0gHbAUFVX3lxTE1fR1A2S1NFZ1JDcFN3SC1VR3UtNUQxcXBRdWpDN2RZd09HODNsWEViT0FnUmt2SmJIcEVhUVZGbFFqY2FKdXZvNHItS2RZZU1vQThyN2t6SndkTTFDemt4UXo5MW1FN1FXdzZyV3VDWjY4WnB6RnFnQmV5UnBjZ1l2NHZBRDhoS0lUdTAyaHZiVVVLYUs5SmxxLUZST0xBMExVd3VzYUNHeW1jb3VfdHZxZUhEcGVESnpnSEJ1UkdCQWwxcWFUTlFVQ0g5QTZQclRCYUJnT1lySjdoOA?oc=5",
-   "date": "2026-10-13T10:42:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "e0314d93356b",
-   "source": "Endpoints News",
-   "title": "Syndax's lung disease ambitions for Niktimvo end with a Phase 2 failure",
-   "link": "https://endpoints.news/syndaxs-lung-disease-ambitions-for-niktimvo-end-with-a-phase-2-failure/",
-   "date": "2026-10-13T10:25:02+00:00",
-   "snippet": "Syndax is ending development of Niktimvo in a rare lung disease called idiopathic pulmonary fibrosis (IPF) after the treatment flunked a mid-stage trial. The company was evaluating Niktimvo in a placebo-controlled Phase 2 study. The ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8b81d0aa4931",
-   "source": "Endpoints News",
-   "title": "Roche's seventh China deal this year is a $1.2B obesity pact with Rona Therapeutics",
-   "link": "https://endpoints.news/roches-seventh-china-deal-this-year-is-a-1-2b-obesity-pact-with-rona-therapeutics/",
-   "date": "2026-10-13T10:19:03+00:00",
-   "snippet": "Roche is set to fork over up to $100 million in upfront and near-term milestone payments to license an asset in a red-hot field for obesity: ALK7 inhibition. The deal with RNA interference specialist Rona ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "84739a50a5ab",
-   "source": "Fierce Biotech",
-   "title": "Nurix drops one BTK degrader as momentum builds behind Roche-partnered option",
-   "link": "https://www.fiercebiotech.com/biotech/nurix-drops-one-btk-inhibitor-momentum-builds-behind-roche-partnered-option",
-   "date": "2026-10-13T09:32:33.013735+00:00",
-   "snippet": "Nurix’s BTK degrader zelebrudomide may have survived a clinical hold in recent years, but that hasn’t stopped the California biotech from dropping the cancer drug.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e6cb36c03566",
-   "source": "Fierce Pharma",
-   "title": "Galderma sculpts new narrative around menopausal skin changes to fill awareness gap",
-   "link": "https://www.fiercepharma.com/marketing/galderma-sculpts-new-narrative-around-menopausal-skin-changes-fill-awareness-gap",
-   "date": "2026-10-13T09:32:33.013735+00:00",
-   "snippet": "One in two women is unaware that hormonal fluctuations during perimenopause and menopause can affect their skin, a Galderma survey found.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "abfc7f776884",
-   "source": "Google News: biosimilar",
-   "title": "Zydus moves closer to US market for Keytruda biosimilar as FDA accepts application - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMWdBaklTeVVvLU9heXViaHlVWFFGay1pRnNkZENsY0F1ZkhrZ1BWYktDdGRXZkgxOFNaLWUzLS1rZS05eUtQOTRWb28wcWNrc2JRc21TWXcxV3lKY3YwSnVzZWNFcnZaenYyN0thQjc3cE84Z3p4ZjFIa214TGpLMUhaaTlVQnB3SXZaUzJJSlB4Sm5tbHNUWV9HamxXaEZqZDNHWmJMRVJvQkVTd2dtNGhERnp0dnhtWEpWWXpnbjRncmU0TVJPcEFtRFFfOWhnZGU2V2NsYjhCc1htQl9HWW4tekFzYk1UTm5aSXhQQl9wZnRqeXM3azI4M19VUzRZYzV0dmZR0gGLAkFVX3lxTE9MajdGMzMzQUFTbTFXd3NQT2p4X1YxaVFTdmZtV0FxSDhrblRZcy1UdTRUYTAyN05XXzhSSUhocHhTWTBmckQtZElPVklSWUpLTmh5emJyQTBKUFp3Z0dtRVE4cllCeS1XZ2doVE1pV2V3elRkaG9aSEp4UzZMYnRUazZieWE4UnpVYURGcVRVTDR2eGdnMkxSeXlJdm5wWFdyamN2eFhQdF93bXItUkpyRW4xOTA3UHZWMUVoVXhkYzRKeEN0azdSdURYaFhTYzE3WDdGaURucXBrRHowTzlGMXJ4Z3ZoNmF1dnpCTXU4QXRadU5uVmI0UE9wNlBEdW5tN0NjeFhLdjVVcw?oc=5",
-   "date": "2026-10-13T09:30:33+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6ddd6db61a01",
-   "source": "Google News: biosimilar",
-   "title": "Zydus Lifesciences Says FYB206 Becomes First Publicly Announced Keytruda Biosimilar Accepted For Review By USFDA - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQX2NMRjU2SzYwN2FjZU5ZQV9DZG9Dd0o1MkdaWktQREl6bGJEYmhwZ28zckpGbnBzSFBnVFBOVWlvYlFtMmR2WjJqem5pSE53Y2FHSVZDR0U3UkJXZFNnZnpQdWhhbVF2WVd4NWNrVkl5XzJhM0pKem5sMWItV0M3WDdWQnRObjcxcXdUMkNNRWpycFIyUHVPT2dzcXMyVVMyck9LUC0ydks1VUxlX012WEk1Zm40Z0xIMERrY3gtSTg0NkY3VEg3aUxDWm9XZnlFcW03bWhJTmZBTDZnRHNSbmlGOHhpQmtCODZRcXBHeDFNdjJyenI2OGZkR3JsVTZKZXpSdnlMX2RacGk1d2tn?oc=5",
-   "date": "2026-10-13T08:37:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "72475311ed01",
-   "source": "Google News: biosimilar",
-   "title": "Zydus unveils first publicly announced acceptance by USFDA of Keytruda® biosimilar application - BioSpectrum India",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2d0YVBFczdiLWt6ZmF6ZktuVHVMODQxLWNUblZEeTE0SEZUc0hET2VKUEhjUWJJcWdhcFVkZGFGcEVwR08zUGxpWWlfMFpINEtjbFZMQTcxZngzWHFzYzFHNS0wbng5bnpxVk02SHNWblhKZ2trMHV0OWp2LU1ZdmZMSGIza3UySDRSU1NxVVpHR2VVZnRmRjZMTHp3aDRyR3lwN3YyRWdiLTBLY3ZaalNxc2VWTjFFSndINTN1c1FLZDRIazZYeFFCaEFubWtyQWRLcFJPcEUzV2FMT3c?oc=5",
-   "date": "2026-10-13T08:13:14+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "98f62c0cd214",
-   "source": "Google News: biosimilar",
-   "title": "Zydus, Formycon’s Keytruda biosimilar FYB206 accepted for USFDA review - Express Pharma",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRGs0MjNua1pJamxrR3FHSjBCeDk1WUFCbVp5MUIzY3Zkdk5UZHBWZ0RjbDRtWlZwOC1rdFhBYUlHU0hHcmg1R3hUUmtFMWJ3QnlKUnpmdUZLQXpRNko0ZzQtbUxEbGJVcVkzMERMQUZSZngyT0NNX1h2bG1zWDZKNmFjbjJVaEN4M29rOW9TTmxLQURiZzM5d21PZGpydktMa1NIbg?oc=5",
-   "date": "2026-10-13T07:35:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "a250eac8fb2e",
-   "source": "Google News: biosimilar",
-   "title": "Formycon/Zydus First in Line for Biosimilar Pembrolizumab in US with BLA Accepted for FDA Review - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWFyS0dKZWdXYjZkOUw2TGVDXzk0RzF2ZkJsOVZ2U2RfWlBtSDQtSHVmelpaUGlYSFJFZGlNWENub1FhY29zYlltNS1iY3Rwd3Q5eDN4OVNRdkp3V1E0THRsM3ZGN3d4aklDdjN3VFR5WDdBYThxVnQxUExGZWwyZzdDVnV5emtEVGMwNTN1X3BCbFRMVkMxeUpBOHppRVFnNmE1cHNGVEJvRzZ3SzNlV3d3eFI5bV9obXdiX0tpM05lMFN5WmlVcWc0N0xfdw?oc=5",
-   "date": "2026-10-13T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "647257217c71",
-   "source": "Google News: biosimilar",
-   "title": "Intas/Xbrane Complete Patient Enrolment for Biosimilar Nivolumab Clinical Trial - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVEyb19SeWFwMjh2NnZRQWFxTm5LM0pZWmh1b3diRVFQZlhFSWlLVFg1Sktsa3E2MlVHN1pJUllHWUgwc2E2UXc0TUlfbFc4NkRXLXdnZnZhbXVqU3BmaVhZc2huaWd4VmtqMFhKQ1BDXzB4UlQ1R25jd21CQmh6Q0lTeC16Ul9Ic3c5REZBR3FlelZBSmFlamZ3Q2d2VHQ3RlpuM2tua1dYME9reEx5TUxyWjdLdkE?oc=5",
-   "date": "2026-10-13T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0e1561394581",
-   "source": "Google News: biosimilar",
-   "title": "Zydus, Formycon’s Keytruda biosimilar FYB206 accepted for USFDA review - Express Pharma",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM3JPbHFaUHhJSkNUMDVuOG0wZ0puSkdUUzEwQTZRTnBDWTU3NnpoLW11TTJ1VVFzblJaS0RCN3kwdUYwemp4N0JiOVhBNi05enluYi1EVlpIZ2toREFMaE0ySDd5MDlORno5T1ltODhUcVk1WFU5RXdxNlk4X1lTd2VxWjJQWEtFa04yNlZkcHJMMGpuaW9VNkRTNWxBOU0?oc=5",
-   "date": "2026-10-13T04:51:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "9fdb5dd192d0",
-   "source": "Google News: biosimilar",
-   "title": "Zydus Lifesciences Keytruda Biosimilar FYB206 Accepted For USFDA Review - Sahi",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFFQXdQcnRXYmRPZmZ1N2NtSzlxU3l5Tl92eXFUUzJMYzNFU1lCNlI2WHhvVVRacnlDckdlTHdESlpWaHgyRThSSTNaRUw0YXctMDdNcm1VV1FZWWUyZXlxS1VWTnJsTDNFdjNXdXlueDMwaHUtZkRxb19lUjFmY1lVM2cyYm9jZ0xGUGhDN0d5WkZqb1YtaWlnZVM1QQ?oc=5",
-   "date": "2026-10-13T04:41:35+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5bba541148ab",
-   "source": "Google News: biosimilar",
-   "title": "Formycon And Zydus Say FYB206 Becomes First Publicly Announced Keytruda Biosimilar Accepted For Review By FDA - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUFNxQXhpMnh6TjRZeklhWDAxRmpJQVFyQnBzWUxwek83N0pfS3RMYVVsQ0gxbmNLRGNWM3JfREdWRmZpeTl0cURDVGRLUmRrRXQyWDdodTVoQkNELU9sbGxuQXZyTE83R1drS2liaC10a1A0dFJDc083Qld6M0dvR2ZiU3QyaHpHdFRqX3c4Z0pCclNjUkpXdmZvNFlUc3AyWjY0LXZNMnhNbEFNU2VfS3p4YldpVlliT0U0VmkwNFBxdk5pMmZyN2l3RXRKck96WngwbzlnZUkxMHh4dU1PNkpKYnpMdDZsZ3hXNjBpeHlSLTlLUEg0UWVUU2JBcUdPQlpRcWxPYV9PS2c?oc=5",
-   "date": "2026-10-13T04:10:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "36d96c46b693",
-   "source": "Google News: biosimilar",
-   "title": "Formycon AG (FYB) FDA Accepts Review of Keytruda Biosimilar FYB206 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFFlM2dLc3R3UkhlTS1lZnQ0M21oeG1ucWR5NUUyZVZIMmJoN2JLSVhiNzFvejlDazBiQ0N5MVlSeS1mWjVteW9IaVp0VjVCLUZ6dThaRGYtSEhpMW9MWERacnVOUlJBTW5LMVpuX19sT2RKRVl6NHVZN1dLaWNuX0tnR0tLS1ppZEQwNzluVm1uLUNUYVpWa3VoOW9tWmZOZ3dReTYySE1wSDdTb3gzLW5Pak5YNmhKLUFUUEFOMFduT1NN?oc=5",
-   "date": "2026-10-13T04:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "2b4fb9996572",
-   "source": "Google News: biosimilar",
-   "title": "EirGenix Advances Global Biosimilar Partnerships and CDMO Strategy at BioJapan 2026 - GeneOnline",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSE9uQ3BjRXN2OGNtQmg0dnlIOE1nRjFQZmo3MGFEN2FWUjlzQWdoZXpRTlhmV3VUdE14MGhVZW55WUxHNkV2NDVSVnpuOTdCLWZnZkRfTm9vWVBCdjZTNHJKcGtkd3pudUNTZUlPX2VCQnNLVlRFUE5fX1hNOGd5MWZUM2V0TG9sV2htVkk5ZFlkZHJJejAzalFRanVCMDJwckJkSnJyYnM5TFgzZFBPNg?oc=5",
-   "date": "2026-10-13T02:12:32+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2e58573b2ac1",
-   "source": "Fierce Pharma",
-   "title": "How data is reshaping rare disease media strategy",
-   "link": "https://www.fiercepharma.com/sponsored/how-data-reshaping-rare-disease-media-strategy",
-   "date": "2026-10-13T00:42:22.038558+00:00",
-   "snippet": "Addressable Health's Steve Kimm explains how data-driven omnichannel planning is helping rare disease brands maximize media impact.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f523093ffaca",
-   "source": "Big Molecule Watch",
-   "title": "Sandoz and mABxience Announce Collaboration for Proposed Emicizumab Biosimilar",
-   "link": "https://www.bigmoleculewatch.com/2026/10/12/sandoz-and-mabxience-announce-collaboration-for-proposed-emicizumab-biosimilar/",
-   "date": "2026-10-13T00:36:20+00:00",
-   "snippet": "On September 18, 2026, Sandoz announced a licensing, development, manufacturing, and commercialization agreement with mAbxience for a proposed biosimilar to Genentech’s HEMLIBRA® (emicizumab). HEMLIBRA® is approved for the treatment of hemophilia A. According to Sandoz, the ...",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
   }
  ]
 }
