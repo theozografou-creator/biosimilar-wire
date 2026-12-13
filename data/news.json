@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:56:31.820933+00:00",
+ "updated": "2026-12-13T21:27:04.136360+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
@@ -52,6 +52,16 @@
   }
  ],
  "items": [
+  {
+   "id": "c67904d13741",
+   "source": "Endpoints News",
+   "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma",
+   "link": "https://endpoints.news/ash26-pfizer-chases-jj-with-phase-3-elrexfio-wins-in-earlier-line-multiple-myeloma/",
+   "date": "2026-12-13T17:40:09+00:00",
+   "snippet": "NEW ORLEANS — Pfizer is laying the groundwork for Elrexfio to be used in earlier lines of multiple myeloma, although Johnson & Johnson’s Tecvayli, with the same mechanism, appears to have an efficacy edge when comparing ...",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "bc3c93972b82",
    "source": "Google News: biosimilar",
@@ -181,6 +191,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "a8890882710f",
+   "source": "Google News: biosimilar",
+   "title": "How Investors Are Reacting To Teva (TEVA) Biosimilar Targets Reached Early - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWFhHcnVnSWRBcHRMcFZYMXE1eWUtRUhNQVp1U1phNG9YdzlWQldLU1plS3JUT2h3cnpPbWx5c05UbDRzbEFFdFlZVVNDS1hWaC1WMHREMkI3b0w0UWJFTG9vQ0ZVMEtiQlFfaVFpOEpQWDJIV0VpMDkyVXYxUXJla0lkaFFtMGVFZHdVTURUT1d3MEFsRUx5Qk9qOUxWMlhPdUFlLS1lajlKVHllYjRIWkV3ZDBkelMyQ0puc0dCc2M0dnc1eTlPUkNaNmpoYml3aFdJTVpRTl9OZXFsamstOVJZNnpFQW9rX2c0Sm5OREszbzJH?oc=5",
+   "date": "2026-12-11T16:10:24+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
   },
   {
    "id": "141b345b32c6",
@@ -900,6 +922,18 @@
    "title": "Celltrion says allergy drug Omlyclo to replace Xolair on US regional insurer’s formulary - Korea Biomedical Review",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iazZsSVFMbG8ySVlYM0VseGNiM2tCRVlPZmdLNEY0Y2hBY19VVDFjTzAxMENzRzRrR05jbTJ6NmZMVFh3S1pYOV9hUkEzcEV0MUctMTVoYTk3ejhuX2k4dzFxbHpwem85eHBBNkVueUExZ9IBckFVX3lxTE9iazZsSVFMbG8ySVlYM0VseGNiM2tCRVlPZmdLNEY0Y2hBY19VVDFjTzAxMENzRzRrR05jbTJ6NmZMVFh3S1pYOV9hUkEzcEV0MUctMTVoYTk3ejhuX2k4dzFxbHpwem85eHBBNkVueUExZw?oc=5",
    "date": "2026-12-09T01:18:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "de4395b575e6",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion says allergy drug Omlyclo to replace Xolair on US regional insurer’s formulary - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORDZFcWd2dGhGVkhuRmRFczRfVTJxclBCNXVtLVhkekdvbDBvLUY0Vk5oZlNvaGljaWZjNTFZSk1vTXR2OVNTb1NGNXF6anE2VXA3aTZoTlpGZDZvazYwWEZOOV9waUhFbU4zRFVR0gFyQVVfeXFMT2JrNmxJUUxsbzJJWVgzRWx4Y2Iza0JFWU9mZ0s0RjRjaEFjX1VUMWNPMDEwQ3NHNGtHTmNtMno2ZkxUWHdLWlg5X2FSQTNwRXQxRy0xNWhhOTd6OG5faTh3MXFsenB6bzl4cEE2RW55QTFn?oc=5",
+   "date": "2026-12-09T00:40:36+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -1659,6 +1693,26 @@
    ]
   },
   {
+   "id": "b783de280118",
+   "source": "Google News: biosimilar",
+   "title": "Shilpa Biologicals Licenses Its First ADC Biosimilar to Cristália for Brazil, Latin America’s Largest Pharma Market - Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ0d5YUx0R0ppMlVKZk1nZ3ZLa2JEX2xKQVJUVUo1TzNPckM5aTU2SnJza3Zjdkw4ZC1YRUpzRlo0RllaQUFkMDAta0h2ekJHdnhFY2dmamc0Nnk3bWNSSm1IUFZlOVJXd3pXWWE3QWdZd09PNmphM2kxcjVqMnhGOF9UT0Z1NXJwRlZ4V1V3M2VIUjN0YVVyekNlRmprNVAtZHZuOWY0UEZrM3BKMXRGX2pKdmJwYmRjMjRQWEgtcGY0VFN2Ml9FZGhQR1lMY1VFMUNNM1QwcmFtX19GNnJvLUxIRGJVb0l0ZENsWGNHYWhWSkl5dW0ySlJHUEMzQQ?oc=5",
+   "date": "2026-12-07T14:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "9bab95a551ca",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences acquires global rights to Richter's $1.5 billion Nplate biosimilar programme - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVU5XaDM1Qng3cHdBYXVKMnZKLU44YTVNRDhkbUY1MjNPZjJZTnVVVXRDV3BzNndQRHIxaGlvclZDOG9CVE1ncTgxWWVXTnQ2RXJ5RUx0RTdpUmozS2pZcXJiSVhWbkVCTE1QY3I3OHAxaHVRTlJ2MDJFNWRCZ2lHY0FlTS1QalFZaXVDZlN0RGVvRjZDV3lHVlhLOE0wUzJRV0daZ19yck1yWGstUUVUWDBINElLN3FQS3QwWUtmT1BSZFg5Z2w3Q0phYmhhTF9TSXdXc1d4T1h3VHE2Tl94cDZqa3ZQQdIB6wFBVV95cUxQcXJodklwcHpuWTRxN3d3U25fVnFGcl85aWJvSmxfblRvZVdCNUkyZERMS2hEMnpnMTV6QVlINUdpZV9DSXRiX2M5SjA2ZXVrbG9nM21pYXJXSlQ3NnVtX1ZKUnRIbTlqWkZ5WDEwN0dTUlNpZlo3QXAxb0I5M3g0SVRCX3QtUFJPTkxYOWQ4YzBkUjFONWJFTFplNXo3bFlfTVp4MDd3dHp6Y2ZNVnRHbjhFd1FERW5HVWxoYkp4SmQ2bEptdTBoMklSeHUwQmYtTXNHMnJXTmdkZFdQcE92MndXZmdLS0pJNmhz?oc=5",
+   "date": "2026-12-07T13:23:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "d9ecdb3980bb",
    "source": "BioPharma Dive",
    "title": "AbbVie, Genmab’s plan to upend frontline lymphoma care delayed by data ‘discrepancy’",
@@ -1716,6 +1770,16 @@
    "date": "2026-12-07T13:15:17.711878+00:00",
    "snippet": "Pharmaceutical manufacturers are investing heavily in new technologies, more efficient processes and increasingly sophisticated capabilities. Yet some of the biggest barriers to progress have little to do with the capabilities of individual teams. They arise when those teams ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "71802fdb9eb5",
+   "source": "Google News: biosimilar",
+   "title": "Zydus acquires global rights toRichter’s biosimilar of $1.5 bn drug - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjVKX01ZSzN3SUt5NUhFbnVMWHFlSFhZSy1fYXZJUTdhOUk4b0tzZ2Q0X3VNajNKV2hTYXRJdkdmU01vTUh0Tzl1cXJ3UWRHYnk1dXA0ZXNEM21TbXZ0UDhrNy1SWHVMSkY5eGZxdmxoSFM2YTFHMGtMN2wxOTNhMDBDbnNVcDgwdWRUOFFzb3lJQ1NCdXR4OXVmUWNNblJRZmQ0VkZUNkc0SzVzd0xUd3h6ZlNPSXUyVHJsRml3TTNxUWFVUVJtbTY3SF90WldWSUpZZ2NEMmJTUdIB3wFBVV95cUxNWDVQa0hpUkNxS2pvRi0ybGFiVkRCMVVORnh3dGE2TFdLQUp4ejgzVlZZZlM4QTlJWDBtVXpKM01NeUk2ZXZZMGdTYWRQejZHLVBuc2Y0dVEyNHduVVdacXJpMl9Hc2ptbXlsYnlQQm14cEZXakRTQkU4b0ZqWnI5bFI1aHhva1BwRzdRWi0wRUVxdHhfdnFnU2ptTWpkX1ZnV182Z2FTVzhzcjZUcGQxSWdaQ2twUDdVM3VEYkdjM0Z6RUdiWFBmdDdPTVdaVUVzeTlQdG9PSGI1NjAxNXpr?oc=5",
+   "date": "2026-12-07T12:09:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -24342,640 +24406,6 @@
    "snippet": "Hot off a pair of key FDA approvals this summer, rare disease specialist Ultragenyx has wasted little time cashing in on the priority review vouchers it earned from the green lights.",
    "biosimilar": false,
    "watch": []
-  },
-  {
-   "id": "b19236510551",
-   "source": "Big Molecule Watch",
-   "title": "Sanofi and Regeneron Expand Immunology Collaboration in Deal Worth Up to $8 Billion",
-   "link": "https://www.bigmoleculewatch.com/2026/10/14/sanofi-and-regeneron-expand-immunology-collaboration-in-deal-worth-up-to-8-billion/",
-   "date": "2026-10-14T19:16:25+00:00",
-   "snippet": "On October 1, 2026, Sanofi and Regeneron Pharmaceuticals, Inc. (“Regeneron”) announced an expansion of their existing immunology collaboration to develop and commercialize four long-acting antibodies. Sanofi will pay Regeneron $1 billion upfront, with up to an additional $7 ...",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d191b7f0ac1f",
-   "source": "Google News: biosimilar",
-   "title": "Genentech Drops Lawsuit Against Biocon Over Perjeta Biosimilar - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcDl6cXhEdkRCMGFvSnBtZmpESHl6UHo2cnlCclEzZ1JERDhoTDd3X3JpaWk4OXlaajZXbERlT0ViSXJhVDlfZm5pSWFhUnJ3RWEwZXZ4UFo5dkdITnVyWkVqdGU4ZUVXYnNHT1FGLWdhUTd1Q1hMSEtQczRaSW82QlJwclFqN192TC1NLUE1RnZtT29HcVNxaGREbHFEc19I?oc=5",
-   "date": "2026-10-14T19:13:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "f72cf45e952d",
-   "source": "Endpoints News",
-   "title": "Sanofi's new R&D chief: Western pharma should rethink China's drug pipeline role",
-   "link": "https://endpoints.news/sanofis-new-rd-chief-western-pharma-should-rethink-chinas-drug-pipeline-role/",
-   "date": "2026-10-14T19:06:14+00:00",
-   "snippet": "Sanofi's new R&D chief said on Wednesday that Western drugmakers cannot ignore China's accelerating innovation and need to consider how the country’s emergence as a global biopharma powerhouse should change their approach to sourcing new ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5ec9576b0a84",
-   "source": "Google News: biosimilar",
-   "title": "Biocon settles Roche's US patent lawsuit over proposed breast-cancer drug copy - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNakdfLU5JOGdUeGJxZlJYWF8xWk9GMGlHeUcwNkNVcVFZYlNaWmZmeTViUDJDQnZQc09uOG9GV2NnRDNqNnNheTR1OGl2UnFkM1pFUmhZd05EaHF0WTF4aER5dGxRMnd5TEFqUWxjcWgwcjRqT0NVTWgzZmx1WVdQVjh4dmItcGZBUWNFcDFuemVRNmZOZS03ZU9WNzJNVW94UUlhTkE1Ui1KX1pSaTQ0Y1VCWlZxQW9fMmNrLVdsSWZ5T09OR0YyY0loLWtZQQ?oc=5",
-   "date": "2026-10-14T18:59:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "5491076087d9",
-   "source": "Fierce Biotech",
-   "title": "IQVIA, Veeva expand on existing partnership for speedier clinical trials",
-   "link": "https://www.fiercebiotech.com/cro/iqvia-veeva-expand-partnership-speedy-clinical-trials",
-   "date": "2026-10-14T18:48:31.326141+00:00",
-   "snippet": "Clinical research giant IQVIA and cloud system provider Veeva Systems have expanded their partnership to further increase trial speed and efficiency.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "15b65869cc3f",
-   "source": "Fierce Biotech",
-   "title": "Merck KGaA spinout iOnctura touts PI3K delta inhibitor in metastatic eye cancer",
-   "link": "https://www.fiercebiotech.com/research/merck-backed-ionctura-touts-pi3k-delta-inhibitor-metastatic-eye-cancer",
-   "date": "2026-10-14T18:48:31.326141+00:00",
-   "snippet": "iOnctura’s PI3K delta inhibitor shows promise in phase 1 study in patients with mostly pre-treated metastatic melanoma.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "938bfd3e8f5b",
-   "source": "Fierce Biotech",
-   "title": "WCG unveils AI-powered solution to accelerate clinical trial kickoffs",
-   "link": "https://www.fiercebiotech.com/cro/wcg-announces-ai-powered-solution-accelerate-clinical-trial-start",
-   "date": "2026-10-14T18:48:31.326141+00:00",
-   "snippet": "WCG, a clinical trials solutions provider, is launching an AI-powered program dubbed Activation Intelligence to help study sites accelerate clinical trial start-up.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "285edde87e21",
-   "source": "Endpoints News",
-   "title": "New FDA framework tilts toward consistency over flexibility",
-   "link": "https://endpoints.news/new-fda-framework-tilts-toward-consistency-over-flexibility/",
-   "date": "2026-10-14T18:20:47+00:00",
-   "snippet": "Then-acting FDA leaders said over the summer that regulatory flexibility wasn't the standard they were striving for when the agency gauges rare disease drugs. Now, a more consistent system for assessing",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "066fc6cc72e3",
-   "source": "Google News: biosimilar",
-   "title": "Is Your Independent Pharmacy Ready for New Therapies and Innovations? - Drug Topics",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHlWSm82VFFZdXNxbE8tdFFrSElNN3ZucmRwNjh5bXg2dXFEMU1JNkl0aW0za1p6MmVXX2NTXzhfcVJZOXpsLW5VUWsxckNfM3J4TjZkOWVTZVJfNWZVM2FSY1lFLW1Rb3ZZS3c0VjJUc2lUbEZCNHRFWENRcVY0SURyaWxzREdoOG83UFJJTFpiRHYzOUpfaUZvQndhV1Myc2RZ?oc=5",
-   "date": "2026-10-14T17:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8ea69566628a",
-   "source": "Google News: biosimilar",
-   "title": "Biocon gets launch clarity for breast cancer biosimilar after Genentech deal - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTXprekV3UENXR0VGVUEzZlRrSG5tYjlvaS1rbzVXaWN0VXVCS21yRTRMemd3ZGRFTnh5NlpZLUdGVmdYQV9QcHZLN2FySnJwMmdfMHBRWHhrdFA2UVRYOXJDYy1qRlhHek1QSFJ1NVFINUNCN3p0YlJKRWg5d2ZLWnNMa25lWDZCMTBEWkV0Z2tfbXdFVTNxSnNkWmEtdTFqTU5Ec0ZMWklzWF9pNE80dElXR0s3TGpJbHRMNkFDS3JHUE5FaGE0Wm5QTUhmUQ?oc=5",
-   "date": "2026-10-14T16:22:35+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "4c8ed48f3d47",
-   "source": "Google News: biosimilar",
-   "title": "Biocon gets launch clarity for breast cancer biosimilar after Genentech deal - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORHFfdFpYSUZwZHM3OU9PcjBvTEZ4V3c0eXk4Y2IwZ09DVjhOX1dVaWVrcDhFUkV4NDhrWWd2MHdXNEh1dFFwcmU1VkdkRzBUNEpPdmJiNHVYR3lfQ29qYjJma1BzcXNPYVpsV0hYZ0NYVVluOE9kMkpjaEFSaTBDVC1rYnFzTG94a0otTjcyRE1BSE1qS0VDVk5DWVo5akxBTXVhVE4wcWM2WlpQcTdvU01oTWFIU0ZZOU9aTG1Qc3ZZU2JfMmhwaDBCaDJ6Yk4wMno1UXFzM0VXVVXSAeIBQVVfeXFMT1R3QXUwZTJ3aWV5YXBubVVRdDdrWFhhRkc2WEloZElvcVdyd293RktwSEgzWWQ3ZHEyNXVpQlNaMC1YMFljOUhTaGJmYjdTMmZqR3doWGV5My0ybUJ2OTdXOHdHM1JRSm9jVlNSdk9kYkIyNWxwN3AzbHVLVVlsaU5RdXhvak1TN2JrNG16eGI3NEZMMHRSbGxQMUR0N1FRLVo3NEdsbFZXMTJrVFdBLXdZdFFieDYwRHhzRDRBYVIyN0d5SWJSVHR5MWoxQ2NudjhvejNpOUhlbWtqNG9PenZyZw?oc=5",
-   "date": "2026-10-14T16:03:24+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "d66e6bc1a341",
-   "source": "BioPharma Dive",
-   "title": "Experimental Arrowhead RNAi drug hints at Alzheimer’s benefit",
-   "link": "https://www.biopharmadive.com/news/arrowhead-rnai-alzheimers-tau-aro-mapt-study-results/832950/",
-   "date": "2026-10-14T15:54:00+00:00",
-   "snippet": "In a first, a subcutaneously administered RNA interference medicine crossed into the brain and plummeted levels of a protein implicated in the disease.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "dbb92f0c406c",
-   "source": "Endpoints News",
-   "title": "Verastem makes its stand as a RevMed competitor in pancreatic cancer",
-   "link": "https://endpoints.news/verastem-makes-its-stand-as-a-revmed-competitor-in-pancreatic-cancer/",
-   "date": "2026-10-14T15:52:24+00:00",
-   "snippet": "Verastem Oncology had a big Wednesday morning: It announced new data amid a tense competition for the next-wave KRAS agents, as well as a $250 million raise and the departure of its CEO. The Massachusetts ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "56e3c1eb5f1e",
-   "source": "Fierce Biotech",
-   "title": "Verastem CEO claims RAS drug has 'set a new benchmark' for tricky cancer in early readout",
-   "link": "https://www.fiercebiotech.com/biotech/verastem-challenging-daraxonrasib-its-kras-drug-multiple-solid-cancers",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "Verastem Oncology's decision to refocus its R&D efforts on its KRAS inhibitor appears to be paying off, at least based on initial data from a phase 1/2 trial.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "55cb807e242a",
-   "source": "Fierce Biotech",
-   "title": "Deep-pocketed Verdiva axes GLP-1 switching trial over ‘market evolution’",
-   "link": "https://www.fiercebiotech.com/biotech/deep-pocketed-verdiva-axes-glp-1-switching-trial-over-market-evolution",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "Verdiva Bio has scrapped a phase 2 trial of its once-weekly oral GLP-1 drug candidate VRB-101, pulling the plug the year after launching with $410 million.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b51acd33ce9f",
-   "source": "Fierce Biotech",
-   "title": "Biomea posts phase 1 data to pitch oral GLP-1 to potential partners, but investors appear unconvinced",
-   "link": "https://www.fiercebiotech.com/biotech/biomea-posts-phase-1-data-pitch-oral-glp-1-potential-partners",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "Biomea Fusion has shared phase 1 data on its oral GLP-1 prospect, shedding light on a small molecule designed to balance efficacy and gastrointestinal tolerability. Management hailed the data as a launchpad for talks with potential partners, but investors drove down the share ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "796c925167d1",
-   "source": "Fierce Biotech",
-   "title": "Stryker pens deal with CMR Surgical to advance robotic-assisted surgery",
-   "link": "https://www.fiercebiotech.com/medtech/stryker-pens-deal-cmr-surgical-advance-robotic-assisted-surgery",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "Stryker will funnel around $400 million (£300 million) in a “strategic” investment in CMR Surgical and its robot surgery tech.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6fbf7ac1ae17",
-   "source": "Fierce Pharma",
-   "title": "United lands 'clearcut win' as Liquidia agrees to $380M settlement in Tyvaso patent infringement saga",
-   "link": "https://www.fiercepharma.com/pharma/united-lands-clearcut-win-liquidia-agrees-380m-settlement-tyvaso-patent-infringement-saga",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "With a yearslong patent dispute between the two drugmakers finally put to bed—complete with a hefty settlement payout—United Therapeutics has clinched what one analyst calls a “clearcut win” over lung disease rival Liquidia Technologies.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fc836b267528",
-   "source": "Fierce Pharma",
-   "title": "Galderma bulks up dermatology portfolio with $1.5B acquisition of Zo Skin Health",
-   "link": "https://www.fiercepharma.com/pharma/galderma-bulks-dermatology-portfolio-15b-acquisition-zo-skin-health",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "Expanding its presence in dermatology, Cetaphil maker Galderma has agreed to acquire professional skincare shop Zo Skin Health for $1.5 billion.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "231966798e27",
-   "source": "Fierce Pharma",
-   "title": "AbbVie marks calendar for ‘Time For Treks’ in National Parks Foundation, CLL Society partnership",
-   "link": "https://www.fiercepharma.com/marketing/abbvie-marks-calendar-time-treks-national-parks-foundation-cll-society-partnership",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "AbbVie's “Time For Treks” brings the chronic lymphocytic leukemia (CLL) community together for an outdoor gathering in Cabrillo National Monument, San Diego on Oct. 17.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "604170e1da29",
-   "source": "Fierce Pharma",
-   "title": "FTC seeks sanctions against Martin Shkreli over alleged pharma ban violations",
-   "link": "https://www.fiercepharma.com/pharma/martin-shkreli-defied-lifetime-pharma-ban-ftc-calls-sanctions",
-   "date": "2026-10-14T15:46:21.962410+00:00",
-   "snippet": "The FTC alleges that “Pharma Bro” Martin Shkreli flagrantly traded pharmaceutical stocks on social media for three years, violating his lifetime ban from the industry.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "096ed81032e5",
-   "source": "BioPharma Dive",
-   "title": "Verastem cancer drug shows early promise in small study",
-   "link": "https://www.biopharmadive.com/news/verastem-g12d-pancreatic-cancer-results-genfleet/832952/",
-   "date": "2026-10-14T15:00:00+00:00",
-   "snippet": "Wall Street analysts believe Verastem’s drug to now be “competitive” in what’s quickly become one of the most active and crowded areas of oncology research.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "588cfc5a1b40",
-   "source": "Big Molecule Watch",
-   "title": "Celltrion Launches Omalizumab Biosimilar in the United States",
-   "link": "https://www.bigmoleculewatch.com/2026/10/14/celltrion-launches-omalizumab-biosimilar-in-the-united-states/",
-   "date": "2026-10-14T14:47:27+00:00",
-   "snippet": "On October 5, 2026, Celltrion USA announced that OMLYCLO® (omalizumab-igec) is commercially available in the United States. OMLYCLO® is the first and only FDA-approved interchangeable biosimilar to Genentech and Novartis’s XOLAIR® (omalizumab). As we previously reported, the FDA ...",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "30176730417e",
-   "source": "BioPharma Dive",
-   "title": "CVS to pay $315M to settle opioid prescribing allegations",
-   "link": "https://www.biopharmadive.com/news/cvs-pay-315-million-settle-opioid-prescribing-allegations/832999/",
-   "date": "2026-10-14T14:45:52+00:00",
-   "snippet": "Prosecutors say the company filled unnecessary prescriptions that fueled the opioid epidemic. A spokesperson for CVS said the company admitted to no wrongdoing and “strongly disagreed” with the case’s claims.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b10554dfec28",
-   "source": "Endpoints News",
-   "title": "Ultragenyx's second PRV sale; Biomea's oral GLP-1 data leads to stock slump",
-   "link": "https://endpoints.news/ultragenyxs-second-prv-sale-biomeas-oral-glp-1-data-leads-to-stock-slump/",
-   "date": "2026-10-14T14:24:20+00:00",
-   "snippet": "Plus news about United Therapeutics, Liquidia, Sanofi, Pharming, Skyhook Bio and Altay Therapeutics. Ultragenyx Pharmaceutical sells second PRV this month: The commercial-stage rare disease drugmaker sold its second priority review voucher for",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9871309ff85d",
-   "source": "Google News: biosimilar",
-   "title": "A proposed Eylea biosimilar remains unapproved as Alvotech (ALVO) submits its European application. - Stock Titan",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbVFtQjFoV1VoRjd1TTRHLVk1bDVRVDV6dGdYaHRrVE5BUzBCXzRNOW05Y0NmREUyS2NXc2RKeGwwWng0Mi1IWGNnM2JPWWw1NFl5RHJVWFBLcFE3bHNlU05uM1l1QzEzY0ZmRkJPTFVZRFJ3N3NNLVZGWmFqWUxnMUdMdUwyXzlFaWp5UDBzcTNrdGNidWN5c2xaM2M4WFNjaWVGRmtMWQ?oc=5",
-   "date": "2026-10-14T14:05:40+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "f13535154451",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar Regulation Has Not Kept Up with the Science - RealClearHealth",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazgwRGtNRWU1RWtPTTJqOUg5Ti1yV1U4NkNQcU1QbWpxcHhhMFIxanFkMk5LUmNmS3VNUlFNM2sxYVZaX2FnQWppdDFkWGRfWVlSczg0eWd0NnN4Nm1od1k3dVkwSEE4THlZYUtnaElLQVpSMC12NGlIaHJySUFkLU1KU2tCZzNKdGFDM29leXZOOWR3N3Y4cTBEQmZpbnpZanMxdjFJZ2h1dDRNcVRuWVoxOXh1a0g5SUNB?oc=5",
-   "date": "2026-10-14T14:03:43+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "fbf5ba2ed38d",
-   "source": "Google News: biosimilar",
-   "title": "Russia registers first domestic ocrelizumab biosimilar from Biocad - Новости GxP",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjRrWXltMllETlE5YXFRVUxST285YTd5VENIM2xRd0hIMG9qam5MSTBCZml1c1dwSUx1N0xMeVZVb3dMYS0tNXJQWUZSNHFERDdRem5rcHdITGtBNkptYmxJaVJUMTItTTRIY2FYY1d5OFZVVVF4SE9SVXBKLUtCUGtpOVhKUHRoNTVwUzNoTHRDQUtsaDNsZUR4Zm1TVkXSAZ8BQVVfeXFMTzY0a1l5bTJZRE5ROWFxUVVMUk9vOWE3eVRDSDNsUXdISDBvampuTEkwQmZpdXNXcElMdTdMTHlWVW93TGEtLTVyUFlGUjRxREQ3UXpua3B3SExrQTZKbWJsSWlSVDEyLU00SGNhWGNXeThWVVVReEhPUlVwSi1LQlBraTlYSlB0aDU1cFMzaEx0Q0FLbGgzbGVEeGZtU1ZF?oc=5",
-   "date": "2026-10-14T14:00:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b7b90d28f9d2",
-   "source": "Google News: biosimilar",
-   "title": "Russia registers first domestic ocrelizumab biosimilar from Biocad - Новости GxP",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3k4emJqRkFjbTRfODBOUm5Bdk1hQzZwSU5CQ2FYVjlrekp2WFRBMFUtY084cUZrZXRrd25kVWJhaWNfbXZCOUxDN3E4eWVxYVMycHl5WkZLWDJydXlTNVhUM1BrVHNaVWZfeTRWSlpHZDlyOFBlTVdBekRWM1FweEx5NDlqWkZydC14VVQwZVFUTFVmVDIzWTlPSXhfSVRCQUo4VHdLRdIBpwFBVV95cUxNR3k4emJqRkFjbTRfODBOUm5Bdk1hQzZwSU5CQ2FYVjlrekp2WFRBMFUtY084cUZrZXRrd25kVWJhaWNfbXZCOUxDN3E4eWVxYVMycHl5WkZLWDJydXlTNVhUM1BrVHNaVWZfeTRWSlpHZDlyOFBlTVdBekRWM1FweEx5NDlqWkZydC14VVQwZVFUTFVmVDIzWTlPSXhfSVRCQUo4VHdLRQ?oc=5",
-   "date": "2026-10-14T14:00:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0781b32034b0",
-   "source": "BioPharma Dive",
-   "title": "J&J earnings set ‘negative tone’; Shkreli vs. the FTC",
-   "link": "https://www.biopharmadive.com/news/jnj-earnings-gilead-vir-shkreli-ftc-syndax-pfizer/832879/",
-   "date": "2026-10-14T13:31:00+00:00",
-   "snippet": "A 6% sell-off in J&J shares was viewed by one analyst as emblematic of broader market volatility. Elsewhere, Gilead is collaborating with Vir and a biotech’s bid for a product expansion fell short.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a6437b2f000e",
-   "source": "Google News: biosimilar",
-   "title": "Why biosimilars keep losing ground to brand-name rivals: A Q&A with Christine Johnston - Managed Healthcare Executive",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTEwSHlrSi0zN2ZsVDNldXdOYzc3MVhFRmpFanE1NVdpZlhON2pTdVVDZkdNSVZMT0l0c0w2MWFqak05dTY0NFh0a0phZXMxblNBQ1ZVSXFNODVuTy05YlJzUXZvaldNUXVuVVMyaWJqOG9SLVFZYk04b25NQzNnUWtaVFRkVy14U0h3eXJzN1dhTWxzMEhDT0V0ZWlRZkRWeVd4N1EyNDRvU2JPZDRKM0xaOGUwdkxkVndKb1JB?oc=5",
-   "date": "2026-10-14T13:16:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "40974338ce9c",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Secures Global Patent Settlement With Genentech, Sets 2027 EU Launch for Perjeta Biosimilar - Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUEdZZ2FlRENnV2tjTUMyODFCemtFZ0VQY3Q5bklpczhmUzhPbFV4MkI4VzE0UXpRZUFKa0Mwek9DWG9LR3dEOWNVNTY4ZzRWcWs1bjRGdER4M2Q5akZLVXRwNEJQRGtWa3pDd2tha3M3engwM3BsRGtPQklkS2kzVnpMY00yM1dSSEdjMVJ6NmRoWWFOVGpwS3MyQkJIWHBnVnR4a013V3E5V0ZYdW1SWFVTYkZDSElKX2s0c0VnMVVpdFNQR3JnTUlib19zZ2JFa1F4a1gtUlpFcXdEQTVEWEkwNXR4dzYx0gHuAUFVX3lxTE9leU5oTHd3R2dnbWdxalptWHpzOHVRRHZuQnNzc24zSTdMRjdaWDRiQVJfUnFiQnFfY0xqNHB4XzdvdHBkNWZzdExjT2NtdlhNdHlLbGYyMXN2U1cyLVhTX1ZDcmZDSjA3ZTFIYjV6cndJSGYxQTZXX2VDLURodlllLUswWkhfMUVHWUJUbTZBYmN3QkdxTDd1dVdrYjRGN19EbGViTV9BNi1VZkRoeGljbWI3V3NGNDdxLVdjdEJUalBONzhmY3dYTHVyTjR0aFI0YkZqQkwxcXQ5UGNRVXhMazVOOUZKUHNxUTZObEE?oc=5",
-   "date": "2026-10-14T13:08:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "650a4b4e96cb",
-   "source": "Fierce Biotech",
-   "title": "Vir CEO sees ‘opportunity to do more deals’ after striking $1.9B Gilead pact for dual-masked TCEs",
-   "link": "https://www.fiercebiotech.com/biotech/gilead-strikes-19b-oncology-deal-vir-dual-masked-t-cell-engager-technology",
-   "date": "2026-10-14T12:49:17.516601+00:00",
-   "snippet": "Looking to expand its oncology portfolio, Gilead has tapped Vir Biotechnology’s masked T-cell engager tech in a potential $1.9 billion biobucks deal.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9c0b13512431",
-   "source": "Fierce Biotech",
-   "title": "GSK to lay off over 1,200 roles in Belgium as cost-saving program picks up steam",
-   "link": "https://www.fiercebiotech.com/biotech/gsk-lay-over-12k-roles-belgium-cost-saving-program-picks-steam",
-   "date": "2026-10-14T12:49:17.516601+00:00",
-   "snippet": "Up to 1,217 GSK employees in Belgium are at risk of losing their jobs as the Big Pharma rolls out it its global cost-saving plans.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4524f787e6eb",
-   "source": "Fierce Pharma",
-   "title": "NantWorks' Soon-Shiong puts chips behind manufacturing disruptors in new rounds for Prolific Machines, Multiply Labs",
-   "link": "https://www.fiercepharma.com/pharma/nantworks-soon-shiong-puts-chips-behind-manufacturing-disruptors-new-rounds-prolific",
-   "date": "2026-10-14T12:49:17.516601+00:00",
-   "snippet": "With demand for advanced manufacturing solutions mounting across the industry, the moment is ripe to capitalize on investor interest and build out toward a potential production paradigm shift.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5c55edfc25a0",
-   "source": "Fierce Pharma",
-   "title": "Sanofi dodges EU fine over alleged disparagement of CSL flu vaccine",
-   "link": "https://www.fiercepharma.com/marketing/sanofi-dodges-eu-fine-over-alleged-disparagement-csl-flu-vaccine",
-   "date": "2026-10-14T12:49:17.516601+00:00",
-   "snippet": "Sanofi has avoided a European Union fine after antitrust regulators accepted its commitments to address the alleged disparagement of CSL Seqirus’ rival flu vaccine.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "cccc0f674e9a",
-   "source": "Fierce Pharma",
-   "title": "GSK to lay off over 1,200 roles in Belgium as cost-saving program picks up steam",
-   "link": "https://www.fiercepharma.com/biotech/gsk-lay-over-12k-roles-belgium-cost-saving-program-picks-steam",
-   "date": "2026-10-14T12:49:17.516601+00:00",
-   "snippet": "Up to 1,217 GSK employees in Belgium are at risk of losing their jobs as the Big Pharma rolls out it its global cost-saving plans.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "02cee0ff2022",
-   "source": "Endpoints News",
-   "title": "Vir makes solid tumor T cell engager deal with Gilead",
-   "link": "https://endpoints.news/vir-makes-solid-tumor-t-cell-engager-deal-with-gilead/",
-   "date": "2026-10-14T12:30:21+00:00",
-   "snippet": "Vir Biotechnology and its CEO Marianne De Backer have notched yet another deal, this time with Gilead. Gilead will pay Vir $65 million upfront, with another $45 million in near-term milestones. Gilead's also paying a ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "13f75f02cb19",
-   "source": "Endpoints News",
-   "title": "Arrowhead’s brain-targeting RNA drug lowers Alzheimer’s protein in early study",
-   "link": "https://endpoints.news/arrowheads-brain-targeting-rna-drug-lowers-alzheimers-protein-in-early-study/",
-   "date": "2026-10-14T11:30:27+00:00",
-   "snippet": "Arrowhead Pharmaceuticals has shown that a genetic medicine administered as a subcutaneous injection can seemingly travel into the brain and lower levels of tau, a protein implicated in Alzheimer’s disease. The company found that the ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9c6e22ea10ae",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Claims Earliest Pertuzumab Launch Dates With Perjeta Settlement - insights.citeline.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNVhtT0hWbUczZ2c0azBUTm41NUE0dTlucHFkSW9pak5XUlZjamkzX3Y3S1c4T3ZYTDRrcE9jVnJpa28zT2FIaWpSd2E0MTZUWFAyWVpsX1QzWnozYl9FbmpTck12dXR5R1FwdU91dUN3UUQ5TDNvOC1UY3dlbzRHZ3lYZ19xVE1YSGhwRWhtc0hsY0QwejRFS2luY0xmUk1Wak9qdXdkemd4cFBFbXFZOW84Y3o0SW5mU1pHWUY4bjZESXhiWmhJZlhPMGtXSzFIbThQZ0FBMHdYQzhKVkNMYUJpaW1iVWhJUGxoNjRGRXpWVmc?oc=5",
-   "date": "2026-10-14T11:23:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "b79f1b4b67a3",
-   "source": "Endpoints News",
-   "title": "Zealand inks up to $1.3B deal for AI-designed obesity treatments",
-   "link": "https://endpoints.news/zealand-inks-up-to-1-3b-deal-for-ai-designed-obesity-treatments/",
-   "date": "2026-10-14T11:21:47+00:00",
-   "snippet": "Zealand Pharma said Tuesday it will develop new protein-based treatments for obesity and other metabolic diseases with the help of Generate Biomedicines’ AI technology. The Danish drugmaker is spending $30 million upfront for two initial ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fcc173b26a51",
-   "source": "Endpoints News",
-   "title": "GSK could cut more than 1,200 jobs in Belgium",
-   "link": "https://endpoints.news/gsk-could-cut-more-than-1200-jobs-in-belgium/",
-   "date": "2026-10-14T10:41:26+00:00",
-   "snippet": "GSK will make up to 1,217 workers redundant from its sites in Belgium as part of the cost-cutting initiative CEO Luke Miels announced in July. “The proposed changes announced in Belgium today ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f1860a5a192c",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech, Advanz seek EU nod for high-dose Eylea biosimilar - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHJWV1FBaGl2b2FuTXdSVG5DWHRqR0VwVWJGOUZXZkJmejAxb04tRUg4b2M2dDVsTEFhR3g1VmF6ckRtZ3RRQ2FwUFY2bTNrWFM5VU1JWEdxUHBvTFd5LTJTTWxHbkx5QXRmZC1hT1FQbDBnWGRJQmt4cEtPSGZCek1HUE1PblIxRUdnemhfam1BQQ?oc=5",
-   "date": "2026-10-14T10:16:39+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "be9446559403",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech files first known biosimilar application for Eylea 8 mg - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbEo2c0NWbkhISnYyV3BoTUVqb2tVV3piMnNCWDFxcVg5bEI3WGhlbWwtd2FMeXQ3ZXdnbDBYUEdic3pIUktJcHlTV0VaQjdnMlIyZ0NKY3ZweFJOWTEyalBkUVlwbjk4dzhnejk5ZnY4ZnVqeXYxTEV4ZlhlbExoWFNqUTNMT05xMC1mS3d4UHZhQ1BsNnJhZzZHS21JVEcwQVV4ZkFYOU5LNFVFRVNvbnVYaTl5SlVTbkE0WWxIMmc?oc=5",
-   "date": "2026-10-14T10:05:40+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "60caafd0aa90",
-   "source": "Fierce Biotech",
-   "title": "Zealand inks $1.2B Generate pact to add multispecific proteins to obesity pipeline",
-   "link": "https://www.fiercebiotech.com/biotech/zealand-inks-12b-generate-pact-add-multispecific-proteins-obesity-pipeline",
-   "date": "2026-10-14T09:41:09.013520+00:00",
-   "snippet": "Zealand Pharma is paying Generate Biomedicines $30 million upfront to collaborate on multispecific drug candidates for metabolic diseases. Milestones could bring the total value of the deal above $1 billion.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9907fc4741d7",
-   "source": "Fierce Biotech",
-   "title": "Agilent spends $240M upfront to buy digital pathology specialist Proscia",
-   "link": "https://www.fiercebiotech.com/medtech/agilent-spends-240m-upfront-buy-digital-pathology-specialist-proscia",
-   "date": "2026-10-14T09:41:09.013520+00:00",
-   "snippet": "Agilent Technologies is buying up the digital pathology software company Proscia in an all-cash transaction valued at $240 million with an additional $30 million on the cards for future performance milestones.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9bc20489e67a",
-   "source": "Google News: biosimilar",
-   "title": "Biocon settles patent dispute with Genentech over breast cancer drug - Fortune India",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQm93bWZZMG03SXFxRUhySXpFeGNLdk5EOVBCaGtvUkYtZEthcXpyRlc0bE1ZMWZ1b0hfTU51eWo3VWc4NWpISW1KLVprOXZpNkw2elZiN0tMMUp6d0tsWDJXODFscWtGb043ZTBHRnRKVngzazFZNWo2YWo2TkVLVXpXR2tNdnVYdi0yTnE5aGNBbk1ibGFfdkp6TlUtQXRxaVZzQ1hKaTJKc2lHZWxpczRQYjhHbkUwQ2fSAccBQVVfeXFMTV8tYjNwblowYl9nMEtZQ1BzVGZNYl9vLTRfOW9zMF9TalRVcUFiWUwxZnoxS3BrMnlFRnRDdDRSTnJDOVZxYXlPOWJiNkZieTFnTGE5VllOb1RlUnhydnBsay0xQ1JEVDFyUUpzVFltdlFTbldia1BYTFNIOEliX28wWmpCS3BkZFhSWmF5ZlFWeEdWMlo5bjNMbTRONDhtN2hqUXlZUnJqVTJsVUlMY2czdnAwMndPcUdUVjg4ZW9hTXM4b01ERQ?oc=5",
-   "date": "2026-10-14T09:38:52+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "fe0ec0b01fa1",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech and Advanz Pharma announce first known regulatory submission worldwide for proposed biosimilar to Eylea® 8 mg - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNXJsOHdDaUZoNXpUczVRV0plb0VaNVh4UEE4M2hRVVVCYmZiWFU2WWk3YjhqNW1VZ3lGR2gwWGkzcjg3OVpjUU9CdU9nTUIybXJETlNqNHJxYVVUNVA3WEpKcXVGWWJSbnQ1S0t2TnlLaFdMWGlaQzdXd3ZsQldJUFVDRjExaXlTR2N3cVQxVWhJa3FGLUxaLUtYaFdPZ1UyT0lHWGVYcDIzTkVIbDQ5S3p0azlzR3RhUHlZYzBCTXdyajVCdFE1cEx3cHZESnR2a2JFZU5RVDYyN3RKcjFLdmxmUk8xdWFBWWZEQ21CWG5WTFFDcGdrTlAwc29ZVTFUNmU4WmFoU0dfcHRkZml5Zml3V1dralFUSFpaNUR5ZEzSAaACQVVfeXFMTzVybDh3Q2lGaDV6VHM1UVdKZW9FWjVYeFBBODNoUVVVQmJmYlhVNllpN2I4ajVtVWd5RkdoMFhpM3I4NzlaY1FPQnVPZ01CMm1yRE5TajRycWFVVDVQN1hKSnF1RlliUm50NUtLdk55S2hXTFhpWkM3V3d2bEJXSVBVQ0YxMWl5U0djd3FUMVVoSWtxRi1MWi1LWGhXT2dVMk9JR1hlWHAyM05FSGw0OUt6dGs5c0d0YVB5WWMwQk13cmo1QnRRNXBMd3B2REp0dmtiRWVOUVQ2Mjd0SnIxS3ZsZlJPMXVhQVlmRENtQlhuVkxRQ3Bna05QMHNvWVUxVDZlOFphaFNHX3B0ZGZpeWZpd1dXa2pRVEhaWjVEeWRM?oc=5",
-   "date": "2026-10-14T08:51:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "7aae84ba2cd4",
-   "source": "Google News: biosimilar",
-   "title": "Biocon settles Perjeta biosimilar dispute with Roche; rollout to start from Q1 CY27 - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMWxMdDB4TUkwcWhMbGdKVEtXWTVhbkJYSktjS1FWNGNsOGROaUVuaUJRUEd0X21NejhHNV92WGtMR0QtakpFVkc4VVdxMkp4TTNhWTZhVVdmVG5QbTI2ajVEQWRRbFVCLW0xdDhMTVlZUFNlRU14ajFSaWFROWsydDA3ZEVJUFFoTVRpd3ZmdHE2Y1RyNkpXT3JGdktsWmwxMFNnYXBpTWgxdW1fd3cxNmpCN1lMaVpJbW1zRUxYT0NQNHFjc3pwNk1UNG4yV25RVjJxMUpuSk1yQ3dOTFFBUFlMWDI3SGF0aktFSUY1cWVsVHPSAfMBQVVfeXFMUDFsTHQweE1JMHFoTGxnSlRLV1k1YW5CWEpLY0tRVjRjbDhkTmlFbmlCUVBHdF9tTXo4RzVfdlhrTEdELWpKRVZHOFVXcTJKeE0zYVk2YVVXZlRuUG0yNmo1REFkUWxVQi1tMXQ4TE1ZWVBTZUVNeGoxUmlhUTlrMnQwN2RFSVBRaE1UaXd2ZnRxNmNUcjZKV09yRnZLbFpsMTBTZ2FwaU1oMXVtX3d3MTZqQjdZTGlaSW1tc0VMWE9DUDRxY3N6cDZNVDRuMlduUVYycTFKbkpNckN3TkxRQVBZTFgyN0hhdGpLRUlGNXFlbFRz?oc=5",
-   "date": "2026-10-14T08:46:29+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "6e56175f8815",
-   "source": "Google News: biosimilar",
-   "title": "Biocon settles Perjeta biosimilar dispute with Roche; rollout to start from Q1 CY27 - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQlh3anFjSzZ1S0NLWEFQaEFvN21OVzdFUkpKTXdsVnprTTZlRUxpUExtXzFQZGhaRTlPdEU0WUpjbWRQR201VFhkNGk1Z1ZKWkhOM19TYkRjWGt2QlBQZVdzZXZlc0ZLVkFEbDlLMTVRczFjOVRiUHBpNTc3TXNKTzVhaHc3ZFZWaVAwTVRiR0VGV2I0X29MamRfeG9BQVQ4OEUxczJZR1c1M0tuYkZ5dksxRklvbG9vVmZUSGZSUHZGZ1lFWEd2Qk0yaDNoeDBBdjFRMzI0ZXphY2YyaHZndTA1VjRWU3ZfZ2NPTXdR0gHzAUFVX3lxTFAxbEx0MHhNSTBxaExsZ0pUS1dZNWFuQlhKS2NLUVY0Y2w4ZE5pRW5pQlFQR3RfbU16OEc1X3ZYa0xHRC1qSkVWRzhVV3EySnhNM2FZNmFVV2ZUblBtMjZqNURBZFFsVUItbTF0OExNWVlQU2VFTXhqMVJpYVE5azJ0MDdkRUlQUWhNVGl3dmZ0cTZjVHI2SldPckZ2S2xabDEwU2dhcGlNaDF1bV93dzE2akI3WUxpWkltbXNFTFhPQ1A0cWNzenA2TVQ0bjJXblFWMnExSm5KTXJDd05MUUFQWUxYMjdIYXRqS0VJRjVxZWxUcw?oc=5",
-   "date": "2026-10-14T08:46:29+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "504915f6a4a3",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech and Advanz Pharma submit first biosimi... - Pluang",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlQ2cUZYcDRkcTdYaXZrRldSU1lmcHhzbHhDMi1lS21iblBhOEN6ZEtTMlIyTXRCeFNzYTd0NTRldl9CRUtqTmd1c256UE5qMEZEYktUc2ZLUlV5cHhyckFBYUNiYjJYWDJoWUJOOW9zZjBKbDlkcXRRcXpwUkFNNTZSTE9Vc1ZvQ3BET0NueGJ6akNmbFZVYzdRZUVtUWU0S0VscmZn?oc=5",
-   "date": "2026-10-14T08:42:39+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "5825e9e69b64",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech and Advanz Pharma Submit AVT29 to EMA as Potential Biosimilar to Eylea HD® - Quiver Quantitative",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjNWdEFsdXVFQkN6aVFpR1pGQ09Cdm1oY2RMbER0dUk3Z3QzWjNCZGllYnVFUG9IeFp6UXQtZXFVMVhISjFWWVNKekRJRi1yQUxkdlcxWTc3Q1RZQnBMeG9QTGx5ZEhXbkZVUDVjT0NkSnZiN3JyNzI5bFNsNDIwWHAyV2tjVHJPWko1Mmp1QlRFQ2NDX3RTNGNiV3BwQThoUGZ1eDRHNHU0UE0wYno2a1B2MkhmWjYzVGRFSUF3?oc=5",
-   "date": "2026-10-14T08:40:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "93ca11e7c4ef",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech and Advanz Pharma announce first known regulatory - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSWp5aVlnREE1RGdCQ0ZSYkZST25iNFBpdjJYSk1oWVRhSEZ2dHRteUtadndZOXkweXdvWjU4eGoyV3lHd3BjZmpWT1BDY1Vxa1hYMUdrZklxRE5BeDhFaE10TzE4c0Y5RlBxRkZibzBGWW9lbUNQMllWaFUzb29QMk5tT1RRSGhjaUNJOGV2OWQtNXJnZjVUSG5QckY3UThFblR4aEx1dVQ1azNTWEhBT1g2NFBuWGVmYmxsM00zblhxWFRyZ2FwMzBoU0E0SWI2c2xVakxRTHpkSTlwSEliajY1SkRmLVhqd3FrcnhtdllCZ3RrQm1JcjRzU2k1MWduLXlEd0E4TW9zVUwyb3ppV1Q5RnAtVS04R2hXRw?oc=5",
-   "date": "2026-10-14T08:30:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "90286d0f7eba",
-   "source": "Google News: biosimilar",
-   "title": "Germany's Formycon First to Enter FDA Review for Biosimilar of $31.5 Billion Keytruda - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GVmJaeGZHRVFpWFVEN3p5Z0hpc094cFdPcE95TE9uOHlYc3FKcDhWdEdMT2phOHFQVUdUZDNlVkJHa1R4Sllod0lCcEI2MC1hRHJqVnMtM25LUDBISUFXWDdfS19uc2U5SnN5anRKWjlrUmw0cWc?oc=5",
-   "date": "2026-10-14T08:25:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "ba6ff9365897",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Settles Patent Dispute for Breast Cancer Drug Pebrilzo - Rediff MoneyWiz",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3dNWFB4V3BFazJzeVR3V09fS2hVZnZLU2dUZVlHMzRZbHdhLUs5LU9fWFotRU81NkdKMVk1R0VzSDBQdWVobWxBTmY3NVNNdzQ3NW8xakdkdVBsN19yQmV3NzRRcVR4Yy1fbGVCcjNYc2hDNG5Cd3hoTUtiNkpJbGRXMnJJeHZQWUZUMVNCZjBWaEFXLVBNVkpvcHRLZUw5dEhEYWVBYURlYXh0ZFhvWHdzVdIBuAFBVV95cUxOdHBBdkUtYVJnT0dqZTFCU1M4NXYzU0c5a1I5b0hhUTI1cmZtWVpPQ2pLVzhWdjZzcXI1ZU9RRV9BSXF5UDN3WEV1WEp3T3RkYWtfSHlmY2pMY3oyTFlBeXBXcmRQV1E5blp2QTBrSUdWYVo2eGdWZFNIbWdKRXRKaHZlak5sQkZFaWlfZEZJYWJKd2dpSzlqSDZOTU5QdWkyVHJKSVgxMHpEZzdteXRmTGszdTBKelpm?oc=5",
-   "date": "2026-10-14T07:48:31+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "77145a20adab",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - The Newtown Bee",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQUJPRXBZcEFObnQwSkZYV0pMRWU0VnBIT05zYzhkRHVDMkgtQmF4Uzl1LTJyd1JaZW9yYjA0dXBwVS04djN6VEdpOFI5eTZzVkxaRG52WHZ5YVNzeVBxYk53LVJpT2s?oc=5",
-   "date": "2026-10-14T07:06:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "379ce7f38371",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Enters Global Settlement with Genentech for Biosimilar Pertuzumab - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYnFkdWFmVXRiS0N6NVpEaEZGNmc4YUpoM3FtZUVJOUMydWdka3JfOU5uZmprbkdzVUdNaHc3aG04UzFjblFUSDRvanBnQXhScHhlRFJfZmxJa0kyd212OXZnYTBpSXFSY3ZjYkVieU13MFpTYTQwY2xLaGdvTEV2MTVlWXc0YVRvV0g3YnlHVXNBb1dXZ215c29DNk5uZDNxVzBsZFhqTVM3OG12WHc?oc=5",
-   "date": "2026-10-14T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "4ae3c6d3f99b",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech/Advanz Submit First Application for High-Dose Aflibercept Biosimilar - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEIxYy14WFBVd2tGaHRmaDhQUktvbklwNldhbjNWVW55a0t5eEZ1dEt6LW9xa0o1REJITUY5dlhfT3JudFlGUDJ2Y1pRUWREVlpOSlVDVTl5V3JyMEROMElWczI4LWxVaElnOVVLeHAzMUcwWnRLSUxiVDN0RnFkVUQ4R29YdmhZN3pMZUFPZ3AyemRfcUE1VjFfSl92dTk3WFJXZURuX3hsaWlrdVZBZ3FRWnA?oc=5",
-   "date": "2026-10-14T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "8a8367532607",
-   "source": "Google News: biosimilar",
-   "title": "Zydus and Formycon Advance FYB206 Keytruda Biosimilar in the US - SMEStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSENFYWcxTTdTTFdlNXdfYWpmRWpLX3NDSDh3eGlPQ25nQmZDeGZFYkc3YThYbGRfeTlibnJycXJVOU5zTmU3blg1eDdnUlRTcWZ0MG5xekVEYmZiY0VPOFlja3NpM2VYUW5lZTlWR09FTER6UXRuR2U2X0paMzlMUnRoaFBhTXhycjg2Z3AxdEtMdWtyMzZkdWdYMGh5SVJ1VDBv0gGjAUFVX3lxTE5IQ0VhZzFNN1NMV2U1d19hamZFaktfc0NIOHd4aU9DbmdCZkN4ZkViRzdhOFhsZF95OWJucnJxclU5TnNOZTduWDV4N2dSVFNxZnQwbnF6RURiZmJjRU84WWNrc2kzZVhRbmVlOVZHT0VMRHpRdG5HZTZfSlozOUxSdGhoUGFNeHJyODZncDF0S0x1a3IzNmR1Z1gwaHlJUnVUMG8?oc=5",
-   "date": "2026-10-14T06:50:10+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
   }
  ]
 }
