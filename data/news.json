@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:55:05.518436+00:00",
+ "updated": "2026-12-16T17:09:47.172889+00:00",
  "ai": false,
  "feeds": [
   {
@@ -41,7 +41,7 @@
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -52,6 +52,162 @@
   }
  ],
  "items": [
+  {
+   "id": "16927ebde372",
+   "source": "BioPharma Dive",
+   "title": "Xenon bounces back with surprise win in depression study",
+   "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+   "date": "2026-12-16T16:50:00+00:00",
+   "snippet": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "4d755357b661",
+   "source": "Endpoints News",
+   "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+   "link": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+   "date": "2026-12-16T16:31:48+00:00",
+   "snippet": "Annexon pushes efficacy readout to next year: The latest update on Annexon's geographic atrophy treatment vonaprument prompted a selloff, with shares {$ANNX} down 40% by Wednesday morning. The biotech said ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "eeb5520b7046",
+   "source": "BioPharma Dive",
+   "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+   "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+   "date": "2026-12-16T16:27:35+00:00",
+   "snippet": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "41ee47f6f32d",
+   "source": "Endpoints News",
+   "title": "Xenon soars on late-stage depression win despite high dropout rate",
+   "link": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+   "date": "2026-12-16T16:14:57+00:00",
+   "snippet": "Xenon Pharmaceuticals’ potassium channel drug azetukalner has achieved something rare: a success in a late-stage depression trial. The win, reported Wednesday, was unexpected — and Xenon may be able to file based on the data without ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b91e8c04433d",
+   "source": "Endpoints News",
+   "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+   "link": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+   "date": "2026-12-16T15:52:46+00:00",
+   "snippet": "Harmony Biosciences is adding a commercial-stage epilepsy medication to its portfolio in a $585 million upfront cash acquisition of Neurelis. Wednesday's move gives Harmony control of a private biotech that had ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "ae085c0dd0f0",
+   "source": "BioPharma Dive",
+   "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+   "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+   "date": "2026-12-16T15:13:00+00:00",
+   "snippet": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "7b34463562c8",
+   "source": "Endpoints News",
+   "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
+   "link": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
+   "date": "2026-12-16T13:00:24+00:00",
+   "snippet": "Terray Therapeutics, whose nickel-sized chemical chips can measure millions of molecules at once, has raised a $157 million Series C to test its technology in the clinic next year. Los Angeles-based Terray was co-founded in ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "92f7e61dc5eb",
+   "source": "Endpoints News",
+   "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
+   "link": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
+   "date": "2026-12-16T12:02:53+00:00",
+   "snippet": "Alkermes said its orexin 2 receptor agonist reduced excessive daytime sleepiness in a chronic sleep disorder study, supporting the launch of a Phase 3 trial next year. The candidate, alixorexton, is ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "928046fe8251",
+   "source": "Endpoints News",
+   "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
+   "link": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
+   "date": "2026-12-16T12:00:37+00:00",
+   "snippet": "AI bio startup Polyphron has closed an $81.5 million Series A round, CEO Matthew Osman exclusively told Endpoints News. The New York-based startup, founded in late 2025, has now raised just over $100 million. It ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "ddeca037461e",
+   "source": "Google News: biosimilar",
+   "title": "5 Biosimilar Stocks to Watch as the US Senate Clears the Red Tape Elimination Act - Equitymaster",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTTZrY05WWHZXLXRsYko5NWM4Q29kODBMNThvU3hnaUstNUZtbHBfTHpnOG9ZSi1PV05zR08tNTFWQ3g3SnZDSERidzVGLThLSUFTTHkwMmRYQ182VWx5WmVZWk9zdGVTOHU4TDlKdE5TUEs5SkhhSGFpZlExdmhnSTJIbHp4UTVyMjdJZXFfR2xvMDEwbEpFMndUM0g0YnowY3AxQXZvX2YtQ3g1NUc1bUwwQVVWZW9oMVNORzlUZ3p2bVpuS3VXNmxjOUlKS0xsUUVWLWJPaXhqYlRJNktkMmpKdWMzQQ?oc=5",
+   "date": "2026-12-16T10:10:29+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "cd42451dd852",
+   "source": "Google News: biosimilar",
+   "title": "Blau signs Turkish supply deal for pembrolizumab biosimilar - Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZkRDRHhUcFBKbzR4SVhrcFdnN1dFQ1RfNEpoeHFLUXN5Q2VaZkxLTFNYOGZJNVNLSVBDaldaaXZtVU56Z1g2WnAxaEl0bVFSWU5uWmtuaUs3VHpTVGtMN1psRmRtelpleW1UT01WY0VFOWJuN2h1b2dNMVo2b2ZqcE93LURYMVZP?oc=5",
+   "date": "2026-12-16T09:41:15+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "909118c26e45",
+   "source": "Google News: biosimilar",
+   "title": "Paris court deals Fresenius Kabi a setback in the Imraldi dispute - JUVE Patent",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEVndllWMUpGTmlEcVZVcjVEYkxyRUF6Qlk1U3ROR1ozc3RaQWQyeTBSNzVjS2M4ZEl1dFdBb3U4eEdBXzdTend1ZjY4eENzb2loeGF1c0VXaGZnS3lPZ2M3ZFJENFdzamdjaE9PZzhsclQ3elpUQzdGc0tZeDZQLTU2M3dla1hMeVdkMEJ6Uy1OaVNvdXVCRFlZR29QMVZLZ3c?oc=5",
+   "date": "2026-12-16T09:19:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Fresenius Kabi"
+   ]
+  },
+  {
+   "id": "efeab154c71f",
+   "source": "Google News: biosimilar",
+   "title": "Is Teva Pharmaceutical Industries (TEVA) Cheap On Its Denosumab Biosimilar Launches? - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS0NpZTV2ZzNBZ2hteWF5a3BIcHAweVZpT2NTUjlza3hxeE1kR1Bua1pKeWI5bTFvbEltUTVkeE1EMDREQ002SHU4N3hKSUpCbDMzeU1zSUg4ZGFvOGxKbFRtOFJFWnkyckhhSUFyYlU4Z2tzcUZ0X1NhQklPdU1aQVA5Ty1tWVNGQVlkaEtrWExaZDhvTzQ1UFl6R2hLNENESmV6SGd5UGFzUjhEVzNzdXpyVW8tRzlzWXllaGhVS0VnWDgxMmpXaFdzNUZQVHNLTTlmcVdSYnh2aG5QY0xUWlhsejVhUjJmNnY2Q3ZXYmNBeWxX0gH6AUFVX3lxTE5zZVMxMFFXUXdvaW90QWw0ZHpJdkE5elhEb1dnZWxBZ2xYekJ2aXc4aDdZbVdLTU42V2tDX3dNZlc4c2QzdF9sWmlLSm1oZ2pJSVEyUnhiSk4zdTdLemdXSXdyX09oZ0tZSTd2a0pyaFFLWmo5SzQ3ZGhwOXllM2VieGJxZDAyUzl6N3VKUGJwdC1BUjgwQjFkNUxGc0V4MVJidXQ4cGtIaEtTRVlEVUlfSlVmcWJuVkVQTGlyNFpCcS1XbDlZY0JUdkppb2FXRXo4TUw4b3ZORHFrQk91Y09ZQkdpeFNHQmFESmw4cXFDOG1LY1R6YmJNQWc?oc=5",
+   "date": "2026-12-16T09:11:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
+   "id": "61964b581e97",
+   "source": "Endpoints News",
+   "title": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
+   "link": "https://endpoints.news/bayer-ramps-up-cardio-rd-striking-multiprogram-sirna-deal-with-ribo/",
+   "date": "2026-12-16T09:03:06+00:00",
+   "snippet": "Bayer has signed its second China collaboration in as many months, tapping into additional preclinical R&D as the German conglomerate builds its pipeline in cardiovascular disease. The company ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "70f2d85e5237",
+   "source": "Google News: biosimilar",
+   "title": "Teva launches interchangeable biosimilars Ponlimsi and Degevma in USA - The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0ZsZDlOdnh2T3UwOU1vVnhVMDZTcmVLQ1g2YkU5dTRBRXhjcExfbHdWTU1WSmVlbUdmMWZSRlVyaURSTzFvcG84bmlwaGloV2J5QmhUYU1uRS1ORUsxTmlqdWxubnlEc0pWTXhQVm5GTDVBeUtiZlJpbDBBNC1SLTBQNGtqR0Q3d3k4cER0S2xfaFJZcUROc05aWVl0RnlGTldqZTJsNzd3QnVtM3l1SWVVbTNVWkdXZEE?oc=5",
+   "date": "2026-12-16T08:49:15+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
   {
    "id": "3db2549c2a88",
    "source": "Google News: biosimilar",
@@ -102,6 +258,16 @@
    "date": "2026-12-16T00:02:50+00:00",
    "snippet": "The FDA unexpectedly rejected neuro-focused Praxis Precision Medicines’ application for a rare epilepsy drug that showed promise a year ago. The FDA took issue with the company's study called EMBOLD, Praxis said in a press ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "04cebe30fc13",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilars: Turning Point or Ceiling? - PharmExec.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yOXFndVRXd3RHd0FhTWY0bFVkVW5PUHpxS19LNHpRVFJZd1JLUG5OdGZiOTlNcG9pZ0FJbG1JY1pUR3ViV0owTFZWTzNmQlBCcXNxMXRUWEpaWGlTQ0hDWkppM2ttNVZxLXhzTzdCTk9YUUszdnhR?oc=5",
+   "date": "2026-12-15T20:00:00+00:00",
+   "snippet": "Biosimilars: Turning Point or Ceiling? PharmExec.com",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -183,6 +349,18 @@
    "snippet": "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "ce87af922898",
+   "source": "Google News: biosimilar",
+   "title": "Sandoz (SWX:SDZ) Stock Gets Fair Value Boost As Analysts Back Biosimilar Outlook - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0VwVnh2bmk0d2R0eXpmS0d5LUpaLWZCZ2pZbEFfbDdtT0hGblQta3FreVR6a1Z0TUhzWmNuTHd4Y0ozaTdvdmJzT2JJSXFESk5OcHE5VUg1Y1B2WTdPc0toajRyY2pfaTRRZFlTNjhZcVN2cEQwc1pZa1UybWlQWXFyMU9iZ29oQ2lGM3ZGY1ZUc3ln?oc=5",
+   "date": "2026-12-15T17:11:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
   },
   {
    "id": "f4234e7ec80a",
@@ -341,6 +519,18 @@
    ]
   },
   {
+   "id": "bd5f0fd807cd",
+   "source": "Google News: biosimilar",
+   "title": "Could Sandoz’s Glargine Market Entry Shake Up European Insulins? - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQXZnQk41bFR1YktqVUd4N0hHeTNyWFd4VXZDZjlsYzV4MVhyUlJPdjRwa3lRcGU5RTZHdlBmT2ZzeTlpUDUyNXpQbERzTk8tUFRxS1J3UWstZWVsdXNBang5X19aWmV2d1g1Z1hlQ3VERllSaTh2Q0VJM2Fqem5pX1ZiVHh1R0hJOHVMVEk1QzgybTRYRldyMUdSTldFOWJ3X29DbEdIc3hxSDFzVVhmbVkwMkZsbmFOeW9qRmcyV2tPaDd5LTFxckJnVmdWNEd5ZFNYVnVhVi13ZVFNdE40MWQ2RjlVZkVWRkFBUEZ0Wk0?oc=5",
+   "date": "2026-12-15T12:57:50+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
+  },
+  {
    "id": "c0cca1ccea29",
    "source": "Endpoints News",
    "title": "Erasca licenses PRMT5 drug from China, raises $400M",
@@ -389,6 +579,18 @@
    "snippet": "AstraZeneca said Tuesday it will acquire Rhythm Pharmaceuticals in a deal worth up to $11.2 billion to expand its rare disease offering and help it reach $80 billion ...",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "03995f1114fd",
+   "source": "Google News: biosimilar",
+   "title": "Biocon plans more US biosimilar launches as interchangeability rules change - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeXNRLWxsYUtWSllBX2V0RE4yc2gyM09zRW1NNkZ4MVdFNUVXekdGVDU2dnJ2OWZ0UlZCYVl3MXRlX2RHZUIzaHRHNUpLRTZyZlQ3VUp1XzZKY0VDSzJtZnFjektSQmlvVkhVMEhmX240N2tKNTVqWWd5aEx5OHRrcF90OEU3eFJvNnVMU1hQa2h2ejFUTUp4a0FlWDNabW83M1k5OHdFcHM4MlgwVVoxbkNnWmlmajNWYkVoNjRoeXZRbFVUYWN3UEFn0gHPAUFVX3lxTE5iSURDQnVWY1FtYXVJMVRITXdId1lPbFVJTUtwV0tyNUEzaklmWHl6RDJGNUZqajlPeHZwZEFXV0Y1ZEtJR3V1ZzBjUkE1RVozLWpxZXN4eW1BQzFiaXBlbDVMbHVVdGpUYlNHM1JwcmdEN2JUd2h0bGdfdUFiOFZIN1FiMUo3TncyTHVIcVJ5THkzby0wNXhZTGRSVGFHN2lOUkRicHZ0RzMwRm1PMklaaHZjdEpTVnQyZFVNeXZib0hfeGJ1OE01OTkwQ3JiUQ?oc=5",
+   "date": "2026-12-15T06:52:05+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Biocon"
+   ]
   },
   {
    "id": "164c238d1437",
@@ -24376,26 +24578,6 @@
    "date": "2026-10-18T01:51:22+00:00",
    "snippet": "",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "166a70e3d2e1",
-   "source": "Google News: biosimilar",
-   "title": "Cuba Prepares Workshop on Biosimilars, Innovation, and Access in Healthcare - teleSUR English",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUYxYnp0ZzVOdHZBWUFjZEN6WTRDVy1uUWtpUmU2ejl4blE1ZXM1NGlFNFRYUGFXMmNCOTFTODNFMkJtVzN3bV9aY18xSU0ySmJleHZCWVpTdVRlWndNdi1Odk0zd3VHS21EZkVWX25NTlk5ZHgwRWNxTWN6UGY5RVhTeU15aUgxOXZPUTlfQ2hLakxzeG9aQ252VFQyeEx0eDNBNXZKeEk?oc=5",
-   "date": "2026-10-17T16:59:25+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "300a5fafb022",
-   "source": "Endpoints News",
-   "title": "A search for ‘the statin of Alzheimer’s’; Arrowhead injectable lowers tau; and more",
-   "link": "https://endpoints.news/a-search-for-the-statin-of-alzheimers-arrowhead-injectable-lowers-tau-and-more/",
-   "date": "2026-10-17T10:00:16+00:00",
-   "snippet": "Welcome back to another edition of Endpoints Weekly. Thanks to everyone who came out to our AI Day event this week in New York City! Hosted by senior biopharma correspondent Andrew Dunn, AI Day was ...",
-   "biosimilar": false,
    "watch": []
   }
  ]
