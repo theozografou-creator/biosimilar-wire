@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:01:23.243980+00:00",
+ "updated": "2026-12-17T05:47:04.913754+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": true,
-   "count": 2,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Center for Biosimilars",
@@ -52,6 +52,74 @@
   }
  ],
  "items": [
+  {
+   "id": "a20b4de8ca43",
+   "source": "Google News: biosimilar",
+   "title": "US biosimilar reform bill could cut costs, accelerate market access for Indian drugmakers - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZlliajhBeURqQ05xYXNNMEsxaWlDUjRjX1lzaTFsR3NsVjRnb1lJbU4tOW4zaGl6Ml9NMGxyd09LRDJNLTlnaWNoU1M4elIyRTZ3Tlc1NGJjeWc0VVEyRFd0N0tWQUhlTmZXZUV2RGIyV2JVTU95OHhvOTc2eDdmOEIxQUN1bTZpcFZPME9oMTJhbktrcW9pVWZIU20zaW9YVVUyTGhDUEd4RVN0LVBYazZsYkw4SW9id3oyVFp0UkFPTFdLdThJQ1F1QWxWcnNVRnJLRU5DNWNzVFBGbUHSAeMBQVVfeXFMT1dDeGJsQVFVcG5RTFUzSTE4WEZtdE1DRjFoZ1R0TF9uaWctTlVDMlNDOE5nYTBaR3pkT3FhaXhhZ2Q3UEVjck1fWlBmOUVRSDVxYUlSeUVJaThUeHlZRUo5eWNZWGpFVEhuSkc0MGo3bmxxWnF1cEZGTzhjeFd4Y0JfQlVnOElTcW5GeVljemRHX0VOM1hBRmJZWDdINlk2cUVyUExxSjB5VFcyb3VRZWhack9JQ3RsNEViVjlzT1ZINE1HZ0d1b3BpVERtcC1EMTBFS1JKamVyd2pla2JJNllneVE?oc=5",
+   "date": "2026-12-17T05:05:09+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "5bd0a816522a",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Launches Eye Disease Biosimilar in Brazil, Expanding Its Latin American Presence - Korea IT Times",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kRnZQeEVXNld5Sk9yUkd3Q2hOZjFMNkwyLUZNNGpLNjZqZXFwT0dfbUxzb2dkb0o5dmZnZWFMXzVueWg4UWx4U2J3cG40RXdqRlIwUU5DUVFPRDZXWHczZGlQVG9QdDEtSHdSTFpENTA?oc=5",
+   "date": "2026-12-17T01:45:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "e461c0b8a7dc",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54R1hSalpkeHNpanQwX2txdWZOV0dnX25BdDh0UVNEYVRJcFRqTTNheEk5ZXFNcXhhRjNDY1FjN0hGUENNRk8yY082ajFRSkpMdGlQYlZFR05ZaThiUjVqVkJkNk9kZUdIWUs1aEdB0gFyQVVfeXFMUEFybVljenJwYjdGZWNjZ1BGRXBrLVRjYWhwZDlnUGFMMVlZNGpOem51eG5wcW1qdlFtVXIxY21uUGFvVklyeXJLQ0JFOW9FNEh1TEhHRmRxZjFIRjBEUFEwa18ySl9aT2FmcWpfWXdNbkln?oc=5",
+   "date": "2026-12-17T01:35:20+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "1ca3e87e273b",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion launches eye disease biosimilar Eydenzelt in Brazil - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5",
+   "date": "2026-12-17T01:13:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "3a3673af448f",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion launches Eylea biosimilar in Brazil - Aju Press",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZkcwMEF3Z1VucGJTbGViWVNvLUNEMzc1NDRyZXR1UGdsZ01ucGdjcW1OUlNXbkhiVFVfVGNKUG9JNHJKUjZGek9Mc05rSldDT2lva3RjUEFUNjQ?oc=5",
+   "date": "2026-12-17T00:19:28+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "d9975d5a834a",
+   "source": "Google News: biosimilar",
+   "title": "'Victory,' Says Mike Lee as Senate Unanimously Passes Biosimilar Bill Aiming to Cut Drug Prices, Increase Access to Medicines - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWcwLURtRmxydmRROXdBT1RvWXo3Unc5aG9fM3pZdU5MSS1xZlhYdUN3bVFlZDhLVGs0Yy1sdEpxZHdHTVpnWjljX0xYSVFhWVBlOHk1MUxxRGZwODBhRnpNZzduN0ZLTWNiemFKcnY2R2dXZEdzbHpJZGhrb0JiV1hmRHByd2o5WXpxdEZPT2lRQQ?oc=5",
+   "date": "2026-12-16T23:30:08+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "79dc76d9911c",
    "source": "Endpoints News",
@@ -24656,38 +24724,6 @@
    "title": "Lupin’s Biosimilar to BMS’ Opdivo® (Nivolumab) Approved in India - Pearce IP",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa29Ha25abi0zdnNfTl9iZEtOZTY5RmlmazBDcTFPUE1QY2JSZzhMOW5ORXluTDg1NkxSYjNja2tXeElHQndsc0xQY1pLOVRhMnRCUnNnS3hRdWY5cVA0cE9HUWNTMmVDTEduTlc4c3Rib3oyM1FIRkRqa1Q1b2I0Y3BENlliWFB3X2E2anNkbjhKZFFkOWgtS2FvQlU?oc=5",
    "date": "2026-10-18T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0cdd12437a81",
-   "source": "Google News: biosimilar",
-   "title": "Sudoku - Evangeline Today",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uSkhoVTFLV1drTldRTG5vZTV0NXdnRDdsOEhtVURwUkJWNERvVk9RTzBvaVB1SG14czBfel9UQnYwbG0wekR3M0tfb0pQM2xqM2dtQlVOb2FWek1jNVIxMzYtTWc?oc=5",
-   "date": "2026-10-18T05:37:30+00:00",
-   "snippet": "Sudoku Evangeline Today",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7eee1287b261",
-   "source": "GaBI Online",
-   "title": "Sun Pharma completes $11.75bn financing syndication for Organon acquisition - Generics and Biosimilars Initiative",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUC1qYk9FOThSSVNCUjdjM2tYSmNTTHQ1UzFsMDlLeWZhaEZwRDJYZ2JnNUxmcmI4TVpzaVVPQlIzdjlGYjkxTWw2TlNpNWo3YnJNY1N1OXVTRHBxeTJGdEdZcndRQV91OFNNd01ObHNpTW5IaU5hd1BidHN0cnF0UGdEZE5FSDNYT2ZPY0hMQzlYUFczSkJ4Z2VfdjNJaTFYTTFPSUhicUpQX1VaaVE?oc=5",
-   "date": "2026-10-18T05:36:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Organon"
-   ]
-  },
-  {
-   "id": "c9d2b5e5ccc3",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Winchester News Gazette",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPenNMNWZ1aFpCQm9OaElUNW9Uamd3a3NuRy1VY3JPdTV2QURTeGdYR1BmSUFQTFJvOUk0MllvSDBoMUtRUTg4Tm11TEwxblFCSjJab1B4VXRRcUkxV19VUUI4S2t3V2Q2Nk5OZ0ZhMjVpTDZlWXVlT2pOdk9MSDM3VlI3VXdMYkd0aHotVmlGbEZnYTF5MFJrQ0Y2NTNhTE9pRFp3ZElWMExZUjg?oc=5",
-   "date": "2026-10-18T01:51:22+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
