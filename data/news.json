@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:09:47.172889+00:00",
+ "updated": "2026-12-17T00:01:23.243980+00:00",
  "ai": false,
  "feeds": [
   {
@@ -41,7 +41,7 @@
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -52,6 +52,76 @@
   }
  ],
  "items": [
+  {
+   "id": "79dc76d9911c",
+   "source": "Endpoints News",
+   "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+   "link": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+   "date": "2026-12-16T21:05:16+00:00",
+   "snippet": "GSK has long prioritized drugs for asthma and chronic obstructive pulmonary disease, and now it's spending as much as $1.4 billion to expand that investment. The UK drugmaker is acquiring Clement Therapeutics and its long-acting ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "e8f892517a83",
+   "source": "BioPharma Dive",
+   "title": "GSK gains COPD drug in buyout of stealthy startup",
+   "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+   "date": "2026-12-16T21:00:00+00:00",
+   "snippet": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "24767185dd56",
+   "source": "Center for Biosimilars",
+   "title": "Infliximab Biosimilar Matches Originator in Crohn Disease - Center for Biosimilars",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalJMeUNfSDQtSkoxXzNMamJYd1pCaFhBcld5VUMyb2hiX2tqT2gweWl2ZGdOVVRyYXZvYzlETWEzYy1mZl9IRnVVbmtueTAyMHh5WWM2aHRnWnEwRWRIX1I4ZG1YMHNVWHZiQmZjYVVlLXc4bUFVTDJFOEpidlNXTkNmR01mcVJjLW1qYmxxVUF6N01RTUtnX0hCM3hGd3J3?oc=5",
+   "date": "2026-12-16T20:45:48+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "81bccfc5146b",
+   "source": "Endpoints News",
+   "title": "Elevance introduces new health plan that ditches deductibles and copays",
+   "link": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
+   "date": "2026-12-16T20:32:31+00:00",
+   "snippet": "Elevance Health is pushing deeper into alternative health plans with a new offering that does away with the trappings of traditional employer coverage, including deductibles and copays. Under the new plan, which the health insurer ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "5919debcb4a2",
+   "source": "Endpoints News",
+   "title": "Lilly devoted billions to M&A this year. The hard part is yet to come",
+   "link": "https://endpoints.news/lilly-devoted-billions-to-ma-this-year-the-hard-part-is-yet-to-come/",
+   "date": "2026-12-16T20:00:17+00:00",
+   "snippet": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals. Harder to ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "5a9a80e2f9bb",
+   "source": "Endpoints News",
+   "title": "The Senate’s healthcare deadline",
+   "link": "https://endpoints.news/the-senates-healthcare-deadline/",
+   "date": "2026-12-16T19:05:44+00:00",
+   "snippet": "Everyone in the DC health world is waiting to see whether the Senate will pass a healthcare package before skipping town at the end of the week. The House of Representatives on Monday passed",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b07c17ab12c0",
+   "source": "BioPharma Dive",
+   "title": "Alkermes pops on new data for sleep drug",
+   "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+   "date": "2026-12-16T17:14:00+00:00",
+   "snippet": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity.",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "16927ebde372",
    "source": "BioPharma Dive",
@@ -111,6 +181,18 @@
    "snippet": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors.",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "5c095672ec4f",
+   "source": "Google News: biosimilar",
+   "title": "Teva Adds More US Biosimilars With Denosumab Launch – But Will Face Stiff Competition - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbGdMZ1pOenJ0RVRlMkdkUWVndWxoc2ZFUW1NRVF5MTd0aXh2QTlCZlZrQjlmMlpONXpzajV0Z25YQ3h4Q1UxbnJpZ0gxejRsMnlYRHpoX2dJVHdiT2EzSFBTMC1iNzdOaHBMbUwwUnFhNEpzYW5vdXlmRDd1dUlKTXVodC1FWmRTV1FCc3NqQU9QRV92cWkyaHdNYmhhTy1PYl9FUEpIM0xuZkVyRUQ3MzFtd3JVdXVLaDBKRXZfYThHTzVBNFgtSndsQTJNWlJFcVI5ZUhUR2tab1JwMkN2U2ZhMGJiNWNvNzl4ZGROSEJ3YW1vVmQzX3NOLTZxRjU0ZjNfX2ZKTEVtZC1K?oc=5",
+   "date": "2026-12-16T13:01:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
   },
   {
    "id": "7b34463562c8",
@@ -367,6 +449,16 @@
    "source": "Google News: biosimilar",
    "title": "AEON: Section 351(k) Biosimilar Pathways and Evolving FDA Policy - Smartkarma",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNDVYbmJqMEgwdnBHRTVlY2p2S19UMjIyMWhtaXJRQl8xeExjRUFILUNOYm4tNDZzRzZuaTM0NXFJTVpPaTBZazVlOHh4U083U2dpdmttbnBYMnczUzdya1ptSnpxU2JGY2NwdVVVaDJ5SmM5QmpKYzdpdHJlckVUZWQ3cURtWlViWTZzNXVsaUZGaHpYX29jTEZxWHQyMjAyR0w1YTIxM0ZNZ215bEpERGRkX0RCZU5PeTBxdERGNC1vY1dCelYyWQ?oc=5",
+   "date": "2026-12-15T17:00:13+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "7ebc3a6e0988",
+   "source": "Google News: biosimilar",
+   "title": "AEON: Section 351(k) Biosimilar Pathways and Evolving FDA Policy - Smartkarma",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWGtkNk02c05JLXduYXdUR2tzSTBXWUhYdDd2V1k0cGJBRHFIOXJVWWlPMER6ZllBN3A3aEZiVkJaQnVXa2I3c29Zc2RCYUNZa05IOGJDd1FjdHRRSVZiNzk5Z2lCSFJ4T05RS3F0ZXpwMWRVOG9heHNvVlJ2T2xMY1RKa19WZnFZbDJNTUNlV05LMFI4bnVJRlhwWHlRdmc?oc=5",
    "date": "2026-12-15T17:00:13+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -862,6 +954,16 @@
    "watch": []
   },
   {
+   "id": "d45983b24e4b",
+   "source": "Google News: biosimilar",
+   "title": "U.S. Senate passes bill to end separate biosimilar interchangeability review - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUt2RFAzLXF1cnRZUFFDaEc4Q1Q5cTR3bUtXZ3lLZTZLUDNQTGRaaEtRYnBwa1pXdHROeW1KQVFqbjM5Sl9BYlRqQVdoSk5peV9mMVpCQ2tEOGFVbUtLU2hoMnB4Q2w1al8yeGxtNWxHclp2Q0dvSWtTTWdyZ0hXdHQ1d2Ntazg2anB5YUJIUQ?oc=5",
+   "date": "2026-12-14T13:59:21+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "208ff25e791e",
    "source": "Endpoints News",
    "title": "Bristol Myers and J&J’s blood thinner misses in another trial",
@@ -990,6 +1092,16 @@
    "watch": [
     "Celltrion"
    ]
+  },
+  {
+   "id": "4a6bc8fbf5e8",
+   "source": "Google News: biosimilar",
+   "title": "FDA's Public Health Pillars: FY26 in Action - U.S. Food and Drug Administration (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SQW92UzI3cERkaC13Y1hkUzl5YUQyRml5ZWRCR2V5bW93LUJ6OEx4ak15bU5rTVR0cExsUXJsRlEzU2ZucmpCYzlWZlp6SjlEakRWVlBJS3IxaUVJaXlOT01QMU5qaDdnQ0tHSWFlbU5uaFFRTXYw?oc=5",
+   "date": "2026-12-14T00:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "b470638eb0d7",
