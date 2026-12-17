@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:47:04.913754+00:00",
+ "updated": "2026-12-17T12:57:28.784609+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,14 +34,14 @@
   },
   {
    "name": "GaBI Online",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4,
+   "error": ""
   },
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -53,11 +53,137 @@
  ],
  "items": [
   {
+   "id": "99d6621e17be",
+   "source": "Endpoints News",
+   "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
+   "link": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
+   "date": "2026-12-17T12:18:56+00:00",
+   "snippet": "Merck and Moderna’s mRNA cancer vaccine intismeran autogene met the interim efficacy threshold for the disease-free survival primary endpoint of a mid-stage bladder cancer trial, the companies said Thursday. The companies ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "f86b3e382c86",
+   "source": "Endpoints News",
+   "title": "Airfield launches with $285M, a TSLPxIL-33 bispecific from China and Chip Baird at the helm",
+   "link": "https://endpoints.news/airfield-launches-with-285m-a-tslpxil-33-bispecific-from-china-and-chip-baird-at-the-helm/",
+   "date": "2026-12-17T12:00:46+00:00",
+   "snippet": "While Poplar Therapeutics shut down less than 12 months after extending its Series A, some of the main executives behind that startup have quickly reunited in a new venture ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "77410c8a6512",
+   "source": "Endpoints News",
+   "title": "Perceptive Advisors builds $1.9B credit fund to help bring drugs to market",
+   "link": "https://endpoints.news/perceptive-advisors-builds-1-9b-credit-fund-to-help-bring-drugs-to-market/",
+   "date": "2026-12-17T12:00:03+00:00",
+   "snippet": "Perceptive Advisors has reeled in $1.9 billion for the firm's fifth credit opportunities fund, surpassing its target by $400 million in a sign of investor appetite for debt and royalty financings. The New York-based firm ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "00fc2fc0c5b5",
+   "source": "Google News: biosimilar",
+   "title": "Zydus-Formycon's Keytruda biosimilar filing accepted for review in Canada - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR0RwYndhQnFvbGJxOTdZR1dMRmxIWElMdENDT2pyVXQyR1RxQi0tYlprMHdRVi1IRzlTMXhySVZsRXlxQzBSbENFWUN5cVRwbEQ4LW56NDZPMXRHZ2JOUWpBS0Z6cU5XLTY3TUphQTduNWZjaGlxMTdjUllaMC1oS21Ta191QzVteHRBSUdjU3NweFBuTmpjX2RwUmh4QUxsUWpCdVNrMlFBZm9ObXBUaHhFT3Jaa1I0X0JISGFieFc1VGx0TWxwUHJpQzFuQmZ6MFM4M0FrTlZGd9IB3wFBVV95cUxPMThPS1htZmJYN1pPSDBMQjhmTXpZRmw0aUkyZTlUeFFVSmVzUWU1QTdhQ1RoQ1pkb0dtUHM4SjQwM3dyVDlnVVVDX196TnJDOUJIcjlrbDJScTB0dXJ1WnpmSThSSERta3M0V0tLQUZDd2oxS2xTQ2JRT1FPdTJKcVJBLVdyaDk2UzRIMXQ0ZzNEX0huYk9URWV2OUxGbUVZRDRXNE9kLW9LTURiVFBwQXcycXVUYXcxZEswak5CZUpQUm40ZGdRdFVvT0JRMnBZNG5tU2pzM2drMG85LVl3?oc=5",
+   "date": "2026-12-17T10:51:40+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "71ece43661f7",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Keytruda biosimilar FYB206 gets Health Canada review, decision due in 2027 - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVkZLcVVnaXpXOTRRUkxFNWgzb2FNYV82QzNOQjh2QnQtaEVmSlZrSUh6ZTZUaUxxTU5IWVF5NVdhMTN1TlAydnFacURLM25kS2V5dVlKVzcwMGtJRjhGZWJ1bXlsME42blppNUlOTVhJNU54ajZxbWwtMjZ3QjVzWlVNTjlWLXhWREItMlE3ZHRKN0NkZEVQLXNLTUpRc3otV090blRERnRaYTU1U3cxekNQUkV3emFxWGVFcWdrb1J3VWdnZXZUbER4R1hLZlBm0gHXAUFVX3lxTE9uMFZSckFpaTFLWlk3UG9QaTFRT1duX2JYVzZ2WXZmWjFXU29sRV80bHNCZjZVVDM2SllkRlVLNk42UWxfRHlYakdQUU1wN3NkZ0I3NWlXaEtjQUlLRE5rMzBhVFF6Qmdpald1a2lyS2JzZjcyUkdNSGJfa1lyemhtOUloM25jcVJLWkU3UnpXenVFVVdRYl9jMDBkTHhkQlJ2Sm1mVG1QUllJdlBHT0s0LXhLY2JxOENiZlVDZGFiMWM1bWJrb3dSR2stYVVKc2ZCRXJPN0Zr?oc=5",
+   "date": "2026-12-17T09:36:57+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "31175f5e9c32",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Life shares rally over 9% as Canada accepts Keytruda biosimilar filing, USFDA closes plant inspection - CNBC TV18 - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ3dVUDdHZFFpQ2NXUTZsMDZQVVdXcU90akVvODdhQllFZnVfTFhfWFM4MWNYR2JmNENmTnlLVmJtRUdYUDhLc2w0UTFCWTNmb3BfZkhBcll1QWd3cVBfa05telNUcGFHblR5c2hpRTBnTkhoeVJQRWtPWk5wQlJwbHMtMlY4NDlRZDNBTk5tTkVrVVRadHV4LUhSSjQ1bVZKS1A2RWR2cXQzcjhXNlJxZW5va0pjQQ?oc=5",
+   "date": "2026-12-17T09:14:54+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "305c9a810134",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Formycon: FYB206 Becomes First Publicly Announced Keytruda® Biosimilar Accepted for Review by Health Canada - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcHJfN2stbnNjd3htWk11NDBUNU1Hd1AxeDlvUXRVc0dEajVqNy1mWFh3SWVKeHFidHNlNDFhUXFsbXFTcDVTT2ZpRXBDbU00R212TVk0QVlHdW1oRTcxNWxQV1VZMG5wMUFYejR2SXYwVEFkclVJbnZBUnUxc0lyNjI4WVk2N1lXUHJRRFV2UkpOMWJGYmotVmotYUQzQmZFdS1ZOEZlUHZoYzVmZGE1MDh2b0VZakJOd2F3am53cXVlcjFGa1p1MkRGcXczMmU1eHZ0dmVIbDdKQVRTenllX05Ya1VqSVNqQ0FfT3JqQXF0X2NlZjM4b01CNjFSNTl4?oc=5",
+   "date": "2026-12-17T08:35:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "6c21e7397819",
+   "source": "Google News: biosimilar",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-17 — cnbctv:028089f54094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tdVliWGVwZndKNlV4NTd3Ymk4cTdod2JSWUpPWlpSRkdiOTQ3Y2tuNjB0TC1qQUZJc0F6anZoT3dsMmRtVFV5MEJNbng4R1hyaDRuaHQta0dTZUhqRlBaUGtIakE5WFE?oc=5",
+   "date": "2026-12-17T08:26:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "58963cb7ff5f",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Life shares rally over 9% as Canada accepts Keytruda biosimilar filing, USFDA closes plant inspection - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMVFRVHM0aEZWelItZW1GUUJZb0RvUUMxLXBsOTJlLW92ODByQ1NqTGZkd3Y3VmlOWmk3eVpMWU93QlZHZkJXUG5pNWJBei05YzhIckdWakxVdWhYand6R3ZWdjEybG9UMFNYR1dQWjR2Z2JxZGZaRDdEdTh1eEY1bV9NWTA4N0lQYU1FS1hKcXdMUnVxcVhoNVNKSjA4S0hYRTAyVnF4QTJTZkRPWGlKQjBzVURTLUxhNEhjbjB5UGpMVklVcEM0Uy1Qc2dTcV9SNWRBdmVUNEJaMENXRld5VXB30gHnAUFVX3lxTE9YOERKbmNxZjFrT3g4QXVRcFJOaUpFLWtyNWFZY1laWTV2SWdYN3plY01LWFFnTUtoVkxnc21URVZMZXdDa0JwQmtKa0ZtNTY4bUx0M0dVdkhtOUNFSFVqaElzZ3llMmVMOVJlbzlOS0ZFOTlHYU1SOXM0UzlsVERIYWtweDZ6andVblBaS1BGanZqaGVxOWxoYld2M3pYMjhnSTZGeHNja1lneXRLc0xYZUZWaDFobGZSSXp4VDNqVHNXbmpmTU42ZzlHYy10Y0xfWVh1cWpKeHdYRXJLVktLQVQtTjFWQQ?oc=5",
+   "date": "2026-12-17T08:26:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "e1ecb574e64a",
+   "source": "Google News: biosimilar",
+   "title": "Formycon AG (FYB) Gets Health Canada Review of FYB206 Biosimilar - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMzZSUXlhZzd5c2FYdXo0Z1Z2RndwR0RraDJ4b0U3bU9JT3p4V1JjVks5VHN6UmN0THhlSmpzU29scG1wajl3Z0k5cVJMX05fUlV6cWlDYlIyeHpVcEM4YVpYTXVwdVZIeFpZUXJlaXN5cWM1cFVqVE14ckdseVhrMnhkOHpKVE5aQ2dMdVZKLXlUb002Y2Z2UHFUZDBzNk9Ub1VJcXEzWWRMWEkxSExhZXp6MVd5WGVyQm5pM3dlOW81UQ?oc=5",
+   "date": "2026-12-17T07:30:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "c0022935f60b",
+   "source": "Google News: biosimilar",
+   "title": "The Trial Behind The Trial 5 Early Operational Decisions That Protect Biosimilar Development - Clinical Leader",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0doSmE4c2xKUW5lN2xWZzdXV0VMQWd4cl9rV05VSkFKeDNZajdDR3p2dDhnUzR0b09lX0tVcjFDa3Ewd2J1QlM1TlFnbFJaWEgtWDhpX2dKZVdaTXg2bkh0enF2ZXAtQTljd3oxQlNoUmFQRGN6elk2d2U2YmNJbkdZOGcwTVo0NVF0dnZEVHNRQWpkNlo0TXBnSmlVS3Utb3FObGRPX3BldmJDeFV2aU1McUppX25ZeURVZENFSm5oUHZsMGZHaDN3?oc=5",
+   "date": "2026-12-17T07:19:19+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "a20b4de8ca43",
    "source": "Google News: biosimilar",
    "title": "US biosimilar reform bill could cut costs, accelerate market access for Indian drugmakers - Moneycontrol.com",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZlliajhBeURqQ05xYXNNMEsxaWlDUjRjX1lzaTFsR3NsVjRnb1lJbU4tOW4zaGl6Ml9NMGxyd09LRDJNLTlnaWNoU1M4elIyRTZ3Tlc1NGJjeWc0VVEyRFd0N0tWQUhlTmZXZUV2RGIyV2JVTU95OHhvOTc2eDdmOEIxQUN1bTZpcFZPME9oMTJhbktrcW9pVWZIU20zaW9YVVUyTGhDUEd4RVN0LVBYazZsYkw4SW9id3oyVFp0UkFPTFdLdThJQ1F1QWxWcnNVRnJLRU5DNWNzVFBGbUHSAeMBQVVfeXFMT1dDeGJsQVFVcG5RTFUzSTE4WEZtdE1DRjFoZ1R0TF9uaWctTlVDMlNDOE5nYTBaR3pkT3FhaXhhZ2Q3UEVjck1fWlBmOUVRSDVxYUlSeUVJaThUeHlZRUo5eWNZWGpFVEhuSkc0MGo3bmxxWnF1cEZGTzhjeFd4Y0JfQlVnOElTcW5GeVljemRHX0VOM1hBRmJZWDdINlk2cUVyUExxSjB5VFcyb3VRZWhack9JQ3RsNEViVjlzT1ZINE1HZ0d1b3BpVERtcC1EMTBFS1JKamVyd2pla2JJNllneVE?oc=5",
    "date": "2026-12-17T05:05:09+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "fb209f2a865b",
+   "source": "Google News: biosimilar",
+   "title": "US biosimilar reform bill could cut costs, accelerate market access for Indian drugmakers - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTmFJczFZM1pReTFNbHBaTzJ2NDlhYjYzcDhfUnB5Zi1nZHA3ZTk4bHJWeUtNbHdyLVBTNjI2WDFjUzQ0UHhJbHRVYnRyaW16elJFMndJLW5RYkM2WElybU1IMkowT0NnWTNFcEZmM043Vng0Q0lFNVMxOVgweDhWSjQ2aElpZ0FkSVNJdG5NaXNNYU56eHFwMlFiNWdYTFltN2cxTVJrNnJPZEVKU1plZHdicUJmLVAzTkZ6SEdGZmZ4dmFTUzVLMm9kaXBYTnRDV193blNYaVktbHhEcE44RXlFZGRLUQ?oc=5",
+   "date": "2026-12-17T05:05:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -24694,36 +24820,6 @@
    "title": "Rajiv Dua Joins Emcure Pharmaceuticals as GM & Head – PMO & Program Management, Gennova Biopharma - https://hrtoday.in/",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJSa01lTmRfb2JVT1RsYkRHQXpXLXQ5OWFmRzVhekU1VDExRXRwYnA1cnhVREF4dEpEX24xTXpkazJqRTRjd2ZzdjNWLTR2UHc3ZGJ2eVk2V1RiWUhkX1ZIVk4wNmhidUM4TUVFVzdyakJMVVVVWXJtTmRNVVRMZ3ZQak1FWmdOVmZLUnF4MlZUV01WcXFoQXpTSUhaM0lfd2xja1laQkhjUk9mTk00?oc=5",
    "date": "2026-10-18T19:24:02+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "56ead6cf08db",
-   "source": "Fierce Pharma",
-   "title": "GSK taps actress Viola Davis for shingles-focused campaign",
-   "link": "https://www.fiercepharma.com/marketing/gsk-taps-actress-viola-davis-teach-adults-over-50-how-get-away-shingles-new-education",
-   "date": "2026-10-18T12:43:11.375412+00:00",
-   "snippet": "The \"How to Get Away With Murder\" star is the face of GSK's \"Shingles, actually\" campaign, which positions an increased shingles risk as an untold reality of aging.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c7a7c0fbfb0b",
-   "source": "Google News: biosimilar",
-   "title": "Lupin gets CDSCO nod for nivolumab biosimilar - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVXd2ZHlaNy0wNFR0TnRJVVBiMHdYQWFZbjI0Y3FOM25VRlJIT191OG5RR2FHSGV6QmJLRXVzQi1vdzFtRzN3anp4ZHJOc3p5OUUwOXJPS1JnRTgxYmpKTkRpZTNhS2hhMGxiclFSLTJQYk5nVDZhUVFMWVlkTVluR2UzLWo5Wnk1QXI1MjRRUUd2RHVWZGpKdVllaDFobDhGSGk4TlRLX0xXTWIyZ2F2aDRJamFsdEhLYXZZZE5Nc0tyd0g2V1ZRSUNzcXHSAdIBQVVfeXFMTzF1dDRBclRZc1MzQUtKM0tOVUIzUGxwT2g0Ti1HVDJ6YWNQa0cxZmZPdGlXc2xlOHZYMk45S3MxaTlLWGYzQVhjbDVRbU5QT29DNUpWeG9EUG04VnR4Z1d3XzFMcXNuSlNCRTR3cDVEdHJBeFVvVGYwMjkwNFlBUEhXZVlURWlMVDhuWkdrbFFmZnlHYWVEUmhGai01YTJYdURYSVVpVGotalowampXRHdDbldTY2tTQkNwdVRXR2Y4akdsbGducFhJVEFWWHcyLWx3?oc=5",
-   "date": "2026-10-18T08:06:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "69403785bcde",
-   "source": "Google News: biosimilar",
-   "title": "Lupin’s Biosimilar to BMS’ Opdivo® (Nivolumab) Approved in India - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa29Ha25abi0zdnNfTl9iZEtOZTY5RmlmazBDcTFPUE1QY2JSZzhMOW5ORXluTDg1NkxSYjNja2tXeElHQndsc0xQY1pLOVRhMnRCUnNnS3hRdWY5cVA0cE9HUWNTMmVDTEduTlc4c3Rib3oyM1FIRkRqa1Q1b2I0Y3BENlliWFB3X2E2anNkbjhKZFFkOWgtS2FvQlU?oc=5",
-   "date": "2026-10-18T07:00:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
