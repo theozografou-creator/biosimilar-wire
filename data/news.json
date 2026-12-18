@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:41:50.587751+00:00",
+ "updated": "2026-12-18T21:55:51.878939+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,60 @@
   }
  ],
  "items": [
+  {
+   "id": "fb2eed34f1b6",
+   "source": "Big Molecule Watch",
+   "title": "Sandoz Launches Aflibercept Biosimilar in the United States and Announces Private Label Agreement",
+   "link": "https://www.bigmoleculewatch.com/2026/12/18/sandoz-launches-aflibercept-biosimilar-in-the-united-states-and-announces-private-label-agreement/",
+   "date": "2026-12-18T21:21:49+00:00",
+   "snippet": "On November 16, 2026, Sandoz announced the U.S. commercial launch of its biosimilar ENZEEVU (aflibercept-abzv), which references Regeneron’s EYLEA (aflibercept) 2 mg. ENZEEVU is a vascular endothelial growth factor (VEGF) inhibitor used to treat retinal diseases, including ...",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
+  },
+  {
+   "id": "e1374f17d339",
+   "source": "Google News: biosimilar",
+   "title": "Did Denosumab Biosimilar Launches Just Shift Teva Stock's Investment Narrative? - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVXhtS1BvNG9oTVBsNnQzTzlOWUR4T1ZvS2pQblNYelhyN3pTb05Nb3RJSnNKNWVkM3Ywc0ZkcFVra2RfY0dTVjRQMjRoelV1OEN4NmRoZWRPSXhXS0Fqc2dDQUNOUUxNWXhWU2E2S0RBTkFLTWRoOHhRbmJNZEhuV3BnZ3Z1NUdQclVNN21nR1lOYW5kNHlrdU1QbFhOdUJlVU9ubjVUNDgyVE1QMUhPY3ZaSF85eEtlRlh5elJpejQ4Y0xNT2M5TWtTQlltM2tnUEN1NktRTFJoUWcwM2ViZHRJMzBOVWlYSDFGSnUyVE9ULV9Q0gH6AUFVX3lxTFBZU0p1RE5uUHFkSWVIdDhQdFZkbk5BNHlVVzRYclVPQWZOR0dzb1lnUEtZTTA2YXlWZ1lSQUtzRXJHdjFZaDEzN0NYaVpXZlAzQkFRZ19hYlZ4YnpBbE5fTVF6VWVTeGxJR2JNcGhjc2ZDRElnNjItQ3R4S1Atb2VWZGViYkwzMFRtYVZnR0VMdjhiVUNBcHRQMExwUXZSWDM5bnlaZUo0S0dUcTB4Yl9RQUlpZDJhTGZEU0w2b3hkN084VjlhUlNzblVOdjdmR1hJSFpnVUdoa3lVZVhNc0F4S2FtRVk2c1Y2MTlvd1daYVNkSFo3ZEtyRHc?oc=5",
+   "date": "2026-12-18T21:09:43+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
+   "id": "c692b7ef7191",
+   "source": "Endpoints News",
+   "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+   "link": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+   "date": "2026-12-18T18:39:39+00:00",
+   "snippet": "A group of observers who recommended stopping a trial of Praxis Precision Medicines' drug because it worked so well was made up mostly of company employees, the FDA said in a letter released Friday. The ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "cb3bdab81915",
+   "source": "Endpoints News",
+   "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+   "link": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+   "date": "2026-12-18T18:31:34+00:00",
+   "snippet": "The FDA wants to scrap some paperwork requirements and add new quality management rules for clinical trial sponsors, according to a proposed policy change released Friday. The major overhaul of clinical trial regulations would be ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "ee09088221a3",
+   "source": "Endpoints News",
+   "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+   "link": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+   "date": "2026-12-18T18:17:08+00:00",
+   "snippet": "The German government is looking to reimburse drugmakers, in a potential win for pharma companies that have been lobbying for the country to improve its drug pricing system. Germany revealed changes to how it pays ...",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "12d6b6e5f501",
    "source": "BioPharma Dive",
@@ -640,6 +694,16 @@
    "title": "'Victory,' Says Mike Lee as Senate Unanimously Passes Biosimilar Bill Aiming to Cut Drug Prices, Increase Access to Medicines - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWcwLURtRmxydmRROXdBT1RvWXo3Unc5aG9fM3pZdU5MSS1xZlhYdUN3bVFlZDhLVGs0Yy1sdEpxZHdHTVpnWjljX0xYSVFhWVBlOHk1MUxxRGZwODBhRnpNZzduN0ZLTWNiemFKcnY2R2dXZEdzbHpJZGhrb0JiV1hmRHByd2o5WXpxdEZPT2lRQQ?oc=5",
    "date": "2026-12-16T23:30:08+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "88308bf84622",
+   "source": "Google News: biosimilar",
+   "title": "Republican HELP Committee Members Request FDA To Step Up Finalizing Biosimilars Guidances And Transparency - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZENCd1NWdk8tNzdKdmk2TzhPRTdjcHpiS3E3Z0NxS1JiTElyWmd6U3RPVnR5NGU3Wm1xVHNqYlRVV0puMGhMeUNNOWNzaGJSS0JPZXctak0zSHVIZjlnY2NOLWkxdlB0RlJuN1VtNzZFby0xd1ZYM0Vfb3VWNkZwYi1qN1czUTNCOVh3M21kN0NVX1dpdU40Ujc5T3JRTUJxbkktNDBwRTNpQk5hTEtzdFpLOVFfQ3NWaEpmQzMxRXo0ZWM0NHdTdXNIX1FXeWlqSGttZGpseG9vM0htR3VMR01BVndjbU9jRzZjWEQ0RmdPN1VpMGlGZ2JJbTJlOUdiSzFQdFZMVk1MVS1mSGRqVXBMemxMeDRQS0lZRVlhWQ?oc=5",
+   "date": "2026-12-16T23:27:58+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -24699,56 +24763,6 @@
    "watch": [
     "Celltrion"
    ]
-  },
-  {
-   "id": "7e4d2764d328",
-   "source": "Endpoints News",
-   "title": "Former MIT professor David Sabatini awarded $6M in defamation case",
-   "link": "https://endpoints.news/former-mit-professor-david-sabatini-awarded-6m-in-defamation-case/",
-   "date": "2026-10-19T19:17:01+00:00",
-   "snippet": "A Massachusetts jury awarded $6 million in damages to prominent biologist David Sabatini, years after sexual harassment allegations led to his ouster from MIT. Roughly five years ago, Sabatini brought the",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5d88bebcaeac",
-   "source": "Endpoints News",
-   "title": "Antheia gets $80M conditional DOD loan to onshore to the US",
-   "link": "https://endpoints.news/antheia-gets-80m-conditional-dod-loan-to-onshore-to-the-us/",
-   "date": "2026-10-19T19:01:09+00:00",
-   "snippet": "Biosynthesis manufacturer Antheia has won a conditional loan of $80 million from the US Department of Defense to help boost the domestic production of generic drugs. \"Over time, we aim to manufacture Antheia's full pipeline ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "240c6b06b8a3",
-   "source": "Fierce Biotech",
-   "title": "Labcorp pays $722M in upfront cash deal for BioReference Health assets",
-   "link": "https://www.fiercebiotech.com/medtech/labcorp-pays-722m-upfront-cash-deal-bioreference-health-assets",
-   "date": "2026-10-19T18:48:31.544800+00:00",
-   "snippet": "Labcorp and OPKO Health have partnered up for an agreement that sees Labcorp to acquire select assets of BioReference Health, a subsidiary of OPKO.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "668706db0463",
-   "source": "Fierce Pharma",
-   "title": "GSK’s Jemperli scores FDA approval in rectal cancer, backed by high complete response rate",
-   "link": "https://www.fiercepharma.com/pharma/gsk-jemperli-scores-fda-approval-rectal-cancer-backed-high-complete-response-rate",
-   "date": "2026-10-19T18:48:31.544800+00:00",
-   "snippet": "Building on the buzz around a celebrated early trial readout, GSK’s Jemperli has earned a first-in-class FDA approval in a specific type of rectal cancer.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e9c868f490bb",
-   "source": "Big Molecule Watch",
-   "title": "FDA Finalizes Q&A Guidance on Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products",
-   "link": "https://www.bigmoleculewatch.com/2026/10/19/fda-finalizes-qa-guidance-on-postapproval-manufacturing-changes-to-biosimilar-and-interchangeable-biosimilar-products/",
-   "date": "2026-10-19T18:25:35+00:00",
-   "snippet": "On October 13, 2026, the FDA announced the availability of a final guidance for industry entitled “Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers,” finalizing a previously issued draft guidance of the same title ...",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
