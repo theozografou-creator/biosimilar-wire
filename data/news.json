@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:30:22.552223+00:00",
+ "updated": "2026-12-18T17:41:50.587751+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,148 @@
   }
  ],
  "items": [
+  {
+   "id": "12d6b6e5f501",
+   "source": "BioPharma Dive",
+   "title": "Novo to undercut Lilly on price with new obesity drug",
+   "link": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+   "date": "2026-12-18T16:53:00+00:00",
+   "snippet": "Glemway, which the FDA approved Thursday, couldn’t match Zepbound in a high-stakes head-to-head trial. Novo hopes a lower price will help it gain market share.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "41a6bc6f9392",
+   "source": "Google News: biosimilar",
+   "title": "Getting Biosimilars to Patients Is a Matter of Life and Health - RealClearHealth",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUkU1MWlrMTZWd2NBR19XdzMtZXhjeTRtMllYTjRpa284bFZEYzJocUh3NldqeWp2b3FENFZMNzJWN2wxMDNPaHFDSlhSbTNvT1dYWmVZZ2JOaVFvS2FtcmozUzZwZG1kWkpLQmtHY0h1OTJlVWtZTzdtSGUtY1VEdENlNXNScmxlSlNMZkZNSi1XYXdHY3M4NTJGaGo2TWRKajNpVVc1OVNmVDEtR296V0hEN3BNaE1hYUJqVzFxWW8?oc=5",
+   "date": "2026-12-18T16:43:31+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "b503b884ff32",
+   "source": "BioPharma Dive",
+   "title": "This week in charts: Which biotech VCs team up the most?",
+   "link": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+   "date": "2026-12-18T15:48:00+00:00",
+   "snippet": "BioPharma Dive has been tracking investment activity involving 26 prolific firms over the past six years. New visualizations show which investors have most frequently joined forces during that time.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "2b9cb0caab35",
+   "source": "Endpoints News",
+   "title": "Behind the China-Sweden siRNA biotech that landed $8.7B in biobucks in six days",
+   "link": "https://endpoints.news/behind-the-china-sweden-sirna-biotech-that-landed-8-7b-in-biobucks-in-six-days/",
+   "date": "2026-12-18T15:45:08+00:00",
+   "snippet": "A relatively small China-Sweden biotech pulled off an impressive feat in the span of six days this month: signing two sprawling pharma alliances that could pay out as much as $8.7 billion in biobucks across ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "0df4806b605d",
+   "source": "BioPharma Dive",
+   "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+   "link": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+   "date": "2026-12-18T15:13:00+00:00",
+   "snippet": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "0a1701979cb4",
+   "source": "Endpoints News",
+   "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+   "link": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+   "date": "2026-12-18T14:42:32+00:00",
+   "snippet": "This year’s theme for the Endpoints News JPMorgan event is biopharma’s changing balance of power. We’re at a moment when some of the industry’s traditional centers — including large legacy companies as well ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "f727eb356b13",
+   "source": "Google News: biosimilar",
+   "title": "EU Biotech Act: Member States Split Over SPC Extension But Favor Longer Biosimilar Waiver - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPQ28yR0dyWGdzalB1bThvZGtiNWc3Zmx4cmJqMEFsOFRNclRfMDV0T043aHluWmppeE5sblltcTdXQ1lYTDVrY2hENXE0X05GYjUtbVRicGhwT3p6UHdZV0YwdWpwUm12U1I4YkJ0TGV1UWFCYVUtYWZrS3lfYUd6UEFnUnJBQU85NWlkdUV2akVCWHhzY0RveGUteXZXVlJ4VGx5ajJYQWEtYUg0eFVJRElibWxjalM3QVgwMThhR3RQY1JYUVpkbVRKTVFJdXg5WDcxMlVMUGs4VzB0NTN5NXoxeG4zbVgtOVRneV9SaDNNQl9jbC03WTJNd0pMYUduNkNadm5NcEkycG5sVnE5NkRZb1FDNGNaWXFxZk5ycw?oc=5",
+   "date": "2026-12-18T14:33:37+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d572292d958c",
+   "source": "Endpoints News",
+   "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+   "link": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+   "date": "2026-12-18T13:30:55+00:00",
+   "snippet": "Well, well, well. It’s that time of the year, when we drop the mask and tell you what we really think. It’s been a great year for biotech by many measures. Markets are mostly thriving ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "f80727590636",
+   "source": "Endpoints News",
+   "title": "Sobi taps Alnylam vet to succeed Guido Oelkers; Eisai CEO’s son is next in line",
+   "link": "https://endpoints.news/sobi-taps-alnylam-vet-to-succeed-guido-oelkers-eisai-ceos-son-is-next-in-line/",
+   "date": "2026-12-18T12:00:49+00:00",
+   "snippet": "→ Sobi has lined up a replacement for future BioNTech chief Guido Oelkers. Tolga Tanguler will take over as CEO “on or around” Jan. 11, according to the ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "52a266720b8a",
+   "source": "Endpoints News",
+   "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+   "link": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+   "date": "2026-12-18T11:00:02+00:00",
+   "snippet": "A biotech is doing something rare in the secretive world of drug development: admitting it used artificial intelligence to help write a key part of the FDA regulatory submission required to launch a clinical trial. ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "aa6a9a7a5f6f",
+   "source": "BioPharma Dive",
+   "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+   "link": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+   "date": "2026-12-18T11:00:00+00:00",
+   "snippet": "Genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "9bcf96f993f0",
+   "source": "Google News: biosimilar",
+   "title": "Russian Cancer Congress presents clinical trial data for domestic trastuzumab biosimilar - Новости GxP",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2FHNG15WWUxZ2Z6d3M1V05tb2tGRm1yZkJtQ19QZ2JZRUxoZnVTNFBYN05aeEZQcVd5STJ3MTlNbFB0Nk5IWkJsU0VVczM0angwaXJWdVJOdXlmNDRRM2VHbl8zQkQxcTdCV1dTUm94eGNXYmE2cE92UXVPZGtjdGNsUXRwdkV5TktKQzZndEJjc2h6cWdBbWo5UEhXNTZGYVZZQjc3dGhnbjhlZjR1ZFF1UWY2WmR6UWw4VtIBvAFBVV95cUxQQ2FHNG15WWUxZ2Z6d3M1V05tb2tGRm1yZkJtQ19QZ2JZRUxoZnVTNFBYN05aeEZQcVd5STJ3MTlNbFB0Nk5IWkJsU0VVczM0angwaXJWdVJOdXlmNDRRM2VHbl8zQkQxcTdCV1dTUm94eGNXYmE2cE92UXVPZGtjdGNsUXRwdkV5TktKQzZndEJjc2h6cWdBbWo5UEhXNTZGYVZZQjc3dGhnbjhlZjR1ZFF1UWY2WmR6UWw4Vg?oc=5",
+   "date": "2026-12-18T09:42:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d8a4e87139fc",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon’s Keytruda biosimilar FYB206 accepted for Health Canada review - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQam1fUGRkall4dWtJTjcxNGh2Qm1WWVl5LW91M2Nac1ljN3dhZWt5UE8tazBSb0tmaC05bVpQcnB5Vl9YTjhYdHkyQlFjbjNBZVU5cWVnYmY5bU8yRDlhUE95RW5TX2tLOFRSUkJBS1lZR1FJWTF5WmljdjZ1VDZkOXp4TUc0czNkMDNWS1dISG5scEVoYUtaclZob09uNkdWQk9tQ0xTZ3JFS2dFaGRDVDFfb0FGY1hUaXp2Q9IBwwFBVV95cUxPbFV3dGFaWmZDV21XNVM1SmUzWXJBQ1JqSXhVc3J3RW0zMnlSLUswSlhQMXVRUGF6R0ZpbHEwakhWejZmNW9QYkhKT3I1QU92T2ZQM0ZDVW9TN3dHNjlzSE5ETFRraW9ZRkwwYW1CcEY5RWx3OENHMjVvWmJPRmJPYmtLY1hRSFk2QlhHbktiR01INUpuS3I0R3hTUzg0UU1DNHNubEJzOXZhRktYR2Q2MEJzeTZyU2ZHNmhWQmdfUEFEZjQ?oc=5",
+   "date": "2026-12-18T09:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "60cc44f5114f",
+   "source": "Google News: biosimilar",
+   "title": "Zydus’ Keytruda biosimilar application accepted for review in Canada - ETPharma",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc0ZZTWNhd01HX3dlQS1NZnU5NkpxalFfT3VEWEprZm10aWszZzZHUkRhbWxOaC1xV1d6OXFxUjFWeXk5bWlvTlkybXR2YmpzZzF3TGJOclJnQ2syekNHSi1rbVFURlMwcVFMdU9xa3dXTnJFanZycGlwREQ4VjY5ODRqZ2MyN2N1U0h0UEJ2TDItS3FzRzR3ZkN5VlFCNGtEM3U5NlQ1VkFBQjl0aHZZQVY1a2NNT0J2dmZpelVLRXFZWXZEcEtudnZ2N3RCX0htd0FKc0dnZzREZ9IB3wFBVV95cUxNMDhDNDNDOEdkQWlrU24tZGlFRzAtRHQta1dKSjg2WENJZ0tlUDc2MTNjcGhnUnZZTFllcHFtR3ptaUZkcGhQUkZKa284V2FQbkhac2R1RExmSjZ6X3NRYU80b1VmWHN0LXJ5M1hyZWhVQnRWdnZfREF4V3IwWTFoXzM1ekI4d3JEU1lJS0F2eF91YTY2ZWxVQUxwS3NPcUpfMWFHVkdXdFJWU2Zjblp2WERIY2k4QllJUVpEVWxYZnNTb1hfbUZTMHlBVkZILWZmek9famNLVF8td2tKOFhV?oc=5",
+   "date": "2026-12-18T07:31:01+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "fef6f5bb2031",
    "source": "Google News: biosimilar",
@@ -112,6 +254,16 @@
    "date": "2026-12-17T20:14:15+00:00",
    "snippet": "MARLBOROUGH, MA — Most of Moderna’s new manufacturing site is empty by design. The 200,000-square-foot site has a production unit where, behind a glass window, boxy refrigerator-sized machines produce and purify mRNA. In an adjoining room ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "0d476f14a0c2",
+   "source": "Google News: biosimilar",
+   "title": "FDA Releases Draft Guidance On Biosimilars - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ2lZenE1Vnc0V2RQVEluNnN6UDZLTE0yMHF0LUNVZVFyTGF4X28ycjdnNmxxVHBnVHBtd3lROXRNTUJGVGhaeFdlbUo3djhUUWg0c0RONjYyekFla1duQWViREV3bG5rS0R2QUlBZnVCRFB1YkVqTnROTGNmWU5QUEZ0NXZZNGQ3Rkl5WnRucFhaYmR6TzM1TUJxbkhEb3NRdHhUcGNYcWY3a0JmRVNRUXdNdWhpRDFqYmlwUE5Ddk9SSVV5X040U1Rn?oc=5",
+   "date": "2026-12-17T18:42:50+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -1736,6 +1888,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "a0e061690fc8",
+   "source": "Google News: biosimilar",
+   "title": "How Investors Are Reacting To Teva (TEVA) Biosimilar Targets Reached Early - Webull",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xbndqcWZITWMwZUtoTzZFc01SbHlxSS1DM2kydVVNcUstN2J2U2dzeVlWYi1IZTN2TGNRMkN4WnZJUzBuM3c5WEtRMVhXZW9UWTdhdFpCX3o?oc=5",
+   "date": "2026-12-12T05:39:53+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
   },
   {
    "id": "312dcd59a0cc",
@@ -24584,450 +24748,6 @@
    "date": "2026-10-19T18:25:35+00:00",
    "snippet": "On October 13, 2026, the FDA announced the availability of a final guidance for industry entitled “Postapproval Manufacturing Changes to Biosimilar and Interchangeable Biosimilar Products: Questions and Answers,” finalizing a previously issued draft guidance of the same title ...",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b038ad678aa6",
-   "source": "Endpoints News",
-   "title": "#ESMO26 regular abstracts featuring Zai Lab, GSK, Merck and more",
-   "link": "https://endpoints.news/esmo26-regular-abstracts-featuring-zai-lab-gsk-merck-and-more/",
-   "date": "2026-10-19T17:03:24+00:00",
-   "snippet": "The last time the ESMO congress was in Madrid, a presentation on first-line data in bladder cancer drew a rapturous standing ovation. Contenders that might draw the same reception include hotly anticipated ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b06eea73824d",
-   "source": "Google News: biosimilar",
-   "title": "UBS reiterates Buy on Abbott Labs stock, cites biosimilars pipeline By Investing.com - Investing.com South Africa",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWk83Slc3NloyYVJXTTNpTkYzNjFKdTZEM19jWXhRSV9mcGNjQVBDUEpoYlgxWm5pQ1hBWk1hYXN6NV9NTXFwdWlwd2RSb3h5VGhHTjZvV1M4aGZsczRpLTY3Nkl1MG55WnlmYmRxanVtUHFaWExCNUhkakFrcC1iRnNhVUwxMTk2Q2piM05SSkJvaUdEVGpVZkpBbGNOeG1DVHIweG1XQzczYXBmZXVoTGZPcHBFYW9aN1AyeDBxUWpFcHZOMEE?oc=5",
-   "date": "2026-10-19T16:50:48+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "26a8ba6a4555",
-   "source": "BioPharma Dive",
-   "title": "Disc’s once-spurned rare disease drug to get a second chance at approval",
-   "link": "https://www.biopharmadive.com/news/Disc-bitopertin-apollo-erythropoietic-protoporphyria-study-results/833327/",
-   "date": "2026-10-19T16:27:00+00:00",
-   "snippet": "Months after the FDA rejected its treatment for a rare light-sensitivity disease, the biotech claimed success in a Phase 3 trial and now plans to re-engage regulators.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "168bf30f98aa",
-   "source": "Google News: biosimilar",
-   "title": "Zydus, Formycon's proposed Keytruda biosimilar accepted for FDA review - Drug Store News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazhaRTFZYnV3SThBUGNIREZuUHp3LTgxY2NrSVlTMDF3T056LV9kcHQ2Z2prcVhlY0NhckVubkg2WEZ1QjZ2MzZLaE9EQVFvSDN5czVSa05zZmN6WXQ4eXJNaDgwWHZTakNZd0ZXaVNNUFh6YkpSUDR2OHJfdjMxbFkwVUJDWUoyc2tGVnF6UGtGS29u?oc=5",
-   "date": "2026-10-19T15:57:02+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "44ae6e347450",
-   "source": "Fierce Biotech",
-   "title": "Investment firm TCGX picks migraine biotech TriGemX to take public via SPAC",
-   "link": "https://www.fiercebiotech.com/biotech/investment-firm-tcgx-picks-migraine-biotech-trigemx-take-public-spac",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "Life sciences-focused investment firm TCGX will use a special purpose acquisition company to take migraine-minded TriGemX Bio public.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "692d387b64cc",
-   "source": "Fierce Biotech",
-   "title": "Lilly partners with Hong Kong's Metis in $1.1B deal to bolster AI nanoparticle discovery",
-   "link": "https://www.fiercebiotech.com/biotech/lilly-partners-hong-kongs-metis-11b-deal-bolster-ai-nanoparticle-discovery",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "The collaboration is another in a series of partnerships Lilly has accumulated in both drug delivery and AI-based technologies.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e22a1c9dc454",
-   "source": "Fierce Biotech",
-   "title": "Gilead ‘sitting on a foundational asset’ after oral UC drug's phase 2 win",
-   "link": "https://www.fiercebiotech.com/biotech/gilead-sitting-foundational-asset-its-oral-ibd-drug-after-mid-stage-win",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "Gilead touted a mid-stage win for its inflammatory bowel disease pill after the treatment delivered clinical improvements in patients with ulcerative colitis.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b8a3a14e920a",
-   "source": "Fierce Biotech",
-   "title": "Enlivex lays off 60% of employees, scraps preclinical R&D and gives execs ‘substantial’ salary cuts",
-   "link": "https://www.fiercebiotech.com/biotech/enlivex-lays-60-employees-and-gives-execs-substantial-salary-cuts",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "Enlivex is laying off 60% of its workforce, ending preclinical R&D and trimming its top execs’ salaries as the Israeli biotech tries to keep cash flowing to its osteoarthritis drug.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1636755a0ca2",
-   "source": "Fierce Biotech",
-   "title": "Merck KGaA buys Silence in $1.3B deal after siRNA drug's phase 2 blood cancer win",
-   "link": "https://www.fiercebiotech.com/biotech/merck-kgaa-buys-silence-13b-deal-biotechs-blood-cancer-sirna-drug",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "Germany’s Merck KGaA has picked up Silence Therapeutics to the tune of $1.3 billion in the wake of the British biotech’s mid-stage success for its challenger to Takeda’s Mimrylo.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c849ff626a2d",
-   "source": "Fierce Biotech",
-   "title": "Disc spins past FDA rejection with ‘overwhelmingly positive’ phase 3 data for rare disease drug",
-   "link": "https://www.fiercebiotech.com/biotech/disc-spins-past-fda-rejection-overwhelmingly-positive-phase-3-data",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "A phase 3 trial of Disc Medicine’s bitopertin has hit both co-primary endpoints and all secondary endpoints, positioning the biotech to refile for approval of the once-rejected rare disease drug candidate.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8f1a18a24b49",
-   "source": "Fierce Pharma",
-   "title": "EyePoint cuts headcount, shifts priorities after another Duravyu AMD miss",
-   "link": "https://www.fiercepharma.com/pharma/eyepoint-cuts-staff-and-shifts-priorities-after-another-amd-ph3-miss",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "In new topline results, EyePoint disclosed that its tyrosine kinase inhibitor Duravyu performed worse than Eylea in patients with wet AMD, compelling the pharma to drop its program in the indication and make significant staff cuts.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2b30eec096bb",
-   "source": "Fierce Pharma",
-   "title": "Roche pauses future Germany investments, joining growing chorus of pharma pullbacks",
-   "link": "https://www.fiercepharma.com/pharma/roche-pauses-future-germany-investments-joining-growing-pharma-chorus",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "Amid tensions over government healthcare cost-cutting policies, Roche has slammed the brakes on new investments in Germany, joining an expanding group of drugmakers pulling back from the European country.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3b426066aab8",
-   "source": "Fierce Pharma",
-   "title": "Novartis pauses midstage Fabhalta trial in lupus nephritis—but efficacy, safety not at play",
-   "link": "https://www.fiercepharma.com/pharma/novartis-presses-pause-midstage-fabhalta-trial-lupus-nephritis-says-efficacy-and-safety-not",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "Amid a steady advance of kidney-focused label expansions, Novartis’ Fabhalta is slowing its roll in a key potential autoimmune niche.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "96037cc299c2",
-   "source": "Fierce Pharma",
-   "title": "The Next Chapter for AI in Clinical Trials",
-   "link": "https://www.fiercepharma.com/sponsored/next-chapter-ai-clinical-trials",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "As agentic AI enters clinical development, governance and human judgment will determine its value.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6d6e55fd7995",
-   "source": "Fierce Pharma",
-   "title": "Eli Lilly's Omvoh takes phase 3 win in pediatric UC, fueling expansion ambitions",
-   "link": "https://www.fiercepharma.com/pharma/eli-lillys-omvoh-takes-ph3-win-pediatric-uc",
-   "date": "2026-10-19T15:44:47.600096+00:00",
-   "snippet": "A new positive phase 3 readout in kids with ulcerative colitis could help Lilly's Omvoh gain a competitive edge against its IL-23 rivals.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "653cd8d76004",
-   "source": "Google News: biosimilar",
-   "title": "Amgen (AMGN): The Biotech Pioneer Preparing for Its Next Growth Wave - Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ONUtKZm1BZXJBSTRYVWZjalA2VklpMmY3ZnJ1LUFqdkx6NjlZY29ObXlIRUJCSDkyOXFjN05xTnFGRFl6ZVFvMHZmMlQ2THdXOGUwdi14WDZJYjA?oc=5",
-   "date": "2026-10-19T15:42:54+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "cc32aa14f9ab",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis to present data for oncology biosimilars at ESMO Congress 2026 - Drug Store News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObnkyQ3hEWnNzeGthanllang0cVZLUkN3RVlkZ3ZUdEwzblo4WmozeFJ1NEFlUEZyUDVKWEZkREFpMmpNbXpKUnZBalRUdEdIVktya29QYzl2Ni05TkVONFk4U0NjTmdfVGFRWE9oTXhjU3ZZSDZoZEFQOWZNbjZPQ09zWFR2REFhNk1DNF84YkhYRG80UXFMNFhB?oc=5",
-   "date": "2026-10-19T15:34:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "eb606ebeded5",
-   "source": "Endpoints News",
-   "title": "Gilead’s pill posts stronger colitis remission rates than Entyvio",
-   "link": "https://endpoints.news/gileads-pill-posts-stronger-colitis-remission-rates-than-entyvio/",
-   "date": "2026-10-19T15:05:39+00:00",
-   "snippet": "Gilead Sciences is to start late-stage trials of its oral α4β7 inhibitor in ulcerative colitis next year, after data from a Phase 2 dose-finding trial suggested that the drug looked better than rival products. After ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0edcf1fb2cc2",
-   "source": "Endpoints News",
-   "title": "EyePoint's Phase 3 failure; Lilly's China drug delivery deal",
-   "link": "https://endpoints.news/eyepoints-phase-3-failure-lillys-china-drug-delivery-deal/",
-   "date": "2026-10-19T15:01:30+00:00",
-   "snippet": "Plus news about Longwood's next fund and Ryzumvi's label expansion. EyePoint drug fails, biotech halves staff: The Watertown, MA-based biotech is letting go of 53% of its positions after its experimental ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a414c48f281b",
-   "source": "Google News: biosimilar",
-   "title": "Kaiser’s formulary chief makes his case for a ‘total value’ model on biologics | HSES 2026 - Managed Healthcare Executive",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDlzQThMdWs4MVdLdjhzakZFcG1IQ0g1dWhRY1FZMVBmNG5tc0FBR1I4YklOVjdDaG9QUFdsVjhxOUpxdGIwcGlSbEhsaFJJbWNuZnBvblFkUkFHSkc3ZlBBelpHMEpUNkZqX0xVNGYwQ0ZPY2ZLUkJORDJMTGlJTHMzQkJZNGdLY1BiZmlET2dTM19FeFF6cF91Y1dkWXVWS0phTnBvTEkzdG9mNmlQbGRKbG9wc1ppVUpr?oc=5",
-   "date": "2026-10-19T14:36:06+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3f4f280e7e1a",
-   "source": "Google News: biosimilar",
-   "title": "UBS reiterates Buy on Abbott Labs stock, cites biosimilars pipeline By Investing.com - Investing.com Canada",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejVfQ211aV8zZ2s4YURXWFlMLTRUOVMyQWpjLXNpc21KbDRyQWFlcmU3T1FHLU5nMlp3eFpXUzQxV1FyTW1CTVo5dWFWcUEtaFhVdUczYS0yUmRJY2s2WXA2T0Z4dnQxa0Z5VUt4ZThOREZUMzhzSG12dTRCUFlEVzdnUmxmM1dXX0lkR0hKRmZFbGtGcEM3eVhwNm9rM19YSVBBRkxDeEdXMHlZWkxId090WnNfRGI5UVBkVWE4NzdBMkFpaXc?oc=5",
-   "date": "2026-10-19T14:27:20+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d1bc8e809a21",
-   "source": "Center for Biosimilars",
-   "title": "Ustekinumab Biosimilar Switch Holds Up in Crohn Disease - Center for Biosimilars",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV3VYWDEwRXlZYUxfX2dTQXBDdEVaTER0UXFrOTZNNGp3bnJoV01fS0tsZmhXLVlTX25DYXJVWThsQUpCU2RHLWxEU2xuV2MtNlRUWF94Sm5fekFmbDVjem1FUElQYXRNd2xNcnMxOFpGM1JVUkNKaktBM1JyTVNmT3ZqZ3MwN1oxYTdRWm9Ec3hLUm1FVHVMbl9MaG1VQQ?oc=5",
-   "date": "2026-10-19T14:04:07+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "9e11444af6e2",
-   "source": "BioPharma Dive",
-   "title": "Merck KGaA bets on RNAi with $1.3B Silence buyout",
-   "link": "https://www.biopharmadive.com/news/merck-kgaa-rnai-13b-silence-buyout-blood-disorder-polycythemia-vera/833336/",
-   "date": "2026-10-19T13:59:52+00:00",
-   "snippet": "The acquisition gives the German company a promising blood disorder medicine that passed a Phase 2 test and could threaten a Takeda drug.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8c6f35e41b22",
-   "source": "Endpoints News",
-   "title": "Merck KGaA to buy Silence Therapeutics and its siRNA pipeline for $1.3B",
-   "link": "https://endpoints.news/merck-kgaa-will-buy-silence-therapeutics-and-its-sirna-pipeline-for-1-3b/",
-   "date": "2026-10-19T13:57:45+00:00",
-   "snippet": "Germany's Merck KGaA agreed to buy UK drug developer Silence Therapeutics for $1.3 billion, building out its work in rare and specialty diseases using genetic medicines. Silence is developing the siRNA drug divesiran, which is ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c9b48bd54236",
-   "source": "Google News: biosimilar",
-   "title": "Iceland's Frumtök Calls for Faster Access to New Medicines and Rethink of Drug Pricing Policy - NAVLIN DAILY",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM0tMaDJjb3hSVGQxWG9qS1pubnhEY2J5d2JrWVlpeXVLVFhoaUliUVFWSnRySG9VaHpoR2JtZGlZank0T0JyRmdLSG9DMHNoUFJqZWlaQ0d0X1pWeVVCMWxkWFBZd29pTUlMRnhlNkJFRUNHMV9aZ0pFWUJ5b0h5RlZLZUxkeENtaHFOQVR3Nm9KNUY2UXpwNXNBeFM0TTR1NmVEbTRQTkNFRlRTLWdEdXdQTDBGOFEzdk9yUF8wOXFVNVl3NWVpODlMT3F4dmh4?oc=5",
-   "date": "2026-10-19T13:35:55+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d8731485cc07",
-   "source": "Google News: biosimilar",
-   "title": "CDSCO Clears Lupin to Manufacture, Market Nivolumab Biosimilar for Cancer Treatment - Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN2lJa1ZGSmJnd25jTnliRGNWTHc0ZUdHXzZFUWpOYkljbzhES1VHcVNtV3pONWZ0TG5hWUJ4MmNRNHNZRmZ5cENZaC1uQllmU1p6QlhWbHBubVdOTW5xR2poWlZZQXZVdlVCN3RVelpDTTNjTlNLUnFYTldXMnE5NWI0SjBWNzNsSFNISkR0VERfYjliWWY4d0FmdjQ1ank3SU42QWpjMEFEX1RGaHpQTFJZU1RxVFVTOUZsMWNyZXZSVmp1cTg3bF95eGRtX2ZXcmpzMdIB2gFBVV95cUxPZk5tWUMtbjFrX2wwRXdnQ0M0VmNEb3pIdTBIdFRkQVBxdFlqV1RXZEY1RGxqSmhSZWxwQ1hvY1c4WXh1SnpUaXlaM0Z6UVlnNzRZVjJnTkJXeFgzRjc5RXVvZEl5MllmWDZaOUlxZlJfUThEcWJSLVR6ZzFNOWZWOXp0cnpBU19JX3I0ZUViQlZ4SU9PWXU1OUQyVlhSa1hhMktBZ3daY3FhRGl3dkM0c3NYNkNqLVU2Z2FWSHUyMEJoaDZBOVBHRGV5dTk0YTdtVmFzTi0wMUZBUQ?oc=5",
-   "date": "2026-10-19T13:15:12+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8127bd2fa399",
-   "source": "BioPharma Dive",
-   "title": "Roche inks $15B ADC pact with Hansoh; Veradermics scores in another baldness study",
-   "link": "https://www.biopharmadive.com/news/roche-hansoh-veradermics-rasonque-europe-orbimed-china-ultragenyx/833248/",
-   "date": "2026-10-19T13:14:00+00:00",
-   "snippet": "Roche is paying Hansoh $400 million up front in a broad deal involving several ADCs. Elsewhere, another top investor formed a China-focused fund and Ultragenyx sold a second review voucher.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1390c300d0a7",
-   "source": "Endpoints News",
-   "title": "Sanofi taps new startup ScionxBio for long-acting RNA",
-   "link": "https://endpoints.news/sanofi-taps-new-startup-scionxbio-for-long-acting-rna/",
-   "date": "2026-10-19T13:00:41+00:00",
-   "snippet": "ScionxBio has inked a deal with French drugmaker Sanofi — its first partnership since splitting from parent company Eleven Therapeutics a few months ago. Under the agreement, ScionxBio will screen Sanofi’s mRNA candidates through its so-called ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fe54e5e763dc",
-   "source": "Endpoints News",
-   "title": "AbbVie’s Skyrizi combo beats Skyrizi alone in mid-stage Crohn’s trial",
-   "link": "https://endpoints.news/abbvies-skyrizi-combo-beats-skyrizi-alone-in-mid-stage-crohns-trial/",
-   "date": "2026-10-19T12:51:49+00:00",
-   "snippet": "AbbVie’s Skyrizi-based combination therapy for inflammatory bowel disease worked better than Skyrizi alone in a mid-stage trial in Crohn’s disease, the company said Monday. The new product is codenamed ABBV-466 and combines Skyrizi, an IL-23 ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e736f1aa4fa0",
-   "source": "Fierce Biotech",
-   "title": "Immune Boost Capital Invests in Orthrus Therapeutics to Advance Antigen-Specific Immune Tolerance for Autoimmune Disease",
-   "link": "https://www.fiercebiotech.com/sponsored/immune-boost-capital-invests-orthrus-therapeutics-advance-antigen-specific-immune",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "Immune Boost Capital (IBC), the venture investment arm of the Arthritis National Research Foundation (ANRF), today announced its investment in Orthrus Therapeutics, a company developing a new class of precision therapies for autoimmune disease with a strong focus on rheumatoid ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b10d659c3e53",
-   "source": "Fierce Biotech",
-   "title": "From Scientific Hypothesis to Clinical Practice: The Next Chapter for CLDN18.2",
-   "link": "https://www.fiercebiotech.com/sponsored/scientific-hypothesis-clinical-practice-next-chapter-cldn182",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "Astellas reflects on a decade of progress in CLDN18.2 and the opportunities ahead in patient identification, testing and innovation",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "cadb52aac698",
-   "source": "Fierce Biotech",
-   "title": "Saudi Arabia takes actionable steps to build its biotech sector after 46 agreements in Riyadh",
-   "link": "https://www.fiercebiotech.com/sponsored/saudi-arabia-takes-actionable-steps-build-its-biotech-sector-after-46-agreements-riyadh",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "Riyadh’s biotech summit closed with 46 agreements. Its chairman explains how Saudi Arabia plans to turn them into working programs.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0239b6d6f121",
-   "source": "Fierce Biotech",
-   "title": "Aligning drug discovery around patient benefit from the outset: Connecting human insights to better decisions",
-   "link": "https://www.fiercebiotech.com/sponsored/aligning-drug-discovery-around-patient-benefit-outset-connecting-human-insights-better",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "The pharmaceutical industry has traditionally viewed drug discovery and clinical development as separate stages of the R&D continuum.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e1803cfbc9a8",
-   "source": "Fierce Biotech",
-   "title": "Siemens Healthineers partners with Paradromics to build out new imaging system to support BCIs",
-   "link": "https://www.fiercebiotech.com/medtech/siemens-healthineers-partners-paradromics-build-out-new-imaging-system-support-bcis",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "Paradromics has announced a new collaboration with Siemens Healthineers to construct an advanced multimodal imaging platform to support the growing clinical use of implantable brain-computer interfaces (BCIs).",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "923ca45ce32f",
-   "source": "Fierce Biotech",
-   "title": "Roche returns to China’s ADC powerhouse Hansoh for $15B biobucks pact",
-   "link": "https://www.fiercebiotech.com/biotech/roche-returns-chinas-adc-powerhouse-hansoh-15b-biobucks-pact",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "A year after their first antibody-drug conjugate team-up, Roche has returned to Hansoh Pharmaceutical for a mammoth $15 billion biobucks pact.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "023abf9505da",
-   "source": "Fierce Biotech",
-   "title": "AbbVie’s next-gen Crohn’s disease combo beats Skyrizi in phase 2 trial",
-   "link": "https://www.fiercebiotech.com/biotech/abbvies-next-gen-crohns-combination-beats-skyrizi-phase-2-trial",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "AbbVie’s next-generation Crohn’s disease combination candidate has beaten Skyrizi in a midphase clinical trial.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fd38a50a5f12",
-   "source": "Fierce Pharma",
-   "title": "Closing the gap between approval and treatment",
-   "link": "https://www.fiercepharma.com/sponsored/closing-gap-between-approval-and-treatment",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "Lauren Boyer, CEO of Underscore, on why patient finding is a marketing job, and how to reach the people traditional data can't see.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "62439868a980",
-   "source": "Fierce Pharma",
-   "title": "Why Are 53% of Phase 2 and 3 Trials Delayed? A Redesign Is Overdue",
-   "link": "https://www.fiercepharma.com/sponsored/why-are-53-phase-2-and-3-trials-delayed-redesign-overdue",
-   "date": "2026-10-19T12:50:39.539325+00:00",
-   "snippet": "A different model can improve quality, speed, and cost at once.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "95272f1c88d1",
-   "source": "Endpoints News",
-   "title": "Roche does $400M upfront, $15B deal with China's Hansoh",
-   "link": "https://endpoints.news/roche-does-400m-upfront-15b-deal-with-chinas-hansoh/",
-   "date": "2026-10-19T11:08:33+00:00",
-   "snippet": "Roche is going all in on Chinese drug discovery and development. The Swiss pharma has inked one of the largest cross-border collaborations of the year, promising $400 million upfront and potentially $15 billion in biobucks ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2be061e401fb",
-   "source": "Google News: biosimilar",
-   "title": "IGBA's Ana Gaunt: Biosimilar Developers Waste $100 Million on Duplicate Trials as Regulators Diverge - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JUV8yYWNmY1ZLS18tM1N6NVUtRU5nR2JKRnlmX2hWQjY1TWFEcGloSFdMamtLcWRRWWdUQ18yMjIzTmgwYXl0dEFTWUh4SE80elVheDBSR2RVT1E?oc=5",
-   "date": "2026-10-19T11:08:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1e08b0c6c8dc",
-   "source": "Google News: biosimilar",
-   "title": "Europe Biosimilar Market to Hit USD 62,878.9 Million by 2034 with a Robust CAGR of 15.75% - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYWdTNnRMeHk4NXU5S3ZtMFBJdUNkVUVncEtfZlhGMU4xY2t3Z3Y1cnpoXy1RdWxSTk1qc3BsN1RVbU1hRnJkaUF0UkVrczBoZUJyVmtIdjE5bHJWWHJHSXg2dFZ6ZEJYcTF1Wm1RMEt3STJLcl8wVU1lbllJSkRZY21zSXdfU0dSZkZsYlZiYUlucEVvLXpTcHotRi1oaTl2eHBj?oc=5",
-   "date": "2026-10-19T11:02:08+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "18b3a1a8bc2e",
-   "source": "Endpoints News",
-   "title": "Disc Medicine reports 'sun allergy' drug hits Phase 3 home run",
-   "link": "https://endpoints.news/disc-medicine-reports-sun-allergy-drug-hits-home-run-in-phase-3/",
-   "date": "2026-10-19T11:00:36+00:00",
-   "snippet": "Disc Medicine’s treatment for a rare disease that makes sun exposure painful succeeded on all endpoints in a Phase 3 study. The result sets the company on a path to redemption after the FDA unexpectedly ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6aa2e2a80563",
-   "source": "Endpoints News",
-   "title": "TriGemX Bio is going public through SPAC to get its migraine prospect to market",
-   "link": "https://endpoints.news/trigemx-bio-will-go-public-through-spac-to-get-its-migraine-prospect-to-market/",
-   "date": "2026-10-19T11:00:09+00:00",
-   "snippet": "The stock market will soon welcome another drug developer through a backdoor route that has been fallen out of favor now that traditional IPOs are flowing. TriGemX Bio, formerly known as Kallyope, is going public ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "823763261815",
-   "source": "Endpoints News",
-   "title": "Veradermics' oral Rogaine wins again at growing hair in late-stage trial",
-   "link": "https://endpoints.news/veradermics-oral-rogaine-wins-again-at-growing-hair-in-late-stage-trial/",
-   "date": "2026-10-19T11:00:09+00:00",
-   "snippet": "Veradermics is taking another victory lap with its oral twist on minoxidil, commonly known as Rogaine. The Connecticut biotech said VDPHL01, its extended-release version of the decades-old hair-regrowth drug, cleared all primary and secondary endpoints ...",
-   "biosimilar": false,
    "watch": []
   }
  ]
