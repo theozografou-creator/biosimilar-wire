@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:30:56.899224+00:00",
+ "updated": "2026-12-18T09:30:22.552223+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,38 @@
   }
  ],
  "items": [
+  {
+   "id": "fef6f5bb2031",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Formycon’s Keytruda biosimilar submission accepted for review in Canada - Express Pharma",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmtvTFdTX1F2NTFKcUtpQm1KTTNQd2ViOXV2d0d0OThPeTMyM1UteGVEbG16a01ucGZWaUx6WmI4cmp4a2JGS2lSQXgzWlZiejFNdzhaTjVNTGpicG9vdWZTTW5XQ3VsMTFJaXZhWTIyamNMSWxUeGczZGhIcjNzcHJzdzlpN1hheExvU1lUbHNmQ3lJUjU4cjB3VERhQ2p3OHZSRXBFdWQwX25jX21R?oc=5",
+   "date": "2026-12-18T05:04:05+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "dd7deae4d8c9",
+   "source": "Google News: biosimilar",
+   "title": "Senators To Receive Update On Biosimilar Implementation From CDER's Woodcock - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYlM3RkhrSFZnQTFSM2lsal9wUTRSR04yalhwME9aMUIxb0U5MU81TGRFS3h0TmJsZHZHNjhSQW9nVDY5aU9DTGs4MlMyRkE0SVhRQ0hxaG51RTdpV0EyaUl3cnZZOU9nU0pCek41WkY2R3ktMDdMYnZaZlh3S1dxNHBkWHV2cDR0eUNnTlhhTndvcHNaME1OTXZjRlBZS2RBcFZLQkpWY3lFRFZDR3VlYW1rZFA2VnNES2hTUG02NnFnZEFJai16MHJQSzg5cnFPbldRWjdTSXZIMEdEUnNjV3dnSndlNGFpcFJZcmhCeFowekIweTgw?oc=5",
+   "date": "2026-12-18T04:23:01+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "6f54c6b953a5",
+   "source": "Google News: biosimilar",
+   "title": "FDA Releases Long-Awaited Draft Guidances On Biosimilar Product Development - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOblRnNlQ2dXltbXZLZkktcElncWhtN0l0d0RhdUxCQ2xHREJ5Ml84V0hZdGVDb3lXN0FBS3dXWkFoWlM2OEs2empHd2pPUWMyS3R0NDZXRElzRFk5TG0tUF9NUTcybDVnUFJUODQzb3JtQWozcUdZZGVlVnJab2xwSFpCajdmZGd4Q3ZiRnNqWGpLWWN0OHcwV1RPbXVyMVdOVTBnYUxsNWpKQTA4NjdPSTdKUVBDZ1VUQ2dRemlQTk40Rkk0STR6YlRIYlEwUHkyMEY5Q1huYjdhTndGek52MTdzakF6aENNbU0zQklRWlhUUmZNNFE?oc=5",
+   "date": "2026-12-17T23:48:35+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "26eba86a4eda",
    "source": "Endpoints News",
@@ -233,6 +265,16 @@
    "watch": [
     "Formycon"
    ]
+  },
+  {
+   "id": "16d02bb1cef7",
+   "source": "Google News: biosimilar",
+   "title": "Supreme Court Hears Oral Arguments On Affordable Care Act: Will Biosimilars Survive? - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQ05OaURYOEFEUGM3VGxuRmVBSHVCaFJYTkdHOHFyZkNDUVZ3ZjVMUXlvYnBXbV91cElPb282NTFRS0ItQ0M2VGk5UmpuUTRHRGxfRlBxRUUtRFllRGVyS21uZEdRaDNGR3U1aS1ESkFQVFZ0N0ZqQjVGTVNmc0tLNWh3R2ptRDJDNFJWUkJPd2lFSGZJSlVicG9NQkV4YU9ucjR2bXhhcUpka1F2RFhaVUxSU0NGUjFtdF9NWFNiTGhsZERWZzRyd1pLZkhIUFVLZEdDdnU0T2twS29QSko3UGFLNHctZ09tTUQ3SVdENERzUHZVTUZwaEtQOA?oc=5",
+   "date": "2026-12-17T13:05:35+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "3e28c094aba1",
@@ -501,12 +543,32 @@
    "watch": []
   },
   {
+   "id": "870bdf1f4741",
+   "source": "Google News: biosimilar",
+   "title": "Biological/Biosimilar Nonproprietary Naming Guidance And Proposed Rule For Certain Proposed Nonproprietary Names For Previously-Approved Biological Product Names Published - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOQ0JUeDVIUDJBNnVZZUJVVE5xZktNT19rNXZZYlpBMnduTzh2eC03VDVvaUhSUVZlV2hWQ2VRNVpmLWtaVkE0YVV1X251RTRZNXp2cTdTT2xfQUZYTEktTlVjRlhHNWFWSnVaNmU1MThGQTViZG1WNDdSZnNMR2xHQTkyNTdYOUFMWmRTOExMOGVVMzhqNjFGVVJWcW9KV3Vma0hZRFRCWldKMlVtX2plSjhZWDk3R1Vzc3djalhpTG1nNTg3Y1JsSkU5STlsb2RhTjdTWmJWQUNZMnpkQnFaMFNPLVNDNkdaUkExSkZ6Q2lrOFgzTnc5ci1XUjVVck1mTnZXWGJGUnNLMWFGSi1ZbmJQUEVXcEhYOXk1dDJYaGdZdXYtQXdiWlpSdTB4SnZReVozb0VuVEctN25JX2NQd1h2YUxYaW5SRHNpV09HNXlaTEdEcVFCXzNremIxVmNrRm50NmJ2dHJPd3lROHZuVHFZWlNoUQ?oc=5",
+   "date": "2026-12-16T19:39:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "224897829d4c",
    "source": "Google News: biosimilar",
    "title": "Congress advances important pieces of legislation designed to streamline biosimilar drug development and expand access to care - Competitive Enterprise Institute",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcHcyR1VsWXRBOGllU2FiNDhLUE5ERHNiU00wVld4d0JWb0pGdWFNa3o0RFc4czljV3BDOW9Qd3FXMzZWVG9teXZuSUt6MU1SUHktWF9jU2JlUTYwNWZjVlB6WFBhX0xRd0RCaDJqYkloaE5ZQzNsVGtGTS1LY3pDQk9Wd3BRZzNXS3Z2MGdCYmFwWW5LQVBoaHpWX2NvanlicUY3VlBPbjhVUTRGQnUxckRmSl9MWWhiV2ExVHBEd01nQjZqTkFVMmc1eFVSYzNoU2dTMXRyX1J0VVIwNHZfZ1IyS2k4ZURtQWd1elVn?oc=5",
    "date": "2026-12-16T19:38:46+00:00",
    "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "bb450b1720cb",
+   "source": "Google News: biosimilar",
+   "title": "FDA Approves Third Biosimilar Product - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmhFQzVfNTZVbFZ3RW9TS0dFOS1VdDBnSXBlSmpQbEpBMmVHVjhHbTNyTGxHOWFrM2dQeDhrVGdEWVE3V2F6OHMyYmpvY1dRQ3h5Ri1oX0lsMndreFlSbmlCb3JNMVpOLV9JblZvdzkxWDczdHN2UkdDUFhIWmRmR09LYkVvNDFqd2lfd3M2Y0l0Y1hVMHpkRWFYRHo1SU5PcDFsaW5QLVRVVTUyYURqNjVlYmNNcFFzUmJmYVhXeENqNVE?oc=5",
+   "date": "2026-12-16T19:38:08+00:00",
+   "snippet": "FDA Approves Third Biosimilar Product Legal 500",
    "biosimilar": true,
    "watch": []
   },
@@ -1041,6 +1103,18 @@
    ]
   },
   {
+   "id": "b95611e049ad",
+   "source": "Google News: biosimilar",
+   "title": "Teva Broadens U.S. Access to Denosumab with Launch of Interchangeable Biosimilars PONLIMSI™ and DEGEVMA™ - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3JFT1NEZ3BJSVVvRm9JQ1Y3Mlc0UlBqbnhXcFBSMWNaTm9NQkVRektzNUhwMnhUYkhHdTB1ZVBHN1pwcF9sZV90OU9MaG9tUFhwc2FmazdMUHNVTkZIazA0TEpkeUhrNTRpb1Nvc3I3cjZOQWdZYUczQXhldm91dWRFbzdpSHc0SVlEbXVleG51UXBDc29zZw?oc=5",
+   "date": "2026-12-15T13:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
    "id": "bd5f0fd807cd",
    "source": "Google News: biosimilar",
    "title": "Could Sandoz’s Glargine Market Entry Shake Up European Insulins? - insights.citeline.com",
@@ -1510,6 +1584,16 @@
    "watch": [
     "Celltrion"
    ]
+  },
+  {
+   "id": "aa981d0a4572",
+   "source": "Google News: biosimilar",
+   "title": "Global Market for Humira Biosimilars Expected to Exceed $6.53 Billion by 2030 - The National Law Review",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejNIM0pYb3lNYkhFT1VfS2RoRnlHTDMtSzNTZHJlemxYeGdEWjEwVlN3Y1JmWTZOYkZ3QzcwQlg4N3lyVGhUWTd3OGd2VUxOZjBxbTZxWjZNMER2ODR6dkJjNnZuRnVhWXRna1VVVkZFMlVZOUJObUEtckgybkhBY1BqLXk4TS1SNU4zak5GZDloWXVLZ29mVGpOUUlEOTg2VjVBbTR4UUM?oc=5",
+   "date": "2026-12-14T01:28:04+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "217055be8f5a",
@@ -24945,110 +25029,6 @@
    "snippet": "Veradermics is taking another victory lap with its oral twist on minoxidil, commonly known as Rogaine. The Connecticut biotech said VDPHL01, its extended-release version of the decades-old hair-regrowth drug, cleared all primary and secondary endpoints ...",
    "biosimilar": false,
    "watch": []
-  },
-  {
-   "id": "c8309f890b1d",
-   "source": "BioPharma Dive",
-   "title": "From strategy to scale: How Saudi Arabia is building a biotech ecosystem",
-   "link": "https://www.biopharmadive.com/spons/from-strategy-to-scale-how-saudi-arabia-is-building-a-biotech-ecosystem/832761/",
-   "date": "2026-10-19T09:00:00+00:00",
-   "snippet": "Saudi Arabia’s biotech strategy now has named partners, sites and capital behind it.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "45c443da0c42",
-   "source": "BioPharma Dive",
-   "title": "Extractables in single-use systems used in ADC manufacturing",
-   "link": "https://www.biopharmadive.com/spons/extractables-in-single-use-systems-used-in-adc-manufacturing/833218/",
-   "date": "2026-10-19T09:00:00+00:00",
-   "snippet": "Explore extractables data supporting single-use systems in ADC manufacturing.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2590e36d31ad",
-   "source": "BioPharma Dive",
-   "title": "How early should you engage a CDMO?",
-   "link": "https://www.biopharmadive.com/spons/how-early-should-you-engage-a-cdmo/832693/",
-   "date": "2026-10-19T09:00:00+00:00",
-   "snippet": "Discover which CMC activities can move forward early, and which decisions need to remain flexible.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5fdef0f51564",
-   "source": "Google News: biosimilar",
-   "title": "Global Biosimilars Week 2026 - Realizing the global value of biosimilars - The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDdjQnBSWi1wb0dUUUVVQ3dSRUYxV1loN2JzNjZnYURwSEZDUUlwcWppNXMwX3hvNzg2MnJwb0ZmdC1yV0VoUVJmd2laRTlyckVGS1BzdDI1MWpRbUFBWWpCZVNOTmhrbWw4ckRrZVN1aGxOa2NQWThtRXRrQ25xN0xGTGtLU19pRnQ3YVkxZ0FKT2hqdFk4MFZOQmcySTFnS0NrT3d0T0M5RUoydzNzb0xmdGlJbG1fNlc0?oc=5",
-   "date": "2026-10-19T07:41:36+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "09d6d2c19649",
-   "source": "Google News: biosimilar",
-   "title": "IGBA Kicks Off Global Biosimilars Week 2026 - insights.citeline.com",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRC1sX1NzS2xIb0pwSGdYdktZVE9ubHYwMm5qeHZrQnBtZWFjdW9EaHU0ZVJjdXlqSWk1NUxRZzVkVmpkT1cyOWtpb1B3RUlIN1JfQk56SWZnamF2cHhUNDRMZ1Q3MDA4VjRSZlJ6TVhORXFPYktueUpXbFFzeWc4dXFwVFBWM3FNUVgzQ0FFTnJ6NWZKZVNwX1NZcXB6VWRNaFh3QzNNbU0ycmY1dHlDUVVwVHV4WVV2Q0MtS0ZYc1cyRjJkZWUwSU5xbXhIeFhndDF1WjRaWQ?oc=5",
-   "date": "2026-10-19T07:27:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b94964f5c5d8",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis reports comparable results for Keytruda biosimilar ahead of ESMO - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQnNldkZUTHNJdVpJWmpYNF9RUWpYQ2pEU2M0Yi1jWUlzRE5FaG9IcDNNdWxSVmVmQ0ZzRG5paHE3S21MZnRNNDJBMjdEY1lkdWZnendTVWtmQlVjN2ZPUGpRVlJOTFFpbmRHMUt30gFyQVVfeXFMUEx0aVVleHQ5SERTbTJxSTN5bzRtMTlMX1JpRUU4N29CQW1Rd1dwQnptODJEZXR0UnduLW9PQm15MkZrQW9GWk9QMlpYdV9JMi1qeldTMlRQVUJZeTdfMVhMd0RaZWJiUFdDakh6LVU0emZ3?oc=5",
-   "date": "2026-10-19T07:22:09+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "a5b39f500f60",
-   "source": "Google News: biosimilar",
-   "title": "Virtual Event | The Next Era of Biosimilars: Rewriting the Playbook - STAT",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnBvekh2b1h0UldmQzFJUFNudXlwWkpvTjJWMHh3cUJwYWtiMmZNZDdIZXFxRVJfZ3BFaWdKamxILTJNSUdBRGJsd3doa1VsejVZb0hWNmh3Z0RjZXZqU0hTRjU5UnJ6QlRHam9sX0RDTThLMkhmV3AwbVFQZjcwUTdZZ1Q?oc=5",
-   "date": "2026-10-19T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3dfe35748df8",
-   "source": "Fierce Biotech",
-   "title": "Nouscom raises $135M for pivotal trial of cancer-preventing vaccine candidate",
-   "link": "https://www.fiercebiotech.com/biotech/nouscom-raises-135m-pivotal-trial-cancer-preventing-vaccine-candidate",
-   "date": "2026-10-19T06:53:38.668854+00:00",
-   "snippet": "Nouscom has reeled in 120 million euros ($135 million) to take a cancer-preventing vaccine through a registration-enabling clinical trial.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "737d11e6acd5",
-   "source": "Endpoints News",
-   "title": "Nouscom raises $135M in Series D for lead cancer vaccine",
-   "link": "https://endpoints.news/nouscom-raises-135m-in-series-d-round-for-lead-cancer-vaccine/",
-   "date": "2026-10-19T06:00:32+00:00",
-   "snippet": "Clinical-stage cancer biotech Nouscom has raised $135 million in an oversubscribed Series D funding round to take its lead vaccine through to a Phase 2 study. “We're super excited because there is the potential of ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a0f43879fa2f",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz stock pre-market at EUR 83.41: generic drugmaker - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORU5sTXkxZHQxc1RPMDU1NTZfR3JRUmg1dTBySUk0cHFCYTBxSHlJaHJCaFZvUHFLM0pYTG5CMHVDbmViYmxacTZuY0tYN0xjN2J0TUJjZERnc1dxR3EwTTVNeWx2WU1rcEFGTDMwckpXVXRjb3JZbEw1bGRlYUtVcmVxZ2JjWkY5bF9sZzZQXzB6TndVU3ppQ1J5S3JnVW80Z0xlRWRKR2tleTdBTkg1TDhR?oc=5",
-   "date": "2026-10-19T05:48:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
   }
  ]
 }
