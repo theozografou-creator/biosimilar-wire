@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:43:19.679148+00:00",
+ "updated": "2026-12-18T00:30:56.899224+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,10 +53,52 @@
  ],
  "items": [
   {
+   "id": "26eba86a4eda",
+   "source": "Endpoints News",
+   "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+   "link": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+   "date": "2026-12-17T22:48:45+00:00",
+   "snippet": "The FDA approved Novo's new weight loss drug CagriSema, which adds a new mechanism of action to its existing blockbuster semaglutide. The drug will be sold as Glemway, Novo said in a press release Thursday ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "93e738f0a736",
+   "source": "Endpoints News",
+   "title": "HHS cracks down on clinics' 340B eligibility",
+   "link": "https://endpoints.news/hhs-cracks-down-on-clinics-340b-eligibility/",
+   "date": "2026-12-17T22:22:45+00:00",
+   "snippet": "Clinics that care for patients with sexually transmitted diseases or tuberculosis will now face tighter eligibility rules for participating in the 340B drug purchasing program, the Trump administration announced Thursday. The decision is the latest ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "84a2b544c0ea",
+   "source": "Endpoints News",
+   "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
+   "link": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
+   "date": "2026-12-17T20:14:15+00:00",
+   "snippet": "MARLBOROUGH, MA — Most of Moderna’s new manufacturing site is empty by design. The 200,000-square-foot site has a production unit where, behind a glass window, boxy refrigerator-sized machines produce and purify mRNA. In an adjoining room ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
    "id": "6325b51fd3ab",
    "source": "Google News: biosimilar",
    "title": "Genentech, Novartis Settle With Amneal Over Xolair Biosimilar - Bloomberg Law News",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTldINjRtVXByanVPQmpueWMwWWJYLUppNDZDeEg4ZGRZajRIQ3Y1VFFNX3VReUkwS2VSY2hHdUhuQTZVVzZfLWJqZFBnVl9kbjBQU3MwckFRc2JWYW9RYmlxaGZSaU9yS2ctc3UwNm14UmtVZlRJV01nUFJvMzFfNVJ6VENaN2F6TWtPNjZmekpxWHJZMzhHM09QWnhlZDZTZHh2c1hKbEZmV3JDLWY2dlNn?oc=5",
+   "date": "2026-12-17T18:35:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Amneal"
+   ]
+  },
+  {
+   "id": "3daa9fb52865",
+   "source": "Google News: biosimilar",
+   "title": "Genentech, Novartis Settle With Amneal Over Xolair Biosimilar - Bloomberg Law News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGRueFJDdjZxalZSbUpQM1RZakVvcmh2OTRuWnYwMG5jOUFvQklubnpadjQ4cUFtZkNDWUVkMDhibWt0b0lMcFBrMUEwN3NsUlhUcVVVNUhFNGJFWkFEZzUwVEFPWDVONWlOc1gwemJOa05BMDMtTzBmenFYd2M4YWNJSWNvLUtxUFF5TTBFdFFucHRtbTZyNmJibkkwUQ?oc=5",
    "date": "2026-12-17T18:35:00+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -456,6 +498,16 @@
    "date": "2026-12-16T20:00:17+00:00",
    "snippet": "Eli Lilly’s buying spree is easy to quantify in terms of spending: The company has promised up to $34 billion this year on acquisitions, pushing it far ahead of most of its rivals. Harder to ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "224897829d4c",
+   "source": "Google News: biosimilar",
+   "title": "Congress advances important pieces of legislation designed to streamline biosimilar drug development and expand access to care - Competitive Enterprise Institute",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcHcyR1VsWXRBOGllU2FiNDhLUE5ERHNiU00wVld4d0JWb0pGdWFNa3o0RFc4czljV3BDOW9Qd3FXMzZWVG9teXZuSUt6MU1SUHktWF9jU2JlUTYwNWZjVlB6WFBhX0xRd0RCaDJqYkloaE5ZQzNsVGtGTS1LY3pDQk9Wd3BRZzNXS3Z2MGdCYmFwWW5LQVBoaHpWX2NvanlicUY3VlBPbjhVUTRGQnUxckRmSl9MWWhiV2ExVHBEd01nQjZqTkFVMmc1eFVSYzNoU2dTMXRyX1J0VVIwNHZfZ1IyS2k4ZURtQWd1elVn?oc=5",
+   "date": "2026-12-16T19:38:46+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
