@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:54:45.786387+00:00",
+ "updated": "2026-12-20T12:07:33.530415+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -2011,6 +2011,16 @@
    "title": "VICTORY! The Senate unanimously PASSED my Biosimilar Red Tape Elimination Act to expand access to generic medications and lower prescription drug prices for American patients. https://t.co/ty8jaxBcXQ - Forth.News",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xSkM0anBjMHYzWEdockxOVnE1eUNiZHgycWRXSnVXN2FGREF5dW1Hb09WMTJ1T0JTMTZpeEt1aUZDZTQ2S0E0bDIyQXFPNExOc0lHVkhFQTFsNTNHVDFrNGo0QU5RcXJjRGNKOQ?oc=5",
    "date": "2026-12-11T23:04:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "eaf95d42f2df",
+   "source": "GaBI Online",
+   "title": "FDA publishes draft strategy on interchangeable biosimilars following 2025 public workshop - Generics and Biosimilars Initiative",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcFdaN0o3ZFlVZ2VCbGhfX25yRmJadEg1TXNVQVlEODBJenkzY2R0c2w0eFBQYVFweV9SeGJhN21nWlZOZnJIUmpCNkdtQVlsQnRHQWhISHBmT1g0TmJUUVZYeUotckVMNFZkRmFZSm1KVXhKQXBHRGk0RDdJVnB0WlY2Wk5qNlNOUDlFS2tuMVc3Q1hXMUlpR18wTlctc3duZUM3b2x2Y1pNWGNPVVRWOXdHWWFUMW9EbUJBY3h4bF9NWkN4NXdwV0M5blptV2FJU2hj?oc=5",
+   "date": "2026-12-11T20:18:41+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -23604,134 +23614,6 @@
    "watch": [
     "Celltrion"
    ]
-  },
-  {
-   "id": "e43882357bd1",
-   "source": "Google News: biosimilar",
-   "title": "Biologics market to reach USD 755.83B - Medical Buyer",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jT19CLVVIcWNaS1JZQTJ0YktkUGhHb2NXT1JodkE4RzdiTWJCRWNISUszUjNCbEtKUjdRWFo4MGNZVkxaTDVwTmN0bFAydVA0TE92Yl9JOFZWd1NkNHR4MVVaMHhVOVZqdTFjZzFCVEpFTEU?oc=5",
-   "date": "2026-10-21T11:26:24+00:00",
-   "snippet": "Biologics market to reach USD 755.83B Medical Buyer",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "db977495d576",
-   "source": "Endpoints News",
-   "title": "GSK gets FDA approval for hepatitis B drug that offers functional cure",
-   "link": "https://endpoints.news/gsk-gets-fda-approval-for-hepatitis-b-drug-that-offers-functional-cure/",
-   "date": "2026-10-21T10:12:55+00:00",
-   "snippet": "The approval of GSK and Ionis’ chronic hepatitis B drug bepirovirsen came early, setting it up to eventually reach blockbuster status. But the FDA gave the drug, now branded Hibsago, a",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "40eb4f89fd0d",
-   "source": "Google News: biosimilar",
-   "title": "Regional NHS reassures patients over medicine switches - Northumberland Gazette",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFp1bDQ2ZHg3alF2eEZ4c1BmWnlIc1VRTzFXRDIxTVpjaGpNVGkwOG5ydWVSeUZWbGxVd2dwUndSYllfV0kxQmJVSlpCaDI1Q0FvR3FBVXdwbVNhTWMxSF83cE10WTRoSm5hYkFYY2c1VkVpM3F3ZkMwMEc2WDdtZzRmckFlMGk3V2RRSnNyNU14Zkl1NjM0T0lrVlBocVA3OWhZWGpBVDlmbUt3NWc?oc=5",
-   "date": "2026-10-21T09:50:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5272294ba1e3",
-   "source": "Fierce Biotech",
-   "title": "Biotech reverse mergers rebound to highest level since 2021 as PIPEs flood market: report",
-   "link": "https://www.fiercebiotech.com/biotech/biotech-reverse-mergers-rebound-highest-level-2021-pipes-flood-markets",
-   "date": "2026-10-21T09:41:33.870066+00:00",
-   "snippet": "Reverse mergers have returned with a bang. More biotechs have taken the back door to the public markets so far in 2026 than in any full year since 2021, according to J.P. Morgan, with institutional investors backing many of the newly public companies from day one.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "dcde25083d68",
-   "source": "Fierce Biotech",
-   "title": "Advocacy organization launches data dashboard to better assess how clinical trial sites perform",
-   "link": "https://www.fiercebiotech.com/cro/society-clinical-research-sites-aims-strengthen-site-relationships-data-intelligence-dashboard",
-   "date": "2026-10-21T09:41:33.870066+00:00",
-   "snippet": "The Society for Clinical Research Sites (SCRS) has launched a data intelligence platform to offer fresh insights into how different locations compare.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ae0f6b912c19",
-   "source": "Google News: biosimilar",
-   "title": "Formycon & Biocelys Collaborate on Undisclosed “Niche-Buster” Biosimilar, FYB286 - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnBQM0FVLThFcW1pOWhkNzYtb2FMS2t2V3JwdFlkaWRrZGdRaHBXUXNnSnlkcURQQXFQaTVoN3JTS0VVd3h1b1VzYUduRDVYZ2d4MnBjSzdrTGNxYkZhUVNZUmJ0ejNrU3FWOE1xaU55NEZFcF8zb0pBVXdMWFRYdXFFbHJWdWR0VWNyMGNtYU5QOC1UbGpOS3ZtTVVvdi1lYUJ0TF9VZlA2SUxzdnhSUHVn?oc=5",
-   "date": "2026-10-21T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "16c03b4b189a",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech/Dr Reddy’s Biosimilar Denosumab PFS Recommended in India - Pearce IP",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEdmVnNvTVVJYXFPSlRXRFlTa1k5TXVnUWFpUnUyc1M5cURQZEh5c2Y1SkxuY0d5eHVXblJQNVA0ZjAzN2NDQVlfei1qOC1ob3JFNFo1R3lKcVB2SFRnYi1xTGQ1cnRsRmtWQjlkNTJGcTk5VWE2Zm5UT1FUQ2JneElKaEhmNTB6akM5enphM3VVZV90VGVjQ2dpbE5nS2FodHdR?oc=5",
-   "date": "2026-10-21T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "450db6b0a579",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis' first ADC candidate wins FDA Fast Track - The Investor",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rY0pxNWZkQjlsMTFGZ25ZZGFGTmQ4TXh6bnQxX0pRdlVmVVltQ1dyaExqNEU1QW45YjI0VjU0enFmTjB4UkRxalUxWkt1XzJQT24zNDZVMVFydw?oc=5",
-   "date": "2026-10-21T06:50:39+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "1faa7ad28406",
-   "source": "Fierce Pharma",
-   "title": "FDA solidifies stance on mobile apps, software used with prescription drugs in final guidance",
-   "link": "https://www.fiercepharma.com/marketing/fda-solidifies-stance-prescription-drug-mobile-apps-software-final-guidance",
-   "date": "2026-10-21T06:49:39.029699+00:00",
-   "snippet": "The agency clarified its framework for when drugmakers should include prescription drug apps in their labeling submissions or when app content should instead be treated as promotional material.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "86ecc135b041",
-   "source": "Endpoints News",
-   "title": "Lilly’s retatrutide creeps closer to market for sleep apnea",
-   "link": "https://endpoints.news/lillys-retatrutide-creeps-closer-to-market-for-sleep-apnea/",
-   "date": "2026-10-21T06:00:22+00:00",
-   "snippet": "Expectations for the launch of Eli Lilly’s triple agonist retatrutide in obesity, due next year, are at fever pitch. But the company is also lining up data in other indications with the aim of eventually ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6060f9f92a76",
-   "source": "Google News: biosimilar",
-   "title": "Formycon Partners with Biocelys to Develop Biosimilar Candidate - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0VZcDRHc0h0U19OX0tHclhSZzBpSG1wdkQxUGxKM09mMktKNG5LUS1NLXBGS2hOOVctdjVUYXVXYk10c0pPOTFqS3ExUGxyMDBmamRPbFY3eWM1SU1oQnNHRGpUVEN3UjlKZzM3Rkd2ZWM5VHhZQWxfQUlzWDl4WUJJNjZrMEZmNEs0QmhtYkZNelN3bHNxb25zSC02RGJwUkpfaE04Nm1pS053SkRubks1c2U5NXc?oc=5",
-   "date": "2026-10-21T05:13:15+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "70ff2b4589df",
-   "source": "Google News: biosimilar",
-   "title": "HSE could be saving nearly €150m annually by using more biosimilar drugs - The Irish Times",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2p0S2V1UXhfejJjUTZzaGJQVVNuV202R3E4R3dYSkVGbHdnSWZ0ZHBxODZpYk10b2dLRU1TMkxqRVg3M2tiUGVLMENwbXVtY2Myc2ZySGk5LUJybXVrVjJKTmhHSkp4VU9iMlFLSHBvZWw4cmpRM2I2XzZRZEZyV1RDNUZvc3ZzTHZ2Q1lnc3ZfLXhQRzlIRHQwRkRLZVZKUDdoT0c2NlJDWGRFWklWczBzODF2NG1tNWJB?oc=5",
-   "date": "2026-10-21T05:02:02+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
