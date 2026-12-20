@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:17:38.959575+00:00",
+ "updated": "2026-12-20T21:32:52.910526+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -23355,80 +23355,6 @@
    "date": "2026-10-21T23:19:30+00:00",
    "snippet": "Biotech investors and pharma companies have poured billions into three Boston-region startups competing to develop a next-generation version of mRNA technology that could make for more durable and potent therapies. But now a relatively",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5272d8015c44",
-   "source": "Big Molecule Watch",
-   "title": "Alvotech and Advanz Pharma Announce Submission for Proposed Eylea 8 mg Biosimilar",
-   "link": "https://www.bigmoleculewatch.com/2026/10/21/alvotech-and-advanz-pharma-announce-submission-for-proposed-eylea-8-mg-biosimilar/",
-   "date": "2026-10-21T18:53:26+00:00",
-   "snippet": "On October 14, 2026, Alvotech and Advanz Pharma announced the submission of a European regulatory application for AVT29, a proposed biosimilar to Eylea® 8 mg (aflibercept 114.3 mg/mL), marketed as Eylea HD® in the United States. This is the first publicly announced regulatory ...",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "e106d7ba0d7f",
-   "source": "Big Molecule Watch",
-   "title": "FDA Accepts Formycon and Zydus’ Proposed Pembrolizumab Biosimilar for Review",
-   "link": "https://www.bigmoleculewatch.com/2026/10/21/fda-accepts-formycon-and-zydus-proposed-pembrolizumab-biosimilar-for-review/",
-   "date": "2026-10-21T18:53:23+00:00",
-   "snippet": "On October 13, 2026, Formycon and Zydus announced that the FDA accepted for review the Biologics License Application for FYB206, a proposed biosimilar to Merck’s KEYTRUDA® (pembrolizumab). This is the first publicly announced FDA acceptance of an application for a proposed ...",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "56a826b6bfce",
-   "source": "Endpoints News",
-   "title": "Treasury expected to be harder on China biotech deals in new rules",
-   "link": "https://endpoints.news/treasury-expected-to-be-harder-on-china-biotech-deals-in-new-rules/",
-   "date": "2026-10-21T18:48:02+00:00",
-   "snippet": "The pharma industry is bracing for a more stringent assessment of China deals from the Treasury Department, despite months of work to escape a harsh clampdown on buying new assets there. Endpoints News spoke with ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "49fa10ee03ef",
-   "source": "Fierce Biotech",
-   "title": "‘A two-way conversation with the tumor’: Researchers use ‘avatar’ to predict immunotherapy responses",
-   "link": "https://www.fiercebiotech.com/research/using-tumor-avatars-predict-patient-immunotherapy-response",
-   "date": "2026-10-21T18:46:23.167100+00:00",
-   "snippet": "Researchers have explored a revolutionary way to predict a patient's response to immunotherapies by creating a tumor “avatar” from biopsies.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6f81e199595a",
-   "source": "Fierce Biotech",
-   "title": "Myriad Genetics to sell off Prenatal Health testing business to Labcorp",
-   "link": "https://www.fiercebiotech.com/medtech/myriad-genetics-sell-prenatal-health-testing-business-labcorp",
-   "date": "2026-10-21T18:46:23.167100+00:00",
-   "snippet": "Myriad Genetics is selling off its Prenatal Health testing biz to Labcorp for $210 million in cash.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "914de881633d",
-   "source": "Fierce Biotech",
-   "title": "Hologic snaps up Reveal Genomics to boost genomic diagnostic reach",
-   "link": "https://www.fiercebiotech.com/medtech/hologic-snaps-reveal-genomics-boost-genomic-diagnostic-reach",
-   "date": "2026-10-21T18:46:23.167100+00:00",
-   "snippet": "Hologic is acquiring precision oncology company Reveal Genomics.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c61dce973147",
-   "source": "Center for Biosimilars",
-   "title": "Biosimilar Uptake in Europe Reached 40.7%, With Wide Country Gaps - Center for Biosimilars",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHZNckhYaVIwR0l1UDNhTFBDZUpqeUFMT0lFTl9FcU5lejZubnQ2MWFDWVowcjZyV25fbXVpLWJ0ODBjZ0w4OXFBNmRMcU4weUw4NTZteTNCb0M1RHV6Wi1wOW9OZFJtbGtXa1NreW5BR2NXVjFVcjFhd0prOUVTT1Q5aUg3MXVkb0FoTU5oek9tWElTS0I5eERfSUhsdmtaVWpRd21FUFg?oc=5",
-   "date": "2026-10-21T17:45:43+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
