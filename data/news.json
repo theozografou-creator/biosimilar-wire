@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:51:59.225051+00:00",
+ "updated": "2026-12-20T04:54:45.786387+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": ""
   },
   {
@@ -542,6 +542,16 @@
    "date": "2026-12-17T12:00:03+00:00",
    "snippet": "Perceptive Advisors has reeled in $1.9 billion for the firm's fifth credit opportunities fund, surpassing its target by $400 million in a sign of investor appetite for debt and royalty financings. The New York-based firm ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "2d2620a99c52",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences Shares Jumped Over 8% to 52-week High After Health Canada Keytruda Biosimilar Accepted for Review - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOExSWFY5UnBFQThTWnhBVFcxQkZLaWs4SE5IREE0R1EtMzMtSVVGNmhxZnZqV0tYbExHbVF2T2pUaFhndzA1UklsZnhkZ25Ta3VpdDJqdEJndmF5MlhNa2tMYXRIaUZmOUFlV2U2NUFUeVktd0h0aDNiS1p5a1J2NzByOGV1OW9JZmJtQVI3dEU1WVV2aUxGREVOVWcyRHpxTW1rY1ZkMmlVVVBpRkpiTGpONFhxcnRqdWhGQmtpMjZCRGJhbHhQS3FBOU9UcjF4a3VZU2EtTUpyc01uQmktSGhEUHZ3b2No?oc=5",
+   "date": "2026-12-17T11:17:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -23722,66 +23732,6 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
-  },
-  {
-   "id": "0532773391c3",
-   "source": "Google News: biosimilar",
-   "title": "Formycon Says Fyb286 Expands Formycon Biosimilar Pipeline Targeting Niche Indication - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPejY0Z2xpNlE1VGotRlhQNjd1NWhRVXl0R0RaeGNram5hemxaRXhHS1hMNXFxMjVreDJZVldRbHFxUWlBbEh1R25jSDRpSjV0dm1YaVU0bzdSY3NnWTkyVGF4R2JZUS1acTFfdVVGUjRGM2lIc0NYMEFIQnZKdDZEcnRseWV3ZHRYUndwUkdFcWdSa3VvRzZjamJ2TjVvdGZCOHhRMDg3QnBfMmExbkE5LXdJallRcWY1UGxLVFFsQnFlRVdyZEREOFMyNXY2endiV0hicEtVVGF1YXo3RTJub1A2NVYtT3IzdkE?oc=5",
-   "date": "2026-10-21T04:39:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Formycon"
-   ]
-  },
-  {
-   "id": "8d99a5615626",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis' first ADC candidate wins FDA fast track status for urothelial cancer - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wcWU3V185bmxuVFlXWTBod2o0aW0xRjNwajBadGRXSXJ1SUE1MnUxSjl0dXMtV0t2MTZSRUc3ejZ3UkxyY1V1eUFRb29rcWNhbU1kVjhmdW50NUNTWnJHS3lOTU9zaXo0UVFtanZPVU9HQdIBckFVX3lxTE8wcWU3V185bmxuVFlXWTBod2o0aW0xRjNwajBadGRXSXJ1SUE1MnUxSjl0dXMtV0t2MTZSRUc3ejZ3UkxyY1V1eUFRb29rcWNhbU1kVjhmdW50NUNTWnJHS3lOTU9zaXo0UVFtanZPVU9HQQ?oc=5",
-   "date": "2026-10-21T02:24:59+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "fd00d015b794",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Breaks Into 9,000 French Pharmacies, Accelerating European Distribution Expansion - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fVjFpdVlxSHpqZ2xwYjNSZGlWOE80dlNWN1Z5SGhBX21vYmVzakRjVnE3U256V183Qkx3RV9CLXc4WU9WOGxWVmdzeXgwYVZqZjI5TUZoeTVPQ0JEWThDcWxKU2hZakNHT09iNHZDRTNFM2x5dXc?oc=5",
-   "date": "2026-10-21T01:35:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "1febbc444aea",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion taps French pharmacies to extend record run - Aju Press",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ockRvQzJ3cm5EWDBmSURGRXV2YXFIQ1NXRmtWclpTY1VWM2E3bDh2ODY4anZDYVE5Mm1mOC1KYnVfQ05TZjc1YW1vZS1pc2RJSTJSd1ZJb9IBV0FVX3lxTE9ockRvQzJ3cm5EWDBmSURGRXV2YXFIQ1NXRmtWclpTY1VWM2E3bDh2ODY4anZDYVE5Mm1mOC1KYnVfQ05TZjc1YW1vZS1pc2RJSTJSd1ZJbw?oc=5",
-   "date": "2026-10-21T00:46:06+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "253cfa448177",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis' first ADC candidate wins FDA fast track status for urothelial cancer - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lQTMzOHMyNXZ3SW1LU3BBZ2EwdkJaUTRwRUhfVmJmM0R3V2RnekJsQVltVW5YRzBmRE9OWmc3TmtJdGlPNWloQ29yZHgtbnpxQkFqUHY2NXdXQk8wdTdfTkwzcGZOM3FrSG1xZThn0gFyQVVfeXFMTzBxZTdXXzlubG5UWVdZMGh3ajRpbTFGM3BqMFp0ZFdJcnVJQTUydTFKOXR1cy1XS3YxNlJFRzd6NndSTHJjVXV5QVFvb2txY2FtTWRWOGZ1bnQ1Q1NackdLeU5NT3NpejRRUW1qdk9VT0dB?oc=5",
-   "date": "2026-10-21T00:15:59+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
   }
  ]
 }
