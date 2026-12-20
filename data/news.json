@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:07:33.530415+00:00",
+ "updated": "2026-12-20T17:17:38.959575+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -52,6 +52,16 @@
   }
  ],
  "items": [
+  {
+   "id": "dac8d4ca5ae4",
+   "source": "Google News: biosimilar",
+   "title": "Congress can give Maryland families the gift of lower prescr... - AFRO News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXBYeGs3ampqX0ZFZDdUc014c1k3N2ZfOXZ3YTk3ZDJqV1hyRVU4REVxM1JxeE1TRnc1YU5TUHpMcnlheENVLW5mZHdnU1pyZmNQeDdOTHdqTUdhc2JjRHlSUVVGb2FZOVMySTRXN2FOaVZrUXE2MWpkU050MElZLWRrZ0o3d2JTQmhRQVZjdzhzNVJ5ZC1BUXZCOHpjdTFmOVhGSXR4TzlVNXQwLUgzU2VkZTVzdw?oc=5",
+   "date": "2026-12-20T14:04:14+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "a114141f3984",
    "source": "Google News: biosimilar",
@@ -23420,200 +23430,6 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
-  },
-  {
-   "id": "5571b4a19677",
-   "source": "Endpoints News",
-   "title": "Samsung Bio union to contest court ruling blocking worker strikes",
-   "link": "https://endpoints.news/samsung-bio-union-to-contest-court-ruling-blocking-worker-strikes/",
-   "date": "2026-10-21T17:04:27+00:00",
-   "snippet": "Samsung Biologics may have won court approval to block upcoming worker strikes, but the company's labor union plans to appeal the decision and take further action. The labor group for the contract developer and manufacturer ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8affbf3de03f",
-   "source": "BioPharma Dive",
-   "title": "GSK, Ionis win US approval for first-of-its-kind hepatitis B drug",
-   "link": "https://www.biopharmadive.com/news/gsk-ionis-fda-approve-hibsago-chronic-hepatitis-b-bepirovirsen/833541/",
-   "date": "2026-10-21T16:03:00+00:00",
-   "snippet": "Hibsago is viewed as a potential “functional cure” for chronic infections and an important part of the British drugmaker’s goal of reaching £40 billion in annual revenue by 2031.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1f099afd3bdb",
-   "source": "Fierce Biotech",
-   "title": "Amid bepirovirsen triumph, GSK quietly scraps trial of next-gen hep B therapy",
-   "link": "https://www.fiercebiotech.com/biotech/amid-bepirovirsen-triumph-gsk-quietly-scraps-trial-next-gen-hep-b-therapy",
-   "date": "2026-10-21T15:43:20.553006+00:00",
-   "snippet": "GSK may have cemented its hepatitis B credentials with Tuesday’s landmark FDA nod for its “functional cure” bepirovirsen, but the pharma continues to rethink its strategy for next-gen candidates.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a5ccd5e8430a",
-   "source": "Fierce Biotech",
-   "title": "Roche builds blockbuster BTK case for fenebrutinib in multiple sclerosis as FDA decision approaches",
-   "link": "https://www.fiercebiotech.com/biotech/roche-builds-blockbuster-btk-case-multiple-sclerosis-fda-decision-approaches",
-   "date": "2026-10-21T15:43:20.553006+00:00",
-   "snippet": "Roche has dived into the data behind its filing for FDA approval of fenebrutinib in multiple sclerosis, unpacking the BTK inhibitor’s effect on chronic active lesions, disease control and brain volume.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3a2522f26d5f",
-   "source": "Fierce Biotech",
-   "title": "Astellas links up with AI Proteins in $400M computational d rugdiscovery deal",
-   "link": "https://www.fiercebiotech.com/biotech/astellas-links-ai-proteins-400m-computational-discovery-deal",
-   "date": "2026-10-21T15:43:20.553006+00:00",
-   "snippet": "Japan's Astellas Pharma has tapped Boston computational discovery company AI Proteins in a drug discovery deal potentially worth $400 million.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a3817b9e6943",
-   "source": "Fierce Pharma",
-   "title": "Alcon ponies up $550M for Neurotech, bagging approved cell therapy implant Encelto",
-   "link": "https://www.fiercepharma.com/pharma/alcon-ponies-550m-neurotech-encelto-and-gene-therapy-platform",
-   "date": "2026-10-21T15:43:20.553006+00:00",
-   "snippet": "Eye specialty pharma Alcon has bought out Neurotech Pharmaceuticals for $550 million, gaining access to the approved Encelto and Neurotech's proprietary cell-based gene therapy delivery platform.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a049b2e0b19e",
-   "source": "Fierce Pharma",
-   "title": "New US drug launches need price check to counter access impediments, ICER, West Health urge",
-   "link": "https://www.fiercepharma.com/pharma/new-us-drug-launches-need-price-check-counter-access-impediments-icer-west-health-urge",
-   "date": "2026-10-21T15:43:20.553006+00:00",
-   "snippet": "As policies from the last two presidential administrations put heightened focus on drug affordability in the United States, a new report suggests much work remains to be done when it comes to the launch prices of novel medicines.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0b0319b9567e",
-   "source": "Fierce Pharma",
-   "title": "CSL taps GSK’s Deborah Waterhouse as CEO in darkest hour",
-   "link": "https://www.fiercepharma.com/pharma/csl-taps-gsk-deborah-waterhouse-ceo-darkest-hour",
-   "date": "2026-10-21T15:43:20.553006+00:00",
-   "snippet": "Recruiting an industry veteran to steer the company through its darkest hour of growth pressures, CSL has hired GSK’s Deborah Waterhouse as its next CEO.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "2ea586c824ba",
-   "source": "BioPharma Dive",
-   "title": "Roivant, continuing ascent, claims another victory for rare disease drug",
-   "link": "https://www.biopharmadive.com/news/roivant-brepocitinib-uveitis-study-results/833569/",
-   "date": "2026-10-21T15:31:00+00:00",
-   "snippet": "Shortly after winning a clearance in the skin disease dermatomyositis, brepocitinib posted results suggesting it might also be a “best-in-disease” medicine for an inflammatory eye condition, one analyst said.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bc35a692fbfa",
-   "source": "Endpoints News",
-   "title": "5 takeaways from Endpoints' AI Day: agents, AI slop, biosecurity",
-   "link": "https://endpoints.news/5-takeaways-from-endpoints-ai-day-agents-ai-slop-biosecurity/",
-   "date": "2026-10-21T15:15:31+00:00",
-   "snippet": "In 2024, I started Endpoints News’ flagship AI event because I didn’t see anything like it. Biopharma conferences scratched the surface with a stray AI panel. Machine-learning events like NeurIPS didn't gather the whole drug ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e74135422255",
-   "source": "Endpoints News",
-   "title": "CSL hires ViiV CEO Deborah Waterhouse after three decades at GSK",
-   "link": "https://endpoints.news/csl-hires-viiv-ceo-deborah-waterhouse-after-three-decades-at-gsk/",
-   "date": "2026-10-21T15:11:08+00:00",
-   "snippet": "Deborah Waterhouse is moving on from a 30-year career at GSK, departing as CEO of the UK pharma's HIV specialist ViiV Healthcare. Waterhouse will take on the CEO post at CSL on",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bc44f69e36ca",
-   "source": "Endpoints News",
-   "title": "Alcon and OpenAI make acquisitions; Tezspire's latest Phase 3 win",
-   "link": "https://endpoints.news/alcon-and-openai-make-acquisitions-tezspires-latest-phase-3-win/",
-   "date": "2026-10-21T14:57:33+00:00",
-   "snippet": "Alcon acquires Neurotech: The Swiss eye specialist paid $550 million upfront to acquire Neurotech Pharmaceuticals and could make additional payments if certain milestones are met. Alcon gains hold of an FDA-approved ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c6ffb1183fa4",
-   "source": "Endpoints News",
-   "title": "Roivant's autoimmune drug succeeds in two pivotal trials, setting up 2027 filing",
-   "link": "https://endpoints.news/roivants-autoimmune-drug-succeeds-in-two-pivotal-trials-setting-up-2027-filing/",
-   "date": "2026-10-21T14:39:09+00:00",
-   "snippet": "Roivant Sciences on Wednesday checked off another milestone in its attempt to build a franchise drug in autoimmune diseases. The biotech said two trials for brepocitinib, which won its first approval earlier ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d139ce86b175",
-   "source": "BioPharma Dive",
-   "title": "Arcus kidney cancer data impresses analysts; TriGemX inks a SPAC deal",
-   "link": "https://www.biopharmadive.com/news/arcus-casdatifan-trigemx-lilly-metis-astrazeneca/833430/",
-   "date": "2026-10-21T14:23:00+00:00",
-   "snippet": "New follow-up results suggest Arcus’ drug might be superior to a marketed Merck medicine. Elsewhere, Eli Lilly and AstraZeneca forged new partnerships.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6bdad355729c",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis Signs Exclusive Brazilian Supply Deal - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xUlJpWjJ5X20xZ0dremdxUkw0dmZHaEZTbl81OHJlUXB0MG5QazRnSk5nQkVnVjZBWFVkQ1hhT2tEVmZDY2t6OGx2NWFZRWlLSFNyblAxX242X3pLcHd2NnNSWWJHb3h4el9oMVZFU3E2WHdV?oc=5",
-   "date": "2026-10-21T14:14:46+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "08a1d5340b68",
-   "source": "Fierce Biotech",
-   "title": "‘We’re getting back to stability’: CBER Director Karim Mikhail shares his strategy with Fierce",
-   "link": "https://www.fiercebiotech.com/biotech/cber-director-karim-mikhail-tells-fierce-he-feels-people-deserve-leader-whos-present",
-   "date": "2026-10-21T12:50:08.778845+00:00",
-   "snippet": "The FDA's Center for Biologics Evaluation and Research (CBER) is recovering from the most turbulent period in its recent history. The captain tasked with steadying the ship is Karim Mikhail, who was appointed as the center's director on a permanent basis last month.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "25d7f62c91f3",
-   "source": "Fierce Pharma",
-   "title": "GSK brings promise of 'functional cure' to hepatitis B finish line with FDA nod for Hibsago",
-   "link": "https://www.fiercepharma.com/pharma/gsk-brings-promise-functional-cure-hepatitis-b-finish-line-fda-nod-hibsago",
-   "date": "2026-10-21T12:50:08.778845+00:00",
-   "snippet": "With the FDA’s green light in hepatitis B, GSK and its Ionis-licensed medicine bepirovirsen have racked up several notable distinctions, bringing the antisense oligonucleotide class to bear against the virus for the first time alongside the promise of functional cure-standard ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "32bceeca662b",
-   "source": "Google News: biosimilar",
-   "title": "Adalimumab, Infliximab and Etanercept Biosimilars Market - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQno3eF9aa1c2NWM2a1hPUldzVkhPTHFtczI2RUFLTmh1UjNQZ2hLSW9JemJtTGl4dUVTYzBKblpucUFIbjNsT19GU1JjcmpVR3JUQkFyTGdVQ2VjODRRMFlyT0JMNlUzX3lKYW9XbDJ2Nm41YVJRbjNpeF9BSHpUWEN3S1lyckZjYUh1RnRXRFNXdk0zdUE?oc=5",
-   "date": "2026-10-21T12:44:05+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5cea1ff4d71a",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Expands European Business Through Broader Distribution Networks and Product Diversification - Korea IT Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94NW96ZkdEZFhHbno4SEN6Q2hWcUlaNWVFdU9MMTNMZWt0cVg3Tnp5NUJPUHRlb3VxdEpDcVZoMXJVZ0dfWnJjU1k5S2t5c2ZIREJBbTlRQlBvdURBTjF4Y2dFMVpTSVM4Mnc2Y1V3b28?oc=5",
-   "date": "2026-10-21T12:39:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
   }
  ]
 }
