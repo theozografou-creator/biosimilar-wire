@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:32:52.910526+00:00",
+ "updated": "2026-12-21T05:32:34.706982+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -52,6 +52,36 @@
   }
  ],
  "items": [
+  {
+   "id": "0143f3ba535b",
+   "source": "Google News: biosimilar",
+   "title": "Dr Reddy's Labs shares in focus after US FDA issues CRL for biosimilar; Why Nomura sees delay, not derailm - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdERRYXdSbjlLeEhVOTZBRUxSXzdFZml2dWF0ZkFHeTQ2REFBenZuWHBpcDRpWEdndUEyX3dFN0E4Q3EyLVBfQ0R3Z0V0VDBjWVhnSjA2YktFRzdKbXJ4SVlJU1hvSjlQZ1RWalBoUFU2dmtueVBzaWhpNnNHV1pmLXR2X3FwdFZYQ0RyWnN4SHZnSVhiSHdDTkp3aGNLcG5YTmFaQjY5ZnFPM3BQeHFOcHJXUThFZl9LRHJLMEk5Y1lOVmdyTEpzclpGNXhQLXNJeWkxXzF0OGJwcTNZQXZSeUZPVmVzQTRZWllKcUo2aHdxS1h6bUltS2dDU3ltY3RqODd5X2NieUxwTUlo0gGSAkFVX3lxTE5Eck1GNHZEUGpxODF4Z1hhLWN0X3VIZU1XenYwMmplNTB3OEVrMEwxeDc0WF8tV0dpLTlyXzNrWW55NFVlWEFRNVpGQllYRnloWGZrN1RUOVc0d01ZSzV2TjNCMGoxeFZZUHBPZllpaE5wWVFpdXh6eUl2LVVLNUZ3YVNOODAwY1k5VUpVRFRWYi1QaGwtX3h4NUtmNi1aZ0hhOXN3S0czMVV2QmZYc1dLVzUtV1A3bi1aRV9PbElGRF9XRllFZ2FHU2gxaXVFaVhvMEN5eGFzNHdSN09xYnN6aGRpUDF4NWowdHBFeS10NnJxSEQ1aWM4Ni1sQjdLR2FIM0xWOVFuWWxhdldCQjQ1cXc?oc=5",
+   "date": "2026-12-21T03:55:54+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "4a017f5deb24",
+   "source": "Endpoints News",
+   "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
+   "link": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
+   "date": "2026-12-21T03:12:44+00:00",
+   "snippet": "One of the main contenders to lead China's biotech industry onto the global stage is acquiring a small drug discovery startup in its home country. Innovent Biologics is spending about 1.5 billion yuan, or roughly ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "59f90a43a18f",
+   "source": "Google News: biosimilar",
+   "title": "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar - ETPharma",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa2pkRDBhSlNDWEUxYjE5V2NaUnhpSkZ0WXlZX1lVNmlabUppVjN0UmpCcVFiM0loRkdFcU1ZcDNsd1doS2E1c2tuUWkybml5WU16SnRueHl5ZEFFWkU3b0lBbE54Z1l2ckRSc2FFTWJxZ1hWWE1vcWNGQjhwNGE2aGdvdmFvM2dBdlZEX24wc3U3dVlVcVM2NUFmcTV3Q1ZqMzFaMUpnVmFINWlzemQtVTU0ZDhMMEFRSXFFaWp2NFVLcmh0V1lnOWw1WFlBMDRIeXk1ZlRGcjVLNUZvZ0FnZNIB5gFBVV95cUxONmE2YnVDRzBHcW5fakdqS3llTHJoUUVTZHJUQWN0ekxSbnNGZlRZenh5LW9UalNUamRHQ09jMDV2LXlpOXRpZFlLaXpaV2ZvUm5ReVVEb3JnNWc0WFlSVWlmNUFhaTRUWVRvMXprTzZpOGtjdEhCLWY4WGxuMlpsM1pBal9WVTBCUXNOWFdnNTFvYzRpN0JWSGRpelpCVnBRQnBpLVp2VXFiYy1ldlVhZ3Y1eE1VYUVKUVNWRDMyRFpXcHJ5TF9nWXhxVXFFZ3R2ZXJtMWtvamExbGdOZjNuMHpNQmdhUQ?oc=5",
+   "date": "2026-12-20T22:44:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "dac8d4ca5ae4",
    "source": "Google News: biosimilar",
@@ -23312,48 +23342,6 @@
    "link": "https://www.fiercepharma.com/marketing/otsuka-hit-11-marketing-code-breaches-after-event-organizer-blunder",
    "date": "2026-10-22T06:50:02.120053+00:00",
    "snippet": "The PMCPA has ruled that Otsuka Europe’s involvement with a sponsored symposium webpage breached 11 clauses of the U.K. marketing code. While the PMCPA found fault with many aspects of the webpage, the watchdog opted against hitting Otsuka with its toughest punishment.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9840a8d62beb",
-   "source": "Google News: biosimilar",
-   "title": "TEVA: Pipeline Momentum And Margin Gains Support A Stronger Fair Value - Simply Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOcnEtUFlZeXpONVpJMGF4THB0QXB1eVB5TW1naGZVaHlSTnE3TlVlUEpieXZZYjJrTlhJaEduWFIya0xud3R3amFyYTd1Ymx3ZHMyM1F3TWM1alhyY0puTzItRXplUkRNZkluQlJyOVE4ZVI2ZDBRT0hFQl8wbVdPTkpreFBUdlZuY1RoRXVLV00zY1lzR2JZLTBKdnozYjAzZUZxT20wV2tmVnJkcU83N1ZJeG1vTlhCLXpOZVFBcFZkNy1GV3RVS0hSV1pMLVU1d0ZNOVp0SjFSUmlSZk9yV2F4ckppZmVrREViT3dGRXVFQ2pYdUVEbHZhU3BJQkl0dGxTQXZWLXhZUGxJT1dZZXd1Z1VNOEJ3U2IzZW8xNXJpVnI1Z3JrRkp5Mi1scFlOd0NtS0dkUnB2Tk9CNFNSSmkzV21YSW9JODRjOTBsVHJfa281a29LMW0zeElEeVZwRkozQmhZSVA0NFRYTFZRYkxGdjY5Mnc1VzJhSmRzNU9faGlKSDFES3Fldw?oc=5",
-   "date": "2026-10-22T04:34:26+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Teva"
-   ]
-  },
-  {
-   "id": "7c006ee56117",
-   "source": "Fierce Pharma",
-   "title": "Direct-to-patient pharma programs transform drug access: survey",
-   "link": "https://www.fiercepharma.com/marketing/direct-patient-pharma-programs-transform-drug-access-survey",
-   "date": "2026-10-22T00:51:39.163091+00:00",
-   "snippet": "Many direct-to-patient programs have significantly affected access to medicines, a survey of U.S. life sciences leaders found.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "615c32f1f7cc",
-   "source": "Endpoints News",
-   "title": "Rezera files for IPO to back NLRP3 work in peripheral artery disease",
-   "link": "https://endpoints.news/rezera-files-for-ipo-to-back-nlrp3-work-in-peripheral-artery-disease/",
-   "date": "2026-10-21T23:45:38+00:00",
-   "snippet": "Rezera, the biotech that rebranded from NodThera earlier this year, has entered the queue for an initial public offering to bolster its decade-long NLRP3 efforts. The biotech submitted its pitch Wednesday ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3956629a47c5",
-   "source": "Endpoints News",
-   "title": "China biotech RiboX reveals first data of circular RNA therapies in people",
-   "link": "https://endpoints.news/china-biotech-ribox-reveals-first-data-of-circular-rna-therapies-in-people/",
-   "date": "2026-10-21T23:19:30+00:00",
-   "snippet": "Biotech investors and pharma companies have poured billions into three Boston-region startups competing to develop a next-generation version of mRNA technology that could make for more durable and potent therapies. But now a relatively",
    "biosimilar": false,
    "watch": []
   }
