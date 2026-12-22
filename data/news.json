@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:42:49.871798+00:00",
+ "updated": "2026-12-22T23:01:18.480904+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,76 @@
  ],
  "items": [
   {
+   "id": "6c9dde6f4dd6",
+   "source": "Google News: biosimilar",
+   "title": "Low Hanging Fruit: Biosimilars, PBM Spread Pricing, Pharmacy Legislation Is Bipartisan Win - Pink Sheet",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNemFQWm52WmxyT3E5YmhRbFBVYjNsYmh3NV8yZjNVbF9tRDRndkd0VUowYlYxVHJqV3ZOSVJUTmx3Yzh3TGZ4M3ZDajBxQ1Z5NWw5cG0zRXRTREFnQ21SYWRIbFJMcXI5YnJGU2hwQVFEOHFlR3U2NWx5MlhzTlBkLTdZSW12ZzZYU0p0bVB4WWFVUnlrMnlCODVQSThQc2JvcUtzVXlQbDhQT3dZcmh1ajE2OWREQlFHNndaVXhWX2ZUdmRhLTdLcDhVMWtMMmFGT25VQkdYYkI3MHFhZTRkNG1TOU1lOHFNVEFnOVVveDRscVYtMjRncUJVTDBvbERQSFBaeC05U3ExSVdfRTc2LTJIRTN4dERvYXdXQmFB?oc=5",
+   "date": "2026-12-22T22:30:37+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "28349d6cda15",
+   "source": "BioPharma Dive",
+   "title": "AstraZeneca axes bispecific cancer drug in research setback",
+   "link": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+   "date": "2026-12-22T21:16:00+00:00",
+   "snippet": "The British drugmaker’s decision to shelve volrustomig — one projected as a future blockbuster — amplifies pressure on the company’s other investments in next-generation cancer therapies, analysts said.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "2a73a764d7e4",
+   "source": "Endpoints News",
+   "title": "NIH testing addiction med naltrexone as a long Covid remedy",
+   "link": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+   "date": "2026-12-22T18:47:11+00:00",
+   "snippet": "The NIH has launched a trial of the addiction treatment naltrexone in children and young adults with long Covid, part of a larger effort to find therapies for the mysterious and debilitating post-infection condition. The ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "4e3735f90270",
+   "source": "BioPharma Dive",
+   "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+   "link": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+   "date": "2026-12-22T17:20:00+00:00",
+   "snippet": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "6816d3032fd8",
+   "source": "Endpoints News",
+   "title": "FDA acting chief of staff to resign next month",
+   "link": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+   "date": "2026-12-22T17:19:32+00:00",
+   "snippet": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since May, returned to the agency as deputy ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "05dfc584585d",
+   "source": "BioPharma Dive",
+   "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+   "link": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+   "date": "2026-12-22T17:06:00+00:00",
+   "snippet": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class.",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "8600368f0eda",
+   "source": "Endpoints News",
+   "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+   "link": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+   "date": "2026-12-22T16:49:14+00:00",
+   "snippet": "Plus news about K2, AstraZeneca, XtalPi, ReviR, Sana and Regeneron. BioAge scores win in mid-stage trial: BioAge Labs’ oral NLRP3 inhibitor drug called BGE-102 met its primary endpoint in a Phase 2 study called QUELL-CV ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
    "id": "eae36524c6a6",
    "source": "Endpoints News",
    "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
@@ -100,6 +170,16 @@
    "date": "2026-12-22T14:56:51+00:00",
    "snippet": "Never would I have thought I’d spend much of 2026 writing about “AI doctors.” But here we are, and it’s been one of the most exciting stretches I’ve had in over a decade on the ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "dddf3af7c129",
+   "source": "Google News: biosimilar",
+   "title": "Congress Advances Biosimilar Interchangeability and Development Bills - BioPharm International",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEQwd1RyZEZTU2tCdUJhQ2puT1RPeGR5NVFhSEthR0YtbXF3ZTNNZUFid21sWXhkYkhJWWRuYUdoWTV3cFMyd0ZuakFZNlJycG1DZHliRm94MkxiOUxBcThWckE0NC04VzBaSjdKTkpsR0EtNnZQcmJWSzBwc1p0QW1wd1FBQ0dwQWN1V1Z6UlFZZ1ZqSm1nenBjVDl2c0N5RGxDOG5sOUdoQQ?oc=5",
+   "date": "2026-12-22T14:37:53+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -320,6 +400,16 @@
    "title": "Northway Biotech to Manufacture Xbrane Biopharma's Lucentis Biosimilar Drug Substance - Drug Store News",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHpMMWxqdVVjRlBUVHhjeW5PYUwySkU3ZjZobUxZeHl5Qm9CaHcwczFlRFUtZzBSOEZxdUFmQ01OT3R5VE5WRlJBa2lmWl9pa1lQTzlFVnhXRHp0WXJld2ZKQ1A3NTJWUmkzUzItUno5Ykliak0tSGdtVGt3WkdnMWJSM3RCVHZtSjNkbnh2UEJzQjRSWWszdzFLS3ZzZzZvd0NaeHgwTEFwR1k?oc=5",
    "date": "2026-12-21T16:31:22+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "a16c84e425e1",
+   "source": "Google News: biosimilar",
+   "title": "Amgen Accuses Boan’s Denosumab Biosimilars Of Infringement - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU3JWbzZ1ZkFmTXlwYW42OFh2aV9UckpDeWh4cE1jSlE2X1ZmRGZqbkNLMmxLRVo5WFB4aGVVN0x6dVFHc21adTNYNkVwVkJkamtRdWxNb1kyd0oyaFhHYXBITGxCOUY2R2dXOURoYXN0R3ZQeEZrTjhkNGRBUmJSQnNELXZ3bFVVMmxEbWo4dzNTVjZVVlhYYnE0T3UyTEZzbmtBMkRzZ2NUTmdXVmVTTk9jemtacGdMY2dmeHZzV1ZaOVc4VTAwX2YtR1VsTk9KMmFFSUVGZGFoXzV5cVE?oc=5",
+   "date": "2026-12-21T16:23:57+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -1424,6 +1514,16 @@
    "date": "2026-12-16T12:00:37+00:00",
    "snippet": "AI bio startup Polyphron has closed an $81.5 million Series A round, CEO Matthew Osman exclusively told Endpoints News. The New York-based startup, founded in late 2025, has now raised just over $100 million. It ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b6812fb90379",
+   "source": "Google News: biosimilar",
+   "title": "Blau signs Turkish supply deal for pembrolizumab biosimilar - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDYxVUNaanpxcW83WHFOdVpJdXA2bmpCQ2pkQy1EUUJSb1M0QlhibjNqMFJDTWQyRU5sc2pTRkVBZ3lidHAtS2VLMzZuUVkyN2VuVmxBUC1GWUpXYmowZkJvejhON2JGRHNLMTVUOV9TZVBtVU5BWEJGSmRVZy1saXlZVTkzTU1DdDh3VkpaM0E1aDRpenc?oc=5",
+   "date": "2026-12-16T10:37:18+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -22777,86 +22877,6 @@
    "date": "2026-10-23T23:15:09+00:00",
    "snippet": "A 2-year-old European biotech with two clinical-stage assets from China is the latest to attempt an initial public offering in the US. Basel-based Windward Bio submitted its cards for a Nasdaq ...",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4fae593d5de3",
-   "source": "Google News: biosimilar",
-   "title": "AEON Biopharma Outlines ABP-450 Biosimilar Plan, Targets Q4 2026 IND - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU215QjYtWElocF94QmRvV1V6R3hQeHVIS0hLdVYyRUdoTm5rQWplejV2VUF0OWgyYWJ0c0oya1ZreC1OTmI3TWNvcDVnMGs1NGJaLThJUkVHeEFEaTBfOFg0YnJJN0dXNmFxMkU1ejNXU1JTY3pvUzdYTjVPUDEtNVFlMEh1LUxzVG9ncHR0cmg5Mk41TGdIbnpuSkozVUlqd1lPQmVUQVA1dkNFQlN5VjRta1BtaEVnWmVXaFR2SlNsV0JOUzRvMw?oc=5",
-   "date": "2026-10-23T20:23:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5af9020ef01c",
-   "source": "Big Molecule Watch",
-   "title": "European Commission Makes Sanofi’s Antitrust Commitments Binding",
-   "link": "https://www.bigmoleculewatch.com/2026/10/23/european-commission-makes-sanofis-antitrust-commitments-binding/",
-   "date": "2026-10-23T20:00:53+00:00",
-   "snippet": "On October 13, 2026, the European Union’s (EU) European Commission made Sanofi’s commitments not to disparage a competing flu vaccine legally binding. The Commission found that Sanofi’s enhanced flu vaccine in the EU, Efluelda, competes with the EU’s only other enhanced flu ...",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "88042422ef54",
-   "source": "Fierce Biotech",
-   "title": "Roche puts numbers behind phase 3 kidney disease win amid blockbuster ambitions",
-   "link": "https://www.fiercebiotech.com/biotech/roches-igan-kidney-disease-drug-sefaxersen-snags-ph3-win",
-   "date": "2026-10-23T18:46:36.156707+00:00",
-   "snippet": "Roche's Genentech has put numbers behind its phase 3 success in IgA nephropathy (IgAN), reporting that antisense oligonucleotide sefaxersen reduced a key marker of kidney damage by 43.1% compared with placebo.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6785b4966084",
-   "source": "Fierce Biotech",
-   "title": "EQT buys molecular diagnostics specialist Qiagen in a €10.8B deal",
-   "link": "https://www.fiercebiotech.com/medtech/eqt-buys-molecular-diagnostics-specialist-qiagen-eur108b-deal",
-   "date": "2026-10-23T18:46:36.156707+00:00",
-   "snippet": "EQT is buying up Netherlands-based Qiagen in a deal worth €10.8 billion ($12.1 billion) in enterprise value that includes $1.1 billion in net debt.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c14e8ed0e76a",
-   "source": "Endpoints News",
-   "title": "Q&A: Bristol Myers' Lynelle Hoch on autoimmune CAR-T safety challenges",
-   "link": "https://endpoints.news/qa-bristol-myers-lynelle-hoch-on-autoimmune-car-t-safety-challenges/",
-   "date": "2026-10-23T18:36:40+00:00",
-   "snippet": "Bristol Myers Squibb is facing one problem after another with its autoimmune CAR-T therapy program. The company says it has figured out the cause of the safety signal in a lupus trial ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3cc5d2701875",
-   "source": "Google News: biosimilar",
-   "title": "Dario Trapani: Elisabeth de Vries on the Limited Uptake of Biosimilars and Generics in LMICs - Oncodaily",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oejZKdk9nZzBDQ25hZUF6VlJoeHByWmZjYU5RRXJ0ZlpXcWFmekdwM1ctdUphb3BVOGR6WWd0NjgzS2VUMWxQOFpYSURsblhqVTZOWU1TOGJQNndnckE?oc=5",
-   "date": "2026-10-23T17:57:53+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "fff6f3752ddd",
-   "source": "Google News: biosimilar",
-   "title": "EmblemHealth Argues Insurers Must Fill Biosimilar Antitrust Gap - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMG1ITEkyeVI3em9aSl9BTlpHSE1JLUtQSzJsSnR1cHVKWXZyd3ZtT2RsRHdkQ1ltRUxCSDV4d2dMNUMzdUw4OWJTU0piUkw0bWJJd0owZ09kbFpPWDJaSjZmWm9HOUU4TnlKZWZtd1BQemR0QzBOWEtUbzFRQ3dfS05iMEthMUdDcFM5a2FrT2N6bF80clMxcjgwQ3lLa2pSLUtYQk5qUnNDcWdNazZYY3hfS0J0OEdXTEE?oc=5",
-   "date": "2026-10-23T17:38:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "721e2023c7eb",
-   "source": "Google News: biosimilar",
-   "title": "EmblemHealth Argues Insurers Must Fill Biosimilar Antitrust Gap - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONk41RFZhZE1uUE1qUnA3TmFOeWRqRUJfLV9fN2pwUC1OYjVSbW52ZlRlWFprdEh1ZEtQY0Vnd2NQSDRPMDFOTWx6TWp3d3lSZ01WSkZ2OVktaXFEUGYyaGRpQ1RYOWhlWHNDRVh5ZTdTSUJfMnYzSnhnSjh1UmVzeTBmRENtYzZxREhoaVZEYzlPb3ZBYlVwa3VHOWN5S2FtQmtHcTJhWQ?oc=5",
-   "date": "2026-10-23T17:38:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
