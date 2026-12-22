@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:36:45.519109+00:00",
+ "updated": "2026-12-22T06:40:20.978187+00:00",
  "ai": false,
  "feeds": [
   {
@@ -36,19 +36,19 @@
    "name": "GaBI Online",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Center for Biosimilars",
-   "ok": true,
-   "count": 5,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Google News: biosimilar",
-   "ok": true,
-   "count": 60,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "items": [
@@ -23028,62 +23028,6 @@
    "snippet": "Despite the sweeping scope of the ban covering various types of drug molecules, biopharma business development teams can breathe a measured sigh of relief.",
    "biosimilar": false,
    "watch": []
-  },
-  {
-   "id": "e73b6313ddaa",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis Releases Fourth Quarter 2026 Biosimilar Market Report Highlighting Importance of Supply Continuity - BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS19pN0J0SzBQTlAxRHcxQV9Dc0VQaGpxM3hnNkFzSlVyZS0wT3BSTmFWLTVkZlZxZlJGcE9KblBXeWNzS3VkeVlqbVNqOTZsdlo1VUFsX05vdGxETnVsWVFqMlNEQkNETnpIaEZkNkprNDI1M2w1N1dvbVl6QU81Z1JxQl9fSGdJa29pTFEyLXh6N2NabXVkRXlMM0pBVHN6akJvMUQzWlhPSzJQT3l6bHkwVlVQeXFhTllMeW91TkR6b0xGM3JDNzhoSjg0V2xnQ0Z2T3VReWszMkhGdzdCNTRLOFlqNEpkWVE?oc=5",
-   "date": "2026-10-23T02:38:58+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "f066877f677a",
-   "source": "Endpoints News",
-   "title": "Gilead strikes $1.3B upfront China deal for oral IL-23 drug",
-   "link": "https://endpoints.news/gilead-strikes-1-3b-upfront-china-deal-for-oral-il-23-drug/",
-   "date": "2026-10-23T02:02:41+00:00",
-   "snippet": "Gilead is going to Shanghai for its latest expansion in the hot inflammation market, dishing out $1.28 billion upfront to PepStar Therapeutics for a Phase 1 asset. The California biopharma is gaining hold of an ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "455a38478dae",
-   "source": "BioPharma Dive",
-   "title": "Protein degrader specialist Lycia prices $318M IPO",
-   "link": "https://www.biopharmadive.com/news/lycia-therapeutics-targeted-protein-degraders-ipo-pricing/833624/",
-   "date": "2026-10-23T01:37:00+00:00",
-   "snippet": "Funds from the upsized offering will support a trio of protein-degrading medicines in development for allergic conditions as well as the autoimmune disorder Graves’ disease.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "79a650693787",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion's 'Omlyclo' Targets Japan's Pollen Allergy Market; Brokerages Raise Price Targets in Succession - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBueElqSk1GaDhWaW50OUxmN0I0dGZidGdQS3JNaEtPSFlXVGZxSjREbFJTeVNKcDM5NmJ1Yllfb0psMEVneHdLYkZfaWZSSkxSNXphc3BhUUp4akg1MVRqUmR2bnpiSWpUc0RYVm5aVWlRTEVIOHc?oc=5",
-   "date": "2026-10-23T00:05:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "26f357a6dc30",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion targets Japan’s allergy market with Omlyclo; price target of 260,000 won - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyMGZoNERFOEdPRWJFQlJWcTY0dzZxaEwtaTZCS1BaME9xT3REZEFjZ2dsaDhrdEJHT245V2M3MllKdmJJYVNmY3hDajB5Ynhyako2TGJ2ZmU?oc=5",
-   "date": "2026-10-22T23:44:49+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
   }
  ]
 }
