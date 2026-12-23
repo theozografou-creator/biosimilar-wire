@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:01:18.480904+00:00",
+ "updated": "2026-12-23T05:56:44.110591+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,21 +34,21 @@
   },
   {
    "name": "GaBI Online",
-   "ok": true,
-   "count": 7,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Center for Biosimilars",
-   "ok": true,
-   "count": 6,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Google News: biosimilar",
-   "ok": true,
-   "count": 60,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "items": [
@@ -22846,36 +22846,6 @@
    "link": "https://www.fiercebiotech.com/biotech/esmo-eli-lilly-touts-79-adc-response-rate-competitive-ovarian-cancer-space",
    "date": "2026-10-24T06:46:28.240475+00:00",
    "snippet": "Eli Lilly has shared phase 1 data on an antibody-drug conjugate in platinum-sensitive ovarian cancer, shedding light on the company’s chances of competing for a market targeted by rivals including AbbVie and Genmab.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "42d9cf176243",
-   "source": "Fierce Biotech",
-   "title": "ESMO: GSK cancer R&D chief says mo-rez data ‘reinforces our belief’ in ADC as phase 3 push ramps up",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-gsk-cancer-chief-says-latest-data-mo-rez-reinforces-our-belief-adc",
-   "date": "2026-10-24T00:56:17.192783+00:00",
-   "snippet": "GSK’s cancer R&D chief has suggested the latest slice of early-stage data on its B7-H4-directed antibody-drug conjugate (ADC) has “reinforce[d] our belief in the asset,” as the therapy races through a clutch of phase 3 studies.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a4bb26a41b3a",
-   "source": "Google News: biosimilar",
-   "title": "Beyond chemotherapy: 2 pharma stocks betting on the next wave of cancer treatment - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTkhRbklLV2MzcnBtWWptdXNYM3lfb1VHWDdrOFdFcnVvRG5QRHBlUzlWT2pLZHNfcU13bnhqYi1JSmpYT1FhVTdSUkNqbEFOdFRUa2UwbjVsODBSeG1zWV9RRkVLVmVvTzV4NHQ1QlBTTFlMREUwNWlNVExlZjM3LWxsck5KT2dnZGdZUTRqSHJ4bktmTjBNZzc5NG1OQkJrVE9tUXkzQVlXbjJBOVIxN3NqUlVCR2U1X2w4Y3pVbzRTYzJDZFA3QVlSVkdzVmJ6X2lEV3N6Z2RQeE0y0gHjAUFVX3lxTE5jUUJobmlvRmtWY2w0QkMxdG9nSmxSbm1ySk9vN0xDZ1VmR1hmaThxcnNCMHFzNXhZTzFwV0lnVV9yUGFYSWZMQmhTNnlOeUJfNVhaRWQtaDlPMW1kSkN1VFk3VnRwYlB4MFRqXzVkRks1eVFDdk9qOGhvQUFIMjNoY1Y1aXl0dVg3OG1FeDVtNWplMHZwRlNQTXNHUThOY0N0aXp1S1d1VUJBVmh4aS1ZNzJyOG11YzlHX0hYMW5QczE0dzROQTRDYkY3QWRVS0trcmxYTU1mYnY2b3laUWxjOXVF?oc=5",
-   "date": "2026-10-23T23:41:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0a8c28d2d951",
-   "source": "Endpoints News",
-   "title": "Windward Bio files for Nasdaq IPO to fund China-derived assets and in-house R&D",
-   "link": "https://endpoints.news/windward-bio-files-for-nasdaq-ipo-to-fund-china-derived-assets-and-in-house-rd/",
-   "date": "2026-10-23T23:15:09+00:00",
-   "snippet": "A 2-year-old European biotech with two clinical-stage assets from China is the latest to attempt an initial public offering in the US. Basel-based Windward Bio submitted its cards for a Nasdaq ...",
    "biosimilar": false,
    "watch": []
   }
