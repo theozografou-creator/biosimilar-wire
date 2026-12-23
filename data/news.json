@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:56:44.110591+00:00",
+ "updated": "2026-12-23T13:42:23.443389+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,16 @@
   }
  ],
  "items": [
+  {
+   "id": "54867ff00939",
+   "source": "BioPharma Dive",
+   "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+   "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+   "date": "2026-12-23T12:42:00+00:00",
+   "snippet": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and an Incyte reported mixed outcomes in two skin disease trials.",
+   "biosimilar": false,
+   "watch": []
+  },
   {
    "id": "6c9dde6f4dd6",
    "source": "Google News: biosimilar",
@@ -22784,68 +22794,6 @@
    "link": "https://endpoints.news/esmo26-amgens-imdelltra-regimen-more-than-halves-risk-of-death-in-phase-3-lung-cancer-trial/",
    "date": "2026-10-24T14:30:56+00:00",
    "snippet": "MADRID — Amgen’s Imdelltra combined with AstraZeneca’s Imfinzi slashed the chances of dying by 58% versus Imfinzi alone in the first-line maintenance setting in certain small cell lung cancer patients, breezing past the benchmark set by ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1f05b00cec93",
-   "source": "Google News: biosimilar",
-   "title": "Cetuximab fails India’s cost-effectiveness test unless biosimilar price halves - Bioengineer.org",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSV84bm10RTFQQk9YS2RZa0JoZ3lXWnpmRFdmWjBHbEFCRGc5Q2pCVWtFWHpKS2lDQTZEcHNYdFdKMy1SaVQyR3lWNlpXRVdyZXJnY2RBWnU2djl6OFhEUHRQWEstOGFwbG5hMG1RNWlveUdTbVZSbWlBSm5JUHVTQkM1MXpNU2c3VXRaa1J2eHV0NlVfZUwwUEdDM3JXckFSRTZlSg?oc=5",
-   "date": "2026-10-24T13:09:02+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "05324c9903ea",
-   "source": "Fierce Biotech",
-   "title": "‘It is what it is’: Merck exec unruffled by ‘unfortunate’ leak of ESMO cancer vaccine data",
-   "link": "https://www.fiercebiotech.com/biotech/it-what-it-merck-exec-sanguine-esmo-leak-significant-cancer-vaccine-data",
-   "date": "2026-10-24T12:45:27.280853+00:00",
-   "snippet": "Merck & Co. and Moderna always knew they would be making headlines in Madrid this week—just not in the way it happened.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "631bd04a82f9",
-   "source": "Fierce Pharma",
-   "title": "Bayer's Nubeqa scores phase 3 win in high-risk prostate cancer",
-   "link": "https://www.fiercepharma.com/pharma/bayers-nubeqa-lands-phase-3-win-very-high-risk-prostate-cancer",
-   "date": "2026-10-24T12:45:27.280853+00:00",
-   "snippet": "Nubeqa, when added to standard-of-care treatment, significantly improved metastasis-free survival in patients with very high-risk localized prostate cancer.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "32ad8b2491cb",
-   "source": "Endpoints News",
-   "title": "Cancer vaccine data from #ESMO26; Treasury proposal could curb China investment; and more",
-   "link": "https://endpoints.news/cancer-vaccine-data-from-esmo26-treasury-proposal-could-curb-china-investment-and-more/",
-   "date": "2026-10-24T10:00:25+00:00",
-   "snippet": "Hello from Madrid, and welcome back to Endpoints Weekly! I’m at #ESMO26 with my colleagues Ayisha Sharma and Reynald Castaneda. The most anticipated readout from this year’s conference was Merck and Moderna’s Phase 3 study ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "17573cbee908",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Secures Entry for Stelara Biosimilar Yesintek in Nine More Global Markets via Janssen Licence - eHealth Magazine",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGN4dEpMUlVaNE4zN1pHX3VackpGN1NZM01IbEkwYzNyd2dfWjVRSU9iOEsxSlpyR0Q0NE42cVF4R0RacXZnMGoxMzdjY3EzV2JhY0xxZ25yX1dyelRwVzA3bUMwRnB6U3RlV1VVUUlYblNXMlJ6S1JVaTVlR3ktWldqOGZEb2dwUnBtUVd2U196ZkctdlUzMExVN0Y3SUNfYnVqQWdpaw?oc=5",
-   "date": "2026-10-24T07:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "201557fb2971",
-   "source": "Fierce Biotech",
-   "title": "ESMO: Lilly touts 79% ADC response rate in competitive ovarian cancer space",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-eli-lilly-touts-79-adc-response-rate-competitive-ovarian-cancer-space",
-   "date": "2026-10-24T06:46:28.240475+00:00",
-   "snippet": "Eli Lilly has shared phase 1 data on an antibody-drug conjugate in platinum-sensitive ovarian cancer, shedding light on the company’s chances of competing for a market targeted by rivals including AbbVie and Genmab.",
    "biosimilar": false,
    "watch": []
   }
