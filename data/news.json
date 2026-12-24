@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:39:00.822541+00:00",
+ "updated": "2026-12-24T01:26:12.776388+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
@@ -52,6 +52,26 @@
   }
  ],
  "items": [
+  {
+   "id": "aad50ceb1520",
+   "source": "Google News: biosimilar",
+   "title": "Alteogen files international patent for high-dose Eylea biosimilar formulation - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzI3bWVjVy1DbXNuaG1SSlcxMkMxSVNpUGR1Um1VSDlPNWRHbzBJWDR6Tk5wSm8xRjVpeGw2UkpiOEF2aTg0WFpPbXMxd1JLcEJHRzJXYUVWMF9QY3BDZDA1dkthTTFnQml4TjFreThZNE1IQjBuWkdEWHNYRThHTA?oc=5",
+   "date": "2026-12-23T23:33:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "72b77e78a9ec",
+   "source": "Google News: biosimilar",
+   "title": "Amgen shares jump 6% as settlement clears path for OPDIVO biosimilar - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVBweFgxQlFOMnRaUElnVmZtYTNha0RSVXlnRWZfam5mZTJ0YW10Mnh5UjRWWm56dkxXWC10QkdiYnhDYUN5S1ZwWjZNZ3pOR1lPYzMxclRZMFV4cUhPZFlmYnlXeVFFaE54MTJBODcyMEdveklfUThaTHVna2VXNGttdWNUSVpkMWJvejdXQkFtbXM2aTlPZlVubWFTT3h6SGdLR29PeXJaVjJhVzJnckE0cXY1cm15bXpR?oc=5",
+   "date": "2026-12-23T19:08:05+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "f04700d87f8c",
    "source": "Google News: biosimilar",
@@ -130,6 +150,16 @@
    "title": "Zentiva and Canton Biologics link up to advance evolocumab biosimilar - The Pharma Letter",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWF3RW9xZ2Y2NzBtMlIwaHJIWURlR3ZPQlc2N2NQSng0eVpxOGRHWkZwYmpzaGhicTRuTmhPTVZhTGNJWk5pWnN2MnFNa3ZqS3EydUI0T3p5SFVzSHdLVG9KbERXMXYzVDhJNU5jclVQdUZXTVNxN3l1UWpZMlpoZEV3XzNxYnRzbTcwRzNrZE9PcVBTNnhodC16NlpnaWtsejFFTlo3Q3h2NGppREtqN2labVZBOVJBNWc?oc=5",
    "date": "2026-12-23T14:37:30+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "ab4cbeb712d2",
+   "source": "Google News: biosimilar",
+   "title": "This US Rule Change Could Lift 5 Indian Pharma Stocks. Is Yours on the List? - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSlFlcllYVDA2ZDBHNjYtQWN6b3VOWDMwTXJKOG1FU1lWS3JhRE5TX28xSGNWMnBXSEJlZHp3cElJNVFzYzJ3SnRvRE1URFROcHdmYS1XYmpPUEtNeXc5N2R4SUZ2R3A2aVBYSFh0dWpmRndFc21DWWVEOUhRT3BVUFpJcTFEQ08tUi1iTFFENXMzOENwMjBfbU1HdG0?oc=5",
+   "date": "2026-12-23T14:30:09+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -489,6 +519,16 @@
    "watch": []
   },
   {
+   "id": "12af07e9cd3b",
+   "source": "Google News: biosimilar",
+   "title": "Humira Biosimilar Hadlima Making Coverage Inroads on Formularies - Managed Healthcare Executive",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzNUS2Z6bDA2Z2dyNFVPUVNpRmJVYTdQeXJXSXdyUmpibE1uQUJqcVJ5R3VGMS0yMnlCTjlRVGp1VDYySklZVzh3Sk4xUkpGWmdFaS1hQVhvTXY0Z3VuZkxVTGVKM2ppWkd5SHlfRURuNnpfZ0tiMUJpOEpVQ2JjOHBWZ1N3eElTS2dUU3RZQnFhbnc5OE9KcTlvWGZRb3ZlMWhEZWk5OTNXdlpMOVhzc3B3?oc=5",
+   "date": "2026-12-21T18:50:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "25188b58c2ff",
    "source": "BioPharma Dive",
    "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
@@ -651,6 +691,16 @@
    ]
   },
   {
+   "id": "a4d5dd99a87a",
+   "source": "Google News: biosimilar",
+   "title": "DRL's growth pill runs into regulatory wall as biosimilar approval stalls - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWC1uN3RuTWxkZjdKWHl4bTl4ZllOMDNFbWFCSDladEMtaVhWNm03WnZTLUptd1hWVS13N2FDNDdCdHJua252Z2tYdkZJeTVQY2lRQmtqU1l0dUJiOFdhRVJuVzFmMWlBVExYS3Zfcl9XYmdZWFM0RDVQUkU5aUt3dWN5S0p0NjJJMnAzMnB6SksyNS1ReHJvYUhMUDNRRkota1ExQVpHTXNrd1ROSzRnQmdZR1JqQkxKN1pwN1ZnUVUtVG9HTkgyT1UwU2hpMnBHOHA2edIB2gFBVV95cUxPeUVCcVNxVURfVGs1RGFjcm9VR3JVSmxpa1ZxS2F6bTlEZExLOFFiUmk1dTlTMXkzSUd0Wl93Rm9GenVxSDlmWVB1LXVwcDJlY0VRMW9sSXZYczdZRlF2UXU4aDVxVDBpd2hzcnpFQ1pEcHcwckpJSm1UQlZ6WlhBZGZfTW9BOVh5VGtTeW1rb2RYMF9lM2lTUGVCMWg5d2U0UXBRSlV2cHNWRkthY05uQmlCUGNQNEtMT2lQUU8xeDhzYmNpdlFPZEItYlhNLUFnay1Ed09aWjNNZw?oc=5",
+   "date": "2026-12-21T12:38:29+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "73d587561b13",
    "source": "Endpoints News",
    "title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
@@ -689,6 +739,18 @@
    "snippet": "The FDA has rejected Camurus’ self-injected med for a rare growth hormone disorder, marking another bump on the company’s long slog towards approval. The agency issued a complete response letter on Friday in response to ...",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "937dffa166c7",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy's Laboratories (RDY): FDA issues Complete Response Letter on Abatacept biosimilar BLA - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckJ3ZlgzSk0zZ01jb1lGbWNnakRZMktEZW5QNEJZTE1nY0lrS1Vxck04bno1ODdJSjlYRU1kRDQ1cGJKay1vc3kwUnZnRWFuWHZFNEMyWkhuZ3VmdmF2TkljZml4bmJISzVOYWdITldJdTRPWlo2SVFXQzEwMUNmNmZKVWVNYlMwa1JUR1plUDcwZEwzWEE?oc=5",
+   "date": "2026-12-21T11:49:32+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
+   ]
   },
   {
    "id": "3211b83fdd0f",
@@ -1029,6 +1091,18 @@
    "watch": []
   },
   {
+   "id": "6155d1474e73",
+   "source": "Google News: biosimilar",
+   "title": "Teva launches two interchangeable denosumab biosimilars in US expanding portfolio to 15 product families - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQlFRYUNETUp6Z2d4UFF1MDBpT2gxSFhHZERuQnRSZU1taFNZdUZ3R2J5M0N6WjhscTB6NWJUNXdHLWVSWFNOUTVCUkM2WkFmVFg2dEdmckVQcjJ1YnRDc2x0MXMxUU4tcUxMS0x6SW5EOTkyQjlYLXdzN25xVnBkN3NDbk1odEczTmxzUEo3RjhzeFduYnNNRGY1T1VCZ2R2Q1NnTV9NazJBRkFLOEFRalV3ZVpEeE5qcEJQNlJwT2pQeF9XM19Rd25YY3RyQlcteUxNeXU2MmRnVzloVzRwWlVn0gHoAUFVX3lxTE5oTzV6WXp2cnlFU1kxZ0dyYzhlcF82MWdJcEpnTGhMZUdKR3dFdU5ZR0V0d3hGNDFCOEI4RXJUTmgxcVB1VG4ySEwyRXBxZlIzUnRNb2NpTDVnRFhKcHo2WUd1bk1rWW8waW9teTh4bjhJOEVGdFgzUmxlQWdkcS1qSTdzTXNfTEZQdGxFTXRWSzVtSzNFWEVXdEV1M1hiWGh4VHFIS25BVHprMEM2M0hnSzZ4c3lMYUo4OUdseF9lWEdWVW44QmYtM2R5Q1JGRlZ4LTE1VHVaS2ZfMnA0ZWxLUnpRTS1namk?oc=5",
+   "date": "2026-12-18T05:41:57+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
    "id": "fef6f5bb2031",
    "source": "Google News: biosimilar",
    "title": "Zydus and Formycon’s Keytruda biosimilar submission accepted for review in Canada - Express Pharma",
@@ -1078,6 +1152,16 @@
    "date": "2026-12-17T22:22:45+00:00",
    "snippet": "Clinics that care for patients with sexually transmitted diseases or tuberculosis will now face tighter eligibility rules for participating in the 340B drug purchasing program, the Trump administration announced Thursday. The decision is the latest ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "2afe1005f464",
+   "source": "Google News: biosimilar",
+   "title": "Your rundown: 2026 FDA approvals - Glance by Eyes On Eyecare",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFJfWEw3QWc3VnZwd2ZGY05wa0lNdDM3aUZncE5IcTloQ3B4QWFTdDJrVFRrOHlHdHhJMjBMRHVMYlBsMi1Uc3VRdC1sT094R2ZZcTJQZVNBZnpQR0pWSWQwMUV1dWZ4X3FEcjl0aDVIS1VKck9LcjFseUQ0WF9EQ3paeVBOdDFVVm50bQ?oc=5",
+   "date": "2026-12-17T21:00:30+00:00",
+   "snippet": "Your rundown: 2026 FDA approvals Glance by Eyes On Eyecare",
+   "biosimilar": true,
    "watch": []
   },
   {
