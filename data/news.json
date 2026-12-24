@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:15:32.942954+00:00",
+ "updated": "2026-12-24T18:42:55.791149+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,46 @@
  ],
  "items": [
   {
+   "id": "f14e349440b4",
+   "source": "Google News: biosimilar",
+   "title": "Lupin’s Denosumab biosimilar gets approval in Japan - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXdlS2VHdFZrX25zMG9wQ1RqUDd4M3UyZzV5LUJwYTRROEhlS3JrWElYbUxENURYQ20zem9kRUZBYjllblBQd3dxaXRGRTJsQklNd3VtQ0FEbDFEeHA1ZEUxYjVJbWhkRFVwdHlvVjZGZDJpMVRrQ2hhYTdlNWtPYUd3YzF4eVpJdzU0bFZjNzcxUlZiNlZZRG1DaDNpa25BVHBnQ1hwRdIBrgFBVV95cUxPemMtWjZieDZrcFN5S0VpbkZZbGU2TEZJcnFMczFZVzdPQkFMdnhRVW9ERmxQcUIzdl9zLVJpZFhjMVhNOTBaNW1iOXNBUWFvTXV6Y1VLNWhHU2xfaHNubi1LcS02NUVIRDB6aFAyVlI3Xzh5NTYzS2duTVZPM29LYTRMWWVjT2ROVGNnM2hPNFNxbkN2dUJtamw2Yjlfck16czFjMFhqV3NwNHljZmc?oc=5",
+   "date": "2026-12-24T17:12:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "6c6395f9e8ff",
+   "source": "Google News: biosimilar",
+   "title": "Top 5 biosimilars articles of 2026 - Managed Healthcare Executive",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnFDRm1QOWZCU1hmWDItb0d5QXZhUHVkQzVfYl9QLVRPQnpJcm95M21nVTZfU0o0N1pPZHNZT3A5a25MZmJmbHJjZjRHT1JLeFZ4djBBQ2hDdHRJOHRxbkJrZGNoaEpCdEMwaWJYbFU1N2pjTVNoMENZYUJRVUE2UFdHajk2QQ?oc=5",
+   "date": "2026-12-24T12:17:37+00:00",
+   "snippet": "Top 5 biosimilars articles of 2026 Managed Healthcare Executive",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "fce5bd91c70a",
+   "source": "Endpoints News",
+   "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+   "link": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+   "date": "2026-12-24T11:42:29+00:00",
+   "snippet": "Ionis Pharmaceuticals has spelled out the terms on which it is walking away from Wainua, the gene-silencing rare disease drug it developed and sold together with AstraZeneca, and which suffered a nasty clinical trial failure ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d6655886db30",
+   "source": "Google News: biosimilar",
+   "title": "Lupin gets approval for denosumab biosimilar in Japan - pharma.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjZITHhsUzRjQjdGVktISnFzbGdxXy1IME05MFR5bGZ2d21RWGtqcEs0T1o4d1o0MGNjLWZXZWRRdWo1Q29uS1kzb1E2dS0yenA1TVlWOVp6R0R5N1R4THdjdnA4T0RLaXJ2bTBDU1V6eUY0X1lqcl9yZUpWWDFOMTNQZHFPR0Z1ekZtSU0xWUF1WXBLYVV4eU1yaDd5QUxMMXhmSEY5dW5wdjNLOHRNYkl6clpIRVBlbW15OHpvbEIwdDBKendtNVkwdnNKcU5XTW5BSHJCc9IB3AFBVV95cUxQT3JkYS1ieldpUl9IQ0tiNzMzVnE2VUFCenFxWkNKcGRtWWRNRF9SbkVaLVVVekNCSFhaNWtpNEZYbHA3VnB3NUtjQXRrTFNqYXdRQ2VJdEpmUlR0WGN0LWE0ejUtRTNmdWFrWl9HdnpmY3RaNHl3eDNoUjBPdWZMRVJUNmNySldmTXdfN3MtZE50OWVNT0p1OFhQNjZTM3V0eW0xUWt4X1VzX215Sjkwdk5wM1U5UkJYeDVXU09mS255U0g5V093eXZFVTBCRTZVeU9xVE5sdFExSDBm?oc=5",
+   "date": "2026-12-24T10:24:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "114211ae6728",
    "source": "Google News: biosimilar",
    "title": "U.S. Biosimilar Rule Easing Lifts Samsung Bioepis Holdings Shares 16% - 매일경제",
@@ -85,6 +125,16 @@
    "watch": []
   },
   {
+   "id": "4810bec86779",
+   "source": "Google News: biosimilar",
+   "title": "Lupin’s Denosumab biosimilar secures PMDA approval in Japan - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYzRqcS1rWWI4WW03aTc5a1JublExdVNseHl2VjRNSTdXUDREeVROZHZKeFZkRllPLWRVMWtBZnlpenlXV21yMUtRN1dURUFpV1pjNjlsSlotV2JITFh1UEt3TFZTZGNIazgzYm9MZVNHdl9KeXRFLTVyRUJQaEpsSVYtaUk3eE5JcmtRV2h1ZGxCak1GakNTbjF1WDlHV2lfME0tcEliUkZ3bTjSAbIBQVVfeXFMTmFfUmc1SFgtdTJSU1BRbktWV2JnRU9hZEI5UUdjVWRuSXZQRU9OUVE2U01McGVROUZTTzJ3TV9YVGFJY2tCek5sMjRwdS1iR2dYMlJsWUtPdXFIXzU2YU52SW5QUlJ3aVZOWXhIM2lCNHdrbUJ6UE1GcUg2N20xNDdmMXBYUUo2ZFB5M3NuUmJsNV9SSXN2WG1pa0I1YTMyc0tkZ3hwNmVnRENheklZdEs2UQ?oc=5",
+   "date": "2026-12-24T05:56:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "627f04e0252e",
    "source": "Google News: biosimilar",
    "title": "Lupin Receives Approval For Denosumab Biosimilar In Japan - TradingView",
@@ -95,11 +145,41 @@
    "watch": []
   },
   {
+   "id": "da6d440353db",
+   "source": "Google News: biosimilar",
+   "title": "This US Rule Change Could Lift 5 Indian Pharma Stocks. Is Yours on the List? - LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWdFN3FyUXEwYUFsOVgyajN2eHBLRjd6RXp6ZG9Gb3ZtUFgzd09SVG1YbXdhVGNTNjlrMDVpNXdBUkY1aElIdDVpc2ZQa2JlakdoajRtdHk5Y0MwQ1IwbEUyX2otUU9VLTVJamZEQXp0cWpjVHhYZy02TzlnWklTN3VIOEw0R2RfT2NqMllyUG1jbnVKYmN6U2x5MHI?oc=5",
+   "date": "2026-12-24T05:30:22+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "20f44aa0c225",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Receives Approval for Denosumab Biosimilar in Japan - Lupin | Press Release - Lupin",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEp1dTNnc055bFAzWjJYM1pDdE96Z2UyZFVfTjV5cDNld0Z5bjhKRE1RMTMtLTIwNFlpR3pZZThRd0hHQkNDajF0SDN3Ry1pV0RoalpWdXl5RVhULVMzRU5sXy1hYTRxVTZMU21semt5NUxzUHBLTEZBODZaNkpGNlZZM1F0NkNYNXhEVTlGLVZFRDB6LUhGaExoVjgwbHJfVXc?oc=5",
+   "date": "2026-12-24T05:09:23+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "5219cb938fd1",
    "source": "Google News: biosimilar",
    "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSFNyeHlBTW5SRnZ4Q3ZsdllSR3N5S3R3ZTlUNFQ2VXRSMzNBanQ5dkhCd3pETGJVMEp1Q2RGNmU2VHEwUlNZZGtYUzd6RUZaRVdsNzRoY3gweE4zSGtIeTM1ZUpaODZFM3JJWHEtbG14T3ZIVXNoUjVpQnk5SUgtZE8tbzR0WG9hTHhLdjhYRkVCV1BYdnNZMVFoWTB4NUpFRVRqRTJhVF9saEV0TFV0QkZ3dFgxRlB6T2tyX09oNTl5SDVlRTBTaUpub3kyQllpcXZkQ3Q3M2xEWmFkZlMwcXlIUEFldW9DVU5RT01ONzh3Nm5pY2otTktjUk12NjBmM0xHUmh5Z1p0NjhEbk1pWV9kNVFlaU9MdGtEcVZWbm56US1p0gGqAkFVX3lxTE13dlE2c3AtRzItcjdkTkZ6ay1kZk1FOTlJTlhLRlhmY21LX1UzYzluSUxzYVBGN2hkWVJQY2swT2dBVVV6aVh5WHA5akhaRVNTSkFWdnlVVkQzaVdhODMyMUJxSGRyemVKRGdxVUlndlFzeG5QU3ZpbXdCdE5hdlYwNlN4UnRnbENSUjJ3elFUZEZOWm1xQWwxT2VGRk9WNHg4RUExakFqRHp4dnVsSlVPWlI3bmU3SGpLOVNTZkV1LUZ0UV82bHFId0taSUlmUkt0S1pWc2RqVk5ZRGZrQnJzZnV6djVQMk8yY3pEck55N2lJVmFKdDltUWlwLTBQdTNaOThFcG5RMWxtLUkyQkFBZWt6bEdWUTNuNERkN0JaVUFfN1hDYUlJMlE?oc=5",
    "date": "2026-12-24T04:50:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f58467590142",
+   "source": "Google News: biosimilar",
+   "title": "Alteogen to launch Eylea biosimilar next year… CEO Jeon Tae-yeon: \"Continuing to secure 'high-dose' technology\" - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVjA2ZDk4elJUSERIeHZCWF9xd2dEMG5rSDliaTlCWUpsdWhENzhWQjhTdEZHeHdPMTBGSk9yRmxmODVzZ3VhWFdUaDdRN3FLR1hEeng0amh1Q01ZNm1rV0ZQWkF5dnlyTzFJRUFR?oc=5",
+   "date": "2026-12-24T01:00:01+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -125,11 +205,31 @@
    "watch": []
   },
   {
+   "id": "e36751c7a0a5",
+   "source": "Google News: biosimilar",
+   "title": "Alteogen files international patent for new Eylea HD biosimilar formulation - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaLTFIdmlneE1DX0NxVmRfTjdQbEhGR3FDSXNSdXhPdTNMTHcxdWkyejYycnpPZnlDbHI4Y1UyVG4wMTJ4SVhNRkJySzV6Y2d4SE56aGpXcw?oc=5",
+   "date": "2026-12-23T23:19:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "72b77e78a9ec",
    "source": "Google News: biosimilar",
    "title": "Amgen shares jump 6% as settlement clears path for OPDIVO biosimilar - scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVBweFgxQlFOMnRaUElnVmZtYTNha0RSVXlnRWZfam5mZTJ0YW10Mnh5UjRWWm56dkxXWC10QkdiYnhDYUN5S1ZwWjZNZ3pOR1lPYzMxclRZMFV4cUhPZFlmYnlXeVFFaE54MTJBODcyMEdveklfUThaTHVna2VXNGttdWNUSVpkMWJvejdXQkFtbXM2aTlPZlVubWFTT3h6SGdLR29PeXJaVjJhVzJnckE0cXY1cm15bXpR?oc=5",
    "date": "2026-12-23T19:08:05+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "7b02dc557267",
+   "source": "Google News: biosimilar",
+   "title": "Congress advances major biosimilar interchangeability reform - Chain Drug Review",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjRhbmE3My1NOHlRdWlmU2E3c19XTkdtRXpPMjRIOTNVVjU3X2swVjhJU0lFdjFmSExJeWZhVW1LMGFxb0lhdG81UmxRb1REZ1lmdWVDX3JPR1V4WlQ1YXZmTGtqcGx4aVY5MVduS2VqVGRuRlY0LVF6bnJaNEtlbEM3OHVXbVlwdWhoam9YcEVQM0E?oc=5",
+   "date": "2026-12-23T17:57:38+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -429,6 +529,16 @@
    "watch": []
   },
   {
+   "id": "4f08932d799c",
+   "source": "Google News: biosimilar",
+   "title": "Pharmaceutical Market to Reach USD 3,417.78 Billion by 2036 - GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOOGZMTEVYSndENml5VTJWM3ZNNVRxaHNreGlHRGxoQlc1NEdXVDhyVmhPaHN6cGFYcmJkWW9tZGppQ0ZVeXZtRGgtaEo3SHUzTFdlY0ZuU0QxQ0Z3RFdWcUk4UkRHXy1Tam5uOHhqRlJXeW9QZ1oxcGhVN1NUMEliUTVBQ0xncHc3bHBrV1pGNHVPcndac2duZzBtUnpzOGdXcDVLUnM0ZnNZNGM5VW1EZktqVkh0Vlk1Z1lFWmVRM1BTRTlRRzdBSzJ5aWxIMkVvREtqUEQ0UUlFUDRYMG5wNG5iMXdUdnlTcHBGT1REVXZMa256eXktNFZTNjE0ZTJlUUJfSThjUXBtNG5BLWlBVjY5Tk5TUTdEZVExZE91b25TM0xBcGNkQU50d29GeFhNd29tZHRrQklvUWM?oc=5",
+   "date": "2026-12-22T15:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "237596945e0e",
    "source": "Endpoints News",
    "title": "A year of ‘AI doctors’",
@@ -518,6 +628,18 @@
    "biosimilar": true,
    "watch": [
     "Teva"
+   ]
+  },
+  {
+   "id": "3d4a3ba47b42",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy's Receives USFDA CRL for Abatacept Biosimilar DRL_AB - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTZiaV9xME82QW5PVXpMYkU2N3dEa0VwRFpsby1qczhqNGRUdDZvYjFLbFV0ZGVvOTR5NkpmcXdURVFRNjdtZnN2U1pkSWhLdUVDaXF1djVGdURoYm55ODZiTlhQelZ1b0lLT2M4WVpseHYzUVNwNWhwaXhkaEJLeVBoYTZNYi01UXpsWG9sTUJRZ0plR3ZUQjNUXzZfcS0yMjJydlRSemhCRUg1MDNmRFVPRlF2cEhKYjIxVWRZRW1jNTR0?oc=5",
+   "date": "2026-12-22T08:10:26+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
    ]
   },
   {
@@ -887,6 +1009,16 @@
    "watch": []
   },
   {
+   "id": "1a903e4acf5f",
+   "source": "Google News: biosimilar",
+   "title": "Dr Reddy’s Shares Fall 4% as USFDA Rejects Abatacept Biosimilar Application - Equitypandit",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjhWWEZGUHhIZnBMekZSQVlwQnlMSWtGdGtpNTlrZXR0YXBBY3JBRWVQeDhYdnM2N2ZRQkJHVVdEQ2VqNzJqem9aTkE1dVlUdHVqMHpmNW5jOFkzdGYxLUpVQjlzWmNFTzRpcHE2OEdzWE10M0EtZzl2SWYxckN1V2R4b2o0SDZ0SVUxNjhRaW9KWWVXN2JuSC1teFktWWdoZUVVMGl3?oc=5",
+   "date": "2026-12-21T06:13:55+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "e77db12d50dd",
    "source": "Google News: biosimilar",
    "title": "Weekly Recap: Sandoz launches Ondibta and Estradot shortages extend through 2028 - TradingView",
@@ -964,6 +1096,16 @@
    "title": "Congress can give Maryland families the gift of lower prescr... - AFRO News",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXBYeGs3ampqX0ZFZDdUc014c1k3N2ZfOXZ3YTk3ZDJqV1hyRVU4REVxM1JxeE1TRnc1YU5TUHpMcnlheENVLW5mZHdnU1pyZmNQeDdOTHdqTUdhc2JjRHlSUVVGb2FZOVMySTRXN2FOaVZrUXE2MWpkU050MElZLWRrZ0o3d2JTQmhRQVZjdzhzNVJ5ZC1BUXZCOHpjdTFmOVhGSXR4TzlVNXQwLUgzU2VkZTVzdw?oc=5",
    "date": "2026-12-20T14:04:14+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "a612a5ebca50",
+   "source": "Google News: biosimilar",
+   "title": "US biosimilars law could boost Indian drugmakers, but access remains a challenge - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXh6ZGJrME9RWk5iNXgyYjlKczgteTg2SnllTE05X1pmQmxOMWpYdTNSekh4RktocEI1MlU5eWFBSVU0LWNTN2tLM0JYdDZDRTkzZGhDc1EyakJvSUpvTjd3eU5sUjRfMllac28ySUJSZ0JIV09SNERZUEJhTHo3NXJ1Wk1GSVpKd2E4REU3WHlwUDFrUjJCU0NQM3lGTlIwZGxiLUtvWkxSOUpsa1lHWkZ1MWZqNmfSAbwBQVVfeXFMTm11UW03bEdxSVlpTG5GVVBhbEFWSTBpWmZ1dVMySFBUaUZJNHY3bVlRdFJnY2lXT3RhYmFPUWFmcnhCSU9SZDMzYTV1VElGeHoyeHJYZ2xqUUo0b2o5QjgzYjVpX2FGSTBKTlg1TU11MW5JNTNZWXFyZkRfNlNaa3hNbkc2anpKM0hnazd3NW9lYTJWWXZrbEFXSEZELXlBc1Y0VkJ2VGpaQzJoRWxGVVRnX18waTlpLUFNQW0?oc=5",
+   "date": "2026-12-20T01:35:02+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -22996,98 +23138,6 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
-  },
-  {
-   "id": "4af00efe4046",
-   "source": "Fierce Biotech",
-   "title": "ESMO: J&J exec says RIPTAC readout is ‘best data we’ve ever seen’ for a prostate cancer drug",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-jjs-riptac-readout-best-data-weve-ever-seen-prostate-cancer-drug",
-   "date": "2026-10-25T18:40:45.579062+00:00",
-   "snippet": "A year after paying over $3 billion for Halda Therapeutics, Johnson & Johson has unveiled the first data from its shiny new RIPTAC pipeline that it believes could sustain its leading role in prostate cancer.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b633c4614b4e",
-   "source": "Fierce Pharma",
-   "title": "ESMO: AZ, Hutchmed’s Orpathys combo shows post-Tagrisso power in MET-driven lung cancer",
-   "link": "https://www.fiercepharma.com/pharma/az-hutchmed-orpathys-combo-shows-post-tagrisso-power-met-driven-lung-cancer",
-   "date": "2026-10-25T18:40:45.579062+00:00",
-   "snippet": "AstraZeneca has offered a detailed look at the phase 3 non-small cell lung cancer data that finally position its Hutchmed-partnered Orpathys for an FDA approval more than five years after the MET inhibitor’s initial go-ahead in China.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f5655f8be811",
-   "source": "Fierce Pharma",
-   "title": "‘Infinite potential’: Akeso CEO looks for more ivonescimab combos amid AstraZeneca investment, new phase 3 win",
-   "link": "https://www.fiercepharma.com/pharma/akeso-ceo-looks-more-ivonescimab-combos-amid-astrazeneca-investment-new-phase-3-win",
-   "date": "2026-10-25T18:40:45.579062+00:00",
-   "snippet": "With ivonescimab’s first phase 3 win outside lung cancer and a $2 billion investment from AstraZeneca in its U.S. partner Summit Therapeutics, Akeso CEO Michelle Xia, Ph.D., is expecting more combination opportunities for its star PD-1xVEGF bispecific.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "569a2fccfeaf",
-   "source": "Endpoints News",
-   "title": "#ESMO26: Merck and Moderna's cancer vaccine data were 'a triumph of science.' And now, the work begins",
-   "link": "https://endpoints.news/esmo26-merck-and-modernas-cancer-vaccine-data-were-a-triumph-of-science-and-now-the-work-begins/",
-   "date": "2026-10-25T15:46:39+00:00",
-   "snippet": "MADRID — In a testament to clinicians’ interest in Merck and Moderna’s personalized cancer vaccine data at this year’s European Society for Medical Oncology conference, the presidential symposium, which can seat thousands of people, was full ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c8b2ed61ff89",
-   "source": "Fierce Biotech",
-   "title": "ESMO: AstraZeneca exec insists phase 3 ADC data ‘robust’ enough for regulators despite PFS miss",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-az-exec-insists-ph-3-adc-data-robust-enough-approval-despite-pfs-miss",
-   "date": "2026-10-25T15:39:10.275802+00:00",
-   "snippet": "An AstraZeneca executive was adamant that detailed data from a phase 3 study of the pharma’s next-generation antibody-drug conjugate are “robust” enough to take to regulators, despite the trial failing to meet a key endpoint.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3e2ea3293761",
-   "source": "Fierce Biotech",
-   "title": "ESMO: Roche touts ‘convincing’ phase 3 KRAS data after win over rivals",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-roche-sees-phase-3-kras-lung-cancer-win-over-krazati-convincing-health-authorities",
-   "date": "2026-10-25T15:39:10.275802+00:00",
-   "snippet": "Roche has shed more light on its investigational KRAS G12C inhibitor’s phase 3 victory over Amgen’s Lumakras and Bristol Myers Squibb’s Krazati.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "45bbae2461fe",
-   "source": "Endpoints News",
-   "title": "#ESMO26: Roche details magnitude of its KRAS G12C inhibitor’s win over rivals in lung cancer trial",
-   "link": "https://endpoints.news/esmo26-roche-details-magnitude-of-its-kras-g12c-inhibitors-win-over-rivals-in-lung-cancer-trial/",
-   "date": "2026-10-25T15:30:51+00:00",
-   "snippet": "MADRID — Roche’s next-gen KRAS G12C inhibitor cut the risk of death by 44% in previously treated mutant non-small cell lung cancer in a head-to-head trial against drugs with the same target from Amgen and Bristol ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "cf8ebbccfa09",
-   "source": "Endpoints News",
-   "title": "#ESMO26: AstraZeneca's Tagrisso-Orpathys combo may extend Tagrisso's life in lung cancer",
-   "link": "https://endpoints.news/esmo26-astrazenecas-tagrisso-orpathys-combo-may-extend-tagrissos-life-in-lung-cancer/",
-   "date": "2026-10-25T15:30:09+00:00",
-   "snippet": "MADRID — AstraZeneca said Sunday it might have found a way for patients with mutant non-small cell lung cancer to keep taking Tagrisso even after they have become resistant to the EGFR-targeting tyrosine kinase inhibitor. In ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "937b354b9db3",
-   "source": "Google News: biosimilar",
-   "title": "Dr. Reddy's Laboratories wins U.S. FDA approval for rituximab biosimilar - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNDJUU25iemtINlRyOTdSVkFzY1hCZExSMEdBR2thcktXdzBKRGhsSmZIbEhxMTFZR0xjWlkwdWxZalJSWnlSSXRSZGRRb1FpTGQzalcyalZpV1pYQ1hDRHR3SUNMX0pRc29haVNDY2g5NUZNYldlSFF4T0ZpdGFSRkdlUGNKLXhvUldtYW1DRlJITm1wSllCb19GaFhaS3ZhQ2RXLTQyS0RmcXhOX0NOLVFWbjJib0xNM2pDSVluY29RQi14alE?oc=5",
-   "date": "2026-10-25T12:53:54+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Dr. Reddy"
-   ]
   }
  ]
 }
