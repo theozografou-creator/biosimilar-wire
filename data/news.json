@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:26:12.776388+00:00",
+ "updated": "2026-12-24T10:15:32.942954+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,68 @@
   }
  ],
  "items": [
+  {
+   "id": "114211ae6728",
+   "source": "Google News: biosimilar",
+   "title": "U.S. Biosimilar Rule Easing Lifts Samsung Bioepis Holdings Shares 16% - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51djNTZWJKMEkya2pRYi1sNGVxaE54Nmw3Z1JnYnVOVjgzMlFZZkh3WVB2aHFQTnJjbDRCXzc5ZVpkYmpiQ21uT1hUMmVMRzQ?oc=5",
+   "date": "2026-12-24T08:35:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "bd068b4e856b",
+   "source": "Google News: biosimilar",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-24 — cnbctv:c721f160d094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05OGU1LVVsNzRMZ1V4YWZZZ3ltREpHRFdnbEkxdzRSMUdLMW9VTkRiWS1oSjBMQ0czc0ZUdXVXWmEwam50eFpVcG9KTHZJWDcxaGVxQVBsaDlyakxhU1hWX2pHOVVYekU?oc=5",
+   "date": "2026-12-24T06:26:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "081a98d04c66",
+   "source": "Google News: biosimilar",
+   "title": "Lupin’s Denosumab biosimilar receives PMDA approval in Japan - Express Pharma",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGdmU0R0aGJaXzdBYjZpd21wbm5LeFBRU1dZY1NuRVotN1dRcTZHTkRuZ3BrVXItVWpFNGxBZ1poT1RiZTVuRmVjRUpScXlkblJBdnlqQ0lzSUc0RWFOOHdjb2k0SDVVR095Z0hpeVI5RXR1OWMxNFFEYkp3dGRLdjI2UW4wS1RKYTREbTlIYTNyYkk?oc=5",
+   "date": "2026-12-24T06:14:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "627f04e0252e",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Receives Approval For Denosumab Biosimilar In Japan - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb29nYlpRZ0FjeVFadVBTN3FFMXZ3REFGTV9aaGVHcWYzT1V6ZXg0N2VXdVFGMkNJcU1GN2NIeXJ4eHBaN1BIejZOYWtOcjkwa1NEdXo1MWt2Qjh4QVBDbFRLZ0NnN0JPU0ZBWEpPWnF4V2hXeG5pZzc2dUF4Y2hVYzZMT19icGwzeHNfRWwyV0xtNHgzT1pfaVJNaEZ3aVNBRVdJdmRSWjVuMFBCdVJlbE9BUVZWdjQyeVBmZWxUM01VNkNjN0E?oc=5",
+   "date": "2026-12-24T05:33:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "5219cb938fd1",
+   "source": "Google News: biosimilar",
+   "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSFNyeHlBTW5SRnZ4Q3ZsdllSR3N5S3R3ZTlUNFQ2VXRSMzNBanQ5dkhCd3pETGJVMEp1Q2RGNmU2VHEwUlNZZGtYUzd6RUZaRVdsNzRoY3gweE4zSGtIeTM1ZUpaODZFM3JJWHEtbG14T3ZIVXNoUjVpQnk5SUgtZE8tbzR0WG9hTHhLdjhYRkVCV1BYdnNZMVFoWTB4NUpFRVRqRTJhVF9saEV0TFV0QkZ3dFgxRlB6T2tyX09oNTl5SDVlRTBTaUpub3kyQllpcXZkQ3Q3M2xEWmFkZlMwcXlIUEFldW9DVU5RT01ONzh3Nm5pY2otTktjUk12NjBmM0xHUmh5Z1p0NjhEbk1pWV9kNVFlaU9MdGtEcVZWbm56US1p0gGqAkFVX3lxTE13dlE2c3AtRzItcjdkTkZ6ay1kZk1FOTlJTlhLRlhmY21LX1UzYzluSUxzYVBGN2hkWVJQY2swT2dBVVV6aVh5WHA5akhaRVNTSkFWdnlVVkQzaVdhODMyMUJxSGRyemVKRGdxVUlndlFzeG5QU3ZpbXdCdE5hdlYwNlN4UnRnbENSUjJ3elFUZEZOWm1xQWwxT2VGRk9WNHg4RUExakFqRHp4dnVsSlVPWlI3bmU3SGpLOVNTZkV1LUZ0UV82bHFId0taSUlmUkt0S1pWc2RqVk5ZRGZrQnJzZnV6djVQMk8yY3pEck55N2lJVmFKdDltUWlwLTBQdTNaOThFcG5RMWxtLUkyQkFBZWt6bEdWUTNuNERkN0JaVUFfN1hDYUlJMlE?oc=5",
+   "date": "2026-12-24T04:50:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "6c94a35b92dd",
+   "source": "Google News: biosimilar",
+   "title": "Korean biotech Alteogen files international patent for high-dose Eylea biosimilar - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wRVVVX09reHYyTFp2Qi1CUUQwcDA0Y1BOOEtPSTZzYU5LMXI0RzUxZ3RWLUQ4VERfY0dIR2RpdzJHbDN5M3d2d0pfSV9ZNmszTHotYzNpZy1Idlk0SnJWSUp1ckF0VHA4R2FGaEYwRXdaYzlQQTR3SkZB?oc=5",
+   "date": "2026-12-24T00:10:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "aad50ceb1520",
    "source": "Google News: biosimilar",
@@ -352,6 +414,16 @@
    "title": "Price Cuts Could Make Biosimilar Denosumab Dominant in PMO Care - Center for Biosimilars",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNanAzNTF5VVRVWmJrS2g5b2ZrSDVTdWNhd0ZxUWNHUUpUZnRlX3hZdEQyd2JiS0NwaWVHd2w2Q05ubGRMQ1FhLS1QTjI4RkdKY3VXaGZzRmJXLVlIWmo0TkpzRHF1STlSWnBiWVd2dHg2QllMNnN2TDRlUE5ReWpuTnhfLWtzdTBzdDhIbHhoRnktTjlaakhETGFFTEcxR2xkVVN1Z3BNaEk?oc=5",
    "date": "2026-12-22T15:03:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d16f073a2ad7",
+   "source": "Google News: biosimilar",
+   "title": "Pharmaceutical Market to Reach USD 3,417.78 Billion by 2036 as 10 Blockbuster Therapy Classes Split Between Rapid Growth and Biosimilar Erosion - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX2cxUDdNV1VOb0R6T1BlT3ZkNGFrdk9TMHBmN1F5OE5XWG9sYVVxRnhITVlMVnZlYVA3N3dTTWdYR3RIQXZfZ2FHaUplRlZjc0laZmhTYjdNYVgxV2JuTnhFNnJMazNOV0VwOFZKNkNRbUlTbXBqeV9GVV94S3RUMk1hRldlTXFndTFic3ZPWWZESlFQbllTejdn?oc=5",
+   "date": "2026-12-22T15:00:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -659,6 +731,16 @@
    "watch": []
   },
   {
+   "id": "4fb168546845",
+   "source": "Google News: biosimilar",
+   "title": "Senate passes healthcare package in Congress’ final hours - Pharma Voice",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYUg2MHZFOFM4S3NpalBBc09mZXQ2YzNiMWMyOE9peXNQNTAyX2Vwc01aRjJsek1LbHk3TERSN2dIUnpOMXpNQWxtbWl6cjcxUzJ4WkxKOW90UldnM1BVMVB5UW91aU5QV0FPQl9vdXF6WFpCT0JtaW1zWWp4VHFqX3ZvUlNHR2VJX0dXZVBWOThNWEFXa2RtbG1rV0RWdw?oc=5",
+   "date": "2026-12-21T15:00:58+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "5bd1589ccbd4",
    "source": "Endpoints News",
    "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
@@ -731,6 +813,16 @@
    "watch": []
   },
   {
+   "id": "ea809ba73b6a",
+   "source": "Google News: biosimilar",
+   "title": "“Divergent drug rules protect the big players”: Alexey Ivanov on why BRICS must clear the path for biosimilars - ET Edge Insights",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSE9TUzN0Q2M0Q3Zvd1JsakVMZTJUa0hVdEZBWVhKWURfMDBHMkZ5TnF4Vng3X2N4YUZhWFY2akpnYS1kaWJsYXJKeDdhS29NQnh0TlJnVkZxUzJPNFlNM3JsNnhydnRCV2FCbHE0bzRRMDhZZHhMQTdZS3N0MzR3d3VXQkhuTk1VNXZ1cE5WSDdNN2tCWlhPSEZDMDlGSXdwd19DLVU3XzNDSTlsVFVnWVo2ZGU1M2dObHg3N09LanZYVDJtVG0xNWJ4bEJUakRPeTBjUTl2TmVWNEdtaFdqbWNndWdGNHVPdHBabA?oc=5",
+   "date": "2026-12-21T12:05:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "b7cf96127630",
    "source": "Endpoints News",
    "title": "FDA rejects Camurus’ acromegaly drug for the third time",
@@ -793,6 +885,18 @@
    "snippet": "Ipsen is committing as much as $880 million to license an antibody-drug conjugate (ADC) for blood cancer from Corellia, marking the French drugmaker’s third investment in the sector in recent years. Ipsen will be responsible ...",
    "biosimilar": false,
    "watch": []
+  },
+  {
+   "id": "e77db12d50dd",
+   "source": "Google News: biosimilar",
+   "title": "Weekly Recap: Sandoz launches Ondibta and Estradot shortages extend through 2028 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnlLclc2RWJkd3Y0OHktNkIweThLSU9qV1prWDZmX1pfTHpVSFhCQldUd1d6NGhkb3NtY2d2Qktwa25DOVR4TlJqV0RTZTEyVEpMUml1MHdJWUd4YTRBQl9US0hYd21YQmhiNUpBZHhxUS0tdlRtYk1uYnFpN1dpRlc2Z2dFZjFhdWdxdVQzVWlvc3VfOXllX3RyYm14REZYUlBfekRMQjA4ZTEtaWx2dTRUaC1nMFBhWlN5OVBZaVRqOTRRS0ZHcDZ1UlRyMUlGdG5jNXhJY28?oc=5",
+   "date": "2026-12-21T05:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
   },
   {
    "id": "0143f3ba535b",
@@ -860,6 +964,16 @@
    "title": "Congress can give Maryland families the gift of lower prescr... - AFRO News",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXBYeGs3ampqX0ZFZDdUc014c1k3N2ZfOXZ3YTk3ZDJqV1hyRVU4REVxM1JxeE1TRnc1YU5TUHpMcnlheENVLW5mZHdnU1pyZmNQeDdOTHdqTUdhc2JjRHlSUVVGb2FZOVMySTRXN2FOaVZrUXE2MWpkU050MElZLWRrZ0o3d2JTQmhRQVZjdzhzNVJ5ZC1BUXZCOHpjdTFmOVhGSXR4TzlVNXQwLUgzU2VkZTVzdw?oc=5",
    "date": "2026-12-20T14:04:14+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d8ba2c118b0c",
+   "source": "Google News: biosimilar",
+   "title": "Review Finds No Significant Differences for Bevacizumab Biosimilars in Lung Cancer - Bioengineer.org",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnBhSExvOHFKWXBob0JhWHZYNVctWUpHa2NzSnMtRm1sLWJYVVVaMVFKM01RVXpGVnZ3MVQ1Y2VteDN2VUt1dGRKQmJTN0hkUzA5N0loRjA5V2Z2UUZqejcxczBoeFRsNEZhUmg5TTNZeUdxVTFva2Uwd01IQzAtVnlfV3ZwUTctZzlSSWtCU04xRFhSRXhLNHJRdlpWOUh4OUVjVlNJTGZRNGM?oc=5",
+   "date": "2026-12-19T17:52:35+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -22974,36 +23088,6 @@
    "watch": [
     "Dr. Reddy"
    ]
-  },
-  {
-   "id": "24e0a618336e",
-   "source": "Endpoints News",
-   "title": "#ESMO26: Pfizer looks beyond lung cancer flop as BioNTech, Bristol Myers show early activity",
-   "link": "https://endpoints.news/esmo26-pfizer-says-failed-adc-from-seagen-buy-shows-promise-in-post-hoc-review/",
-   "date": "2026-10-25T10:00:51+00:00",
-   "snippet": "MADRID — Pfizer is moving past its late-stage loss in non-small cell lung cancer, pointing to a post-hoc analysis of earlier-line patients who appear to benefit. Also on Sunday, BioNTech and Bristol Myers Squibb touted ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bcd9bc121f6a",
-   "source": "Fierce Pharma",
-   "title": "ESMO: Merck, Kelun’s ‘workhorse’ ADC posts major tumor progression benefit in PD-L1-negative NSCLC",
-   "link": "https://www.fiercepharma.com/pharma/merck-kelun-workhorse-adc-posts-major-tumor-progression-benefit-pd-l1-negative-nsclc",
-   "date": "2026-10-25T09:39:03.257638+00:00",
-   "snippet": "Sac-TMT showed a strong tumor progression benefit in first-line, PD-L1-negative non-small cell lung cancer in a China phase 3 trial that could help Merck close a high-stakes gap in its expansive global development program for the Kelun-Biotech-partnered ADC.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "db8b4a5a7f27",
-   "source": "Google News: biosimilar",
-   "title": "Rs 1 lakh to Rs 30,000: Cancer immunotherapy gets cheaper, but will patients get the price benefit? - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPLUladmRiSDJteGpQVHFaZ3d3WlNhLUJaalR5UkNYcmJrZElTUTB2VEpYOXZlc2NubjBmSWNpU253cDExOUZnMlN1ekgwSU4waEx4RmJqRWdPVWQ5Q2xZTDBzX1BWOFJnSGIyX0wyTllBNlJUaUJlejNIYUZHS2VmZm5IR3FQb3kwbmZXd1NaMDZidER0VFRTeTYxYjlMNnVjY0RmUmN0YVlXQkJnWW9MMjdnSFBSdUstNWNhSjhCTzlwUUwzWGZQbzlvdmdkZUdZNXBpTm82WXFhVGNsWjR0UjZYRzVuSFhfR1BVaDY0NFgtWUVXTGJsT1hQVWRRckdWc0RpOFUtTjZYbUhDQlB6RTA2RF96WVFzbVNiUjZn0gGjAkFVX3lxTE94UFZzTWQ4bWI3T3RiSjl0TlZYeTJfOFRYa3duSnFEeEwtOUhBNTE1UUNTLTg2WkFjZmFydVpxUS1tUHotZXBZWHZMVlAwYTdxRnA1OEtXVHJibUJnenE1Vi10VFRxMm5sYTMzcEpkRVdEcHRHMG5tcERHdW9nOWpxT0ZfY2V3dHpMTEpEUlk2dndUUzFSNUQ3Tm5DTGlYZTBteDV6d2JKb0VOWGxuYURibTFZTV9OcjFVMHNyeEZBSThkcUtSNHhpMGJqdllTdGtPVlQzaEpSMGR1VnFDRWczS1VmcEFidzJLX21LcTNJeDVRSHh0QmFsVmtLSjEtb2QwOE9VakdwRFNkQUxCd2N3TGwxUEdNV3RQYmJCMGRZZzZnTQ?oc=5",
-   "date": "2026-10-25T07:17:34+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
