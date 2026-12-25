@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:25:04.188020+00:00",
+ "updated": "2026-12-25T18:41:29.989720+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9,
+   "error": ""
   },
   {
    "name": "Center for Biosimilars",
@@ -123,6 +123,18 @@
    "watch": []
   },
   {
+   "id": "f500a221ebfe",
+   "source": "Google News: biosimilar",
+   "title": "“K-Bio? I Did Well, Though”...Why Samsung Bioepis Holdings Was the Lone Stock to Surge - 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45RWloOVBDSmJFemE5eFgzcWo1V21pZHpMN1BWLVo0WWpaODg0OWppUVk5N3BqZ25HSFJseWV2b3VVWHlEbnkyR3ZlTQ?oc=5",
+   "date": "2026-12-24T10:30:46+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
    "id": "d6655886db30",
    "source": "Google News: biosimilar",
    "title": "Lupin gets approval for denosumab biosimilar in Japan - pharma.economictimes.indiatimes.com",
@@ -143,6 +155,16 @@
    "watch": [
     "Samsung Bioepis"
    ]
+  },
+  {
+   "id": "72d9e779cf73",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Gets Japan PMDA Approval for Denosumab Biosimilar - eHealth Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRwUjNTZ2lCT1NhVG9tcWdTU0FGZ2dUOWZGY2ZreExjbi16OHNmM0lkM2NBRDBLUWRSemZUV0RwRGJzbGZVUWthcFFLd1d0emd3ZHkxZkpvVHJwUXRxZDNTTmxOODg2ZVJZMkM3ZXRFRnk3M1FlU25HVEpCNlRSSUc0T2c?oc=5",
+   "date": "2026-12-24T06:46:46+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "bc20f8b8190a",
@@ -279,6 +301,16 @@
    "source": "Google News: biosimilar",
    "title": "Alteogen files international patent for new Eylea HD biosimilar formulation - 헤럴드경제",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaLTFIdmlneE1DX0NxVmRfTjdQbEhGR3FDSXNSdXhPdTNMTHcxdWkyejYycnpPZnlDbHI4Y1UyVG4wMTJ4SVhNRkJySzV6Y2d4SE56aGpXcw?oc=5",
+   "date": "2026-12-23T23:19:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "cf734eb86421",
+   "source": "Google News: biosimilar",
+   "title": "Alteogen files international patent for new Eylea HD biosimilar formulation - 헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tcVRyRjRpMFBPTVFwdUtRdlB6YU1namRWRTJUMHdDbnhyX3lZb0ZGN01QVld6dXRRZ1p3YWVodHdoQnJ5eHptTGUtdzRHaTBGVm9ZYlJB?oc=5",
    "date": "2026-12-23T23:19:34+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -469,6 +501,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "4a970bb12167",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion cancer biosimilars gain prescription share across Europe - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sOVR0QnlZSEhES3JDcG5tS1dFdHlvOWhLXzUySk9Hd2JnZm1qekxwU0tlSjMwUURVTGdES21DRVRzNzktYkRIMk5TaTkybm9hNEhka2pBd0Z1cjNIWFhLQ0J5cDdPeVRySUhnYVNxd1pEX0dHYlJrYlAxMlZpXzg?oc=5",
+   "date": "2026-12-23T01:10:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
   },
   {
    "id": "6c9dde6f4dd6",
@@ -1185,6 +1229,16 @@
    "watch": []
   },
   {
+   "id": "afbdd0ebb501",
+   "source": "Google News: biosimilar",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:3d31e54d5094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ENU1ka3B5TUwxQ3d3Nlo2N2Z5MDRUOW9IUzNMMHhsY0xBN29oNkk5VDc5WE1JdGRUZmpPYlFCanNHY1RIYml6aENCTkU1M0lEWWlUSVJTZ0RjWjc4QnoxX3lPQ3NReVE?oc=5",
+   "date": "2026-12-21T02:17:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "59f90a43a18f",
    "source": "Google News: biosimilar",
    "title": "Dr Reddy’s receives FDA complete response letter for abatacept biosimilar - ETPharma",
@@ -1220,6 +1274,16 @@
    "title": "US biosimilars law could boost Indian drugmakers, but access remains a challenge - Livemint",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXh6ZGJrME9RWk5iNXgyYjlKczgteTg2SnllTE05X1pmQmxOMWpYdTNSekh4RktocEI1MlU5eWFBSVU0LWNTN2tLM0JYdDZDRTkzZGhDc1EyakJvSUpvTjd3eU5sUjRfMllac28ySUJSZ0JIV09SNERZUEJhTHo3NXJ1Wk1GSVpKd2E4REU3WHlwUDFrUjJCU0NQM3lGTlIwZGxiLUtvWkxSOUpsa1lHWkZ1MWZqNmfSAbwBQVVfeXFMTm11UW03bEdxSVlpTG5GVVBhbEFWSTBpWmZ1dVMySFBUaUZJNHY3bVlRdFJnY2lXT3RhYmFPUWFmcnhCSU9SZDMzYTV1VElGeHoyeHJYZ2xqUUo0b2o5QjgzYjVpX2FGSTBKTlg1TU11MW5JNTNZWXFyZkRfNlNaa3hNbkc2anpKM0hnazd3NW9lYTJWWXZrbEFXSEZELXlBc1Y0VkJ2VGpaQzJoRWxGVVRnX18waTlpLUFNQW0?oc=5",
    "date": "2026-12-20T01:35:02+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "610b1fd23e5c",
+   "source": "GaBI Online",
+   "title": "EMA recommends approval for biosimilar omalizumab Adcomfo and pertuzumab Pebrilzo - Generics and Biosimilars Initiative",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQREFTZl9YYmRMM29BSmMzVnNRTU80NlBJdkV5eUVabUdUT3Z5Mjk1N1hhblljZVFLbW1rUTJwU0N2aGQ4MFdFc01kMTNZVkpVYkJuYWVFOGtKaVpfOUxkNUxIdW5Eb1BhRndIWjdsS1N2T09iMGhsdk4tYmNiRXZhQ19jR3dzNVJfQ01RRDRyQk1OcWxLY3VhUExzRUlCUnBoTzVMWHhTYm5adjJfWW15bE5mem0yc2FkS3YzUHgzdW9Idk0?oc=5",
+   "date": "2026-12-19T19:25:15+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -22632,326 +22696,6 @@
    "link": "https://www.fiercebiotech.com/biotech/anthropic-extols-ais-drug-rd-potential-including-risks-mammoth-ipo-filing",
    "date": "2026-10-26T18:53:58.624819+00:00",
    "snippet": "Artificial intelligence giant Anthropic is pushing deeper into drug discovery, building its own molecular biology lab and investing in research that could eventually produce drug candidates, according to the company's blockbuster IPO filing.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f8a67c680be6",
-   "source": "Endpoints News",
-   "title": "WuXi AppTec raises revenue forecast again in the face of DOD court case",
-   "link": "https://endpoints.news/wuxi-apptec-raises-revenue-forecast-again-in-the-face-of-dod-court-case/",
-   "date": "2026-10-26T17:43:52+00:00",
-   "snippet": "WuXi AppTec's dispute with the US Department of Defense over its designation as a Chinese military company isn't standing in the way of its performance: The manufacturer raised its 2026 guidance again and is accelerating ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "19f70ebd72be",
-   "source": "Google News: biosimilar",
-   "title": "How the biosimilars user fee program supports competition and patients - PhRMA",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFNmNmJsTjVkbHdFYzFEUnBoT051cnlxcVpuUi1kX3dqT2ZqcHZUaXYtRVdRUWJfQ0tQTEU4dTFCUzYzazY4YmtBZzhIUUl4UE40RDRnZEVFWC1pZDFNX2lEc1BWaWFUZnp3WEhyY1hVRHlNSUhmb3FEOGpMb0VaVmxla1o2TDV4T2hDM1hSdjAwWEh3NFFwQg?oc=5",
-   "date": "2026-10-26T17:24:40+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0e01c1584f8a",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz stock trades 4.16 percent above its Xetra close - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1pid1pLREc3TVM5NW1fVGNTOGhsRUcwbndkbXhaNFlNc05zUDZTdUEydjllR3BINVphRjhIR3N3ei1VUVBJNmhtLU9KTzYyMVktSG5mRllsdlp3RHRobDFIay0wVlMwRGFGZWROM0o5RUhXT01xMEZ0RWJHbW5UM1FFak9yaG55OFlhTXF0eEZCR0JQSy1Cd2RZVWFUNHBKb2d1bDZUY1UyNHA3NjVMcUpRRjgtTHda?oc=5",
-   "date": "2026-10-26T16:27:49+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
-  },
-  {
-   "id": "cb3e7c7b79d7",
-   "source": "Fierce Pharma",
-   "title": "ESMO: In sac-TMT’s first global phase 3 win, Merck sees ‘pretty consistent’ data with China",
-   "link": "https://www.fiercepharma.com/pharma/sac-tmt-first-global-phase-3-win-merck-sees-pretty-consistent-data-china",
-   "date": "2026-10-26T16:09:21.389490+00:00",
-   "snippet": "As a cornerstone of Merck’s post-Keytruda oncology strategy, sac-TMT has cleared a clinical milestone. In its first global phase 3 win, the TROP2 ADC delivered results that are “pretty consistent” with earlier China data, according to Merck’s head of oncology clinical ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "318d10261e4c",
-   "source": "Fierce Pharma",
-   "title": "Novartis' Rhapsido touts solid efficacy with industry-best safety data in RMS phase 3 reveal",
-   "link": "https://www.fiercepharma.com/pharma/novartis-rhapsido-touts-solid-efficacy-industry-best-safety-data-rms-phase-3-reveal",
-   "date": "2026-10-26T16:09:21.389490+00:00",
-   "snippet": "In new data from Novartis' Remodel-1 and Remodel-2, Rhapsido's safety profile helped compensate for its solid but lower-than-expected efficacy data in RMS.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "f592ff7788e8",
-   "source": "Endpoints News",
-   "title": "Roche’s changing plans show how MFN is complicating European drug launches",
-   "link": "https://endpoints.news/roches-changing-plans-show-how-mfn-is-complicating-european-drug-launches/",
-   "date": "2026-10-26T16:06:38+00:00",
-   "snippet": "Roche will seek European approval for its promising new breast cancer pill giredestrant later than it once expected, highlighting how US drug pricing pressure may be affecting pharmaceutical companies’ launch strategies elsewhere. As recently as ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8ebcf06b763d",
-   "source": "BioPharma Dive",
-   "title": "BioNTech, DualityBio say ADC had ‘modest’ benefit in breast cancer study",
-   "link": "https://www.biopharmadive.com/news/biontech-dualitybio-modest-results-adc-breast-cancer/839574/",
-   "date": "2026-10-26T16:06:00+00:00",
-   "snippet": "The companies said the findings suggest the treatment has a “limited” impact in HER2-low breast cancer, an area where AstraZeneca and Daiichi Sankyo’s Enhertu has already set a high bar.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "dae17f6ef974",
-   "source": "BioPharma Dive",
-   "title": "ESMO ‘26: A cancer vaccine debate, Roche’s KRAS progress and Amgen’s ‘unprecedented’ data",
-   "link": "https://www.biopharmadive.com/news/esmo-2026-intismeran-melanoma-imdelltra-divarasib-kras-g12c/833921/",
-   "date": "2026-10-26T15:58:00+00:00",
-   "snippet": "At one of the year’s premiere meetings for cancer research, melanoma vaccine data hailed by researchers sparked a share sell-off on Wall Street, while a lung drug received a standing ovation.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "61f264d45f05",
-   "source": "Endpoints News",
-   "title": "Beyond cancer vaccine, how did Merck’s oncology pipeline do at #ESMO26?",
-   "link": "https://endpoints.news/beyond-cancer-vaccine-how-did-mercks-oncology-pipeline-do-at-esmo26/",
-   "date": "2026-10-26T15:49:12+00:00",
-   "snippet": "MADRID — Much of the coverage on Merck at the European Society for Medical Oncology congress centered on its Moderna-partnered cancer vaccine trial. But the company is actually at the meeting with more than two ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "96bb187de85a",
-   "source": "Fierce Biotech",
-   "title": "Lycia leaps onto Nasdaq with upsized $318M IPO as Windward breezes toward listing",
-   "link": "https://www.fiercebiotech.com/biotech/lycia-leaps-nasdaq-upsized-318m-ipo-while-windward-also-plans-listing",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "Lycia Therapeutics went public with an upsized $317.5 million IPO on Friday, while immunology-focused Windward Bio is hoping to catch the same tailwinds.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b11ee4f3c559",
-   "source": "Fierce Biotech",
-   "title": "ESMO: Why Incyte sees itself ‘neck and neck’ with RevMed in KRAS G12D pancreatic cancer race",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-why-incyte-sees-itself-neck-and-neck-revmed-kras-g12d-race",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "Incyte has pointed to a spread of phase 1 data for its KRAS G12D inhibitor as evidence that the company has a worthy rival to Revolution Medicines in this increasingly competitive cancer space.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "02eb10f42a8e",
-   "source": "Fierce Biotech",
-   "title": "BioNTech sees ‘limited’ benefit to ADC after phase 3 reveals modest efficacy, ILD cases",
-   "link": "https://www.fiercebiotech.com/biotech/biontech-sees-limited-benefit-adc-after-phase-3-reveals-modest-efficacy-ild-cases",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "BioNTech has reported modest efficacy and unexpected safety findings in a phase 3 breast cancer trial, leading the company to conclude its HER2-directed candidate may offer limited benefits in the current treatment landscape.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a0dc6d27eb6c",
-   "source": "Fierce Biotech",
-   "title": "BMS sheds light on patient death in CAR-T trial, wants to get program back on track",
-   "link": "https://www.fiercebiotech.com/biotech/bms-reports-patient-death-ms-trial-not-related-earlier-zola-cel-trials-pause",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "Bristol Myers Squibb has shared more details with Fierce about the death of a patient who received the pharma's investigational CAR-T in a multiple sclerosis trial.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c32ca8e7eda6",
-   "source": "Fierce Biotech",
-   "title": "ESMO: Genmab posts phase 3 win for Elahere rival, ahead of ‘very interesting’ data from Merus buyout",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-genmabs-phase-3-win-elahere-rival-ahead-very-interesting-data-merus-buyout",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "Genmab may have arrived in Spain with updated data from a pair of phase 2 studies from the main prize of its Merus buyout, but the company had bigger news to share.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1d4b4732ef00",
-   "source": "Fierce Biotech",
-   "title": "ESMO: Tango trims headcount after impressing analysts with ‘highly synergistic’ RevMed combo",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-tango-dances-phase-3-analysts-hail-highly-synergistic-revmed-combo",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "Tango disclosed a 14% reduction in headcount even as the company shared more evidence that its PRMT5 inhibitor enhances Revolution Medicines’ Rasonque.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6511208154fc",
-   "source": "Fierce Pharma",
-   "title": "Biopharma Companies Must Break the DMTA Linearity",
-   "link": "https://www.fiercepharma.com/sponsored/biopharma-companies-must-break-dmta-linearity",
-   "date": "2026-10-26T14:51:59.230235+00:00",
-   "snippet": "Reimagining DMTA as a connected network gives scientists the flexibility to act when needed, with context retained across every decision",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "86d1c27285fb",
-   "source": "Endpoints News",
-   "title": "Aspen, Bambusa target $135M IPOs; AstraZeneca vs. Takeda in gastric cancer ADCs",
-   "link": "https://endpoints.news/aspen-bambusa-target-135m-ipos-astrazeneca-vs-takeda-in-gastric-cancer-adcs/",
-   "date": "2026-10-26T14:40:47+00:00",
-   "snippet": "Plus news about Hutchmed, Johnson & Johnson, Jazz Pharmaceuticals, Novartis, Roche and Oruka Therapeutics. Aspen, Bambusa both eye $135M IPOs: Aspen Neuroscience plans to sell 9.38 million shares {$ASPE} between $15 ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6677a5d6998f",
-   "source": "Google News: biosimilar",
-   "title": "Christine Johnston on biosimilar interchangeability and PBM formularies - Managed Healthcare Executive",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzkzSUE5VHo5bVA5YV93SjI0ZjNQV2dOZG1pNWx1amtuSnRHbG9CMXViTzRJY1hDVklnN1JKb2VWSkhURm01YmFjSWk1UWNBRjdycDlLUHVfbzRNTVdoTE0zV0NULVdpTS1CQVpGR2FrZ21uTVc3aHVJZUpVUV9BNjNTZVdmUl9oeDE2aFJrbk11NlZ3MDZOZVJOMllOLVBNVm9xMXJ5OUJ2bGlfR2ZoZ2JR?oc=5",
-   "date": "2026-10-26T14:32:59+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "cb3b4bb7b6ab",
-   "source": "Endpoints News",
-   "title": "#ESMO26: SystImmune/BMS and Hengrui detail data in EGFR-mutant lung cancer",
-   "link": "https://endpoints.news/esmo26-systimmune-bms-and-hengrui-detail-data-in-egfr-mutant-lung-cancer/",
-   "date": "2026-10-26T14:11:34+00:00",
-   "snippet": "MADRID — Several drugmakers with antibody-drug conjugates are jockeying for a spot in EGFR-mutant non-small cell lung cancer patients who progress after AstraZeneca’s Tagrisso. And it seems that the most intriguing results are coming out of ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "eea4d2fcae5c",
-   "source": "Endpoints News",
-   "title": "Lilly’s music-loving, intense lead dealmaker knows what he wants",
-   "link": "https://endpoints.news/lillys-music-loving-intense-lead-dealmaker-knows-what-he-wants/",
-   "date": "2026-10-26T14:05:43+00:00",
-   "snippet": "Twenty-two years ago, in a theater on the bucolic campus of Princeton University, a sophomore named Jacob Van Naarden portrayed the gambler Nathan Detroit in a production of the famous Broadway ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8d27aab8f62e",
-   "source": "BioPharma Dive",
-   "title": "Another autoimmune CAR-T death; Treasury zeroes in on China deals",
-   "link": "https://www.biopharmadive.com/news/autoimmune-bristol-death-treasury-china-gilead-pepstar-zymeworks/833901/",
-   "date": "2026-10-26T13:59:35+00:00",
-   "snippet": "A patient who received Bristol Myers’ zola-cell died 44 days later. Elswehere, Gilead paid nearly $1.3 billion for a potential threat to J&J’s newly approved psoriasis pill.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "35d2f0c1bc8a",
-   "source": "Google News: biosimilar",
-   "title": "Oral Biologics & Biosimilar Drugs Market Demonstrates Long-Term Growth Potential At 13.3% CAGR - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdV9IMjJRblByOF9jQlQ3eTEtWmZJREZiSElrRmVoS2Frbl81WklPZWxuZk41aEFSTjF0eXJkZThfdnNpZzZBYzg4VnRnZFlpYV9ET3ppVW1oMHNnREh3UXo3djRpWlg1dXdjWE1ScHNqSExyUjlzeWdiaF9ZUC1HQWl1SVF4bkg4Vy1OMEpFRlg?oc=5",
-   "date": "2026-10-26T13:45:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "483e63bc792a",
-   "source": "Google News: biosimilar",
-   "title": "Oncology Biosimilars Market Report 2026 Market Outlook Supported By A Forecast 13.5% CAGR - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTI4ZDVhcHNjS3E1MkhsSG9zdGhuZGoxeVFYU3J6RjdSY1d5dlRiLV8xNW5heko0bGhJWEZtWmdpeWtjOXhvZUNiOHZaM3dDNmVRX2dTb0ljM3Rfc05pdEkxZkozVlB4XzUzR0E4ZlMzMnFFVFZFNnplLVJHNTdaT2FYY1loZ1dxVEFJWXh0TjBrVHd0?oc=5",
-   "date": "2026-10-26T13:44:48+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7eed9061795e",
-   "source": "Endpoints News",
-   "title": "Corxel to take oral GLP-1 public in the US via SPAC",
-   "link": "https://endpoints.news/corxel-to-take-oral-glp-1-public-in-the-us-via-spac/",
-   "date": "2026-10-26T13:14:17+00:00",
-   "snippet": "For the second week in a row, a drug developer is going public via a special purpose acquisition company (SPAC), the blank-check vehicle that had faded out of favor but now appears ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5d47299c8a96",
-   "source": "Google News: biosimilar",
-   "title": "BioSim asks the parties for electoral measures to strengthen the use of biosimilar medicines - Demócrata",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHBLYmNoSVdwUmhzVWtKYUM4ZFVYc3o4RldNNzJlU2dEUHp2d3piNEVpdDQ2T2RlSGU4RFM3UUdXSTdJSmowYmdCc0RRN042eERyMjhsaVZxR2tnUzR1bmN0cVFYNGp0MXNpYVlLT1JoUThHTGdmZ3VVb0p4a19PaElvMTRiNTVYUF9SajNYNzUweXM2cFBQMHdMTF95amZoVkVMOUx6UHZRMEQwODFSNTAzbGo1NThQSVE2VERfZ29oVkNWMHlF0gHMAUFVX3lxTE9ydU5MU0xlUjNOWjRZNUhqNWtSWmRrbkRGS18wa09NQV9acndYTHJJOEpod081RnBNVXFHa3FLTmlHMG5ubzlEZzU2WDRJZ1ktM2NmZmxzN0pvUGtfRkdRLVRtVEhtaWs2b3NTd3JrNFE1WjhwQS0wajc5Z0lIUWVNbGxaSkFBeTY1eE5faE04LWViQXpwX1JycW8xTDhrT3Y0clBvTU9xODNiRFp6ZUFDcXp5S0JaNFpnRFo5SlVCU3A5VENsNHdrb0NwcA?oc=5",
-   "date": "2026-10-26T13:01:48+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "4a4ed3236827",
-   "source": "Google News: biosimilar",
-   "title": "Bio-Thera Announces NMPA Approval of BAT2306, the First Secukinumab Biosimilar Approved in China - PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd2FkemRxS2NsM0RRVlM1R2hHSzY1cU5FbFRzSzNvWVpFSmlGR1pCdFhibDhlelB2Ung3bnVGa0dzUWs5Sk8tR3JLLUdVRklfZEFsNXBvQnh0eGJ1N0hiN3Zkc1FoVWhvMk56eDBfN2hlWDRfT2ZiVllsaFFxbHJJZ0w0eHAyRmUtZlBnVldYVy1IYnZISWV6YzQwTUdsUF9qdEZ3aXFNUXhWZkdMUS1KMDJ2V09MclNxaXVheTg0UVIyenp4MEUxVEZxT0U2dHZYQjVpSFdqMTVLWkZyZTR5X1VpdzhiZw?oc=5",
-   "date": "2026-10-26T12:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Bio-Thera"
-   ]
-  },
-  {
-   "id": "117d61c1c2ed",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Winchester News Gazette",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2xHcGZpLW9pNGE5MDNCdy1uNFo0T2RzN1B0YURqd0k0S29Pd2dGdFRQSjBhYnlGZzdKRHE2emQwOHZ4TFhMMmJBWmc2eHZPcUFNUFdDOU9Td09FOW92QmlxajNLd19aOGhUNGxFMjBJY2dDTTFwUEJXTWZFRUpjMlNVTkVRSWtoV0tZZHVfUFJ0SURMTVJuc2ExeHVqeGVJZVc5SEdodmM2QQ?oc=5",
-   "date": "2026-10-26T11:27:53+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "be4c4bdd8af1",
-   "source": "Google News: biosimilar",
-   "title": "Bio-Thera Announces NMPA Approval of BAT2306, the First Secukinumab Biosimilar Approved in China - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGtaV21WV2VmNmhRckdydGlvRUFQTkZqRUtGUlEwNXZDRDVUbDhDUTJQVFNjYmtrSEdWbEszNjBwdFE0WGM3STRBZFVnS2l5aC1ZX2U2WmV2dUtkZ0hja2JLNDhYTWlYQWRhTlBRbXJ1ZUVjWVFVMjZIYUFWdG5YVFAxSy1ud2o4ZVlRQy1mcnYyUzFkTU9oNTV3?oc=5",
-   "date": "2026-10-26T11:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Bio-Thera"
-   ]
-  },
-  {
-   "id": "6e96c64ecf0a",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Secures Yesintek Biosimilar Stelara Commercialisation Rights in 9 More Markets - Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmw4ZWNNMWExMkxUVDc2dXBfdzQ4Qm1fcG1ld01iTk0yT3dub3VmZW0zN1h4OVJMbTlLdWFIX29hUFhvdXNFX0RVMENIaU5HVGhNYnhfa3doR3JQRTk0aE9QLXFmaGxQSXBRaERKZjRPRVphM2dTaFVoSmtfTHZvQzhsUUpKQjhqeU03UjhzSFI0Y0ZBQlg5TF82eUg4WHlhUE53ZXJNYVM1V1ZabHRxei05NG9tTlkxODlEb1BaUjJZZmJyWEZvNExEb0VlY0RiMEtZRjE3dWbSAd4BQVVfeXFMUDVVUm9DUFBjQXY5M21hUDgzbFREYU5KUzZuZ0pWWUhTQTZILXpheURfQlpITjdGOWY1dWgtc2RzRENmWFFEYW9URlBIbXY0VmN0UlhRbDJ3Mk5DTHJpQ0J5TjlBekxtR1RuTW1QekgxVFNzZ2ktaEI4SS1rVjR3RXdiUU9HOWNIOU1CVkwtckhGeDNtVjVwQURRWVpyUmF5ZG9jOHVwOFo0Qjg5Um82cFBkR2tiVldoZUsyend6bXUxQmd4eHd4a1dQcEdpOTg2T2ZQNnBXSmFuZENrbFh3?oc=5",
-   "date": "2026-10-26T10:57:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "2761e0fca8a2",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Secures Yesintek Biosimilar Stelara Commercialisation Rights in 9 More Markets - Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNVVSb0NQUGNBdjkzbWFQODNsVERhTkpTNm5nSlZZSFNBNkgtemF5RF9CWkhON0Y5ZjV1aC1zZHNEQ2ZYUURhb1RGUEhtdjRWY3RSWFFsMncyTkNMcmlDQnlOOUF6TG1HVG5NbVB6SDFUU3NnaS1oQjhJLWtWNHdFd2JRT0c5Y0g5TUJWTC1ySEZ4M21WNXBBRFFZWnJSYXlkb2M4dXA4WjRCODlSbzZwUGRHa2JWV2hlSzJ6d3ptdTFCZ3h4d3hrV1BwR2k5ODZPZlA2cFdKYW5kQ2tsWHfSAd4BQVVfeXFMUDVVUm9DUFBjQXY5M21hUDgzbFREYU5KUzZuZ0pWWUhTQTZILXpheURfQlpITjdGOWY1dWgtc2RzRENmWFFEYW9URlBIbXY0VmN0UlhRbDJ3Mk5DTHJpQ0J5TjlBekxtR1RuTW1QekgxVFNzZ2ktaEI4SS1rVjR3RXdiUU9HOWNIOU1CVkwtckhGeDNtVjVwQURRWVpyUmF5ZG9jOHVwOFo0Qjg5Um82cFBkR2tiVldoZUsyend6bXUxQmd4eHd4a1dQcEdpOTg2T2ZQNnBXSmFuZENrbFh3?oc=5",
-   "date": "2026-10-26T10:57:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "826d6c455b44",
-   "source": "Endpoints News",
-   "title": "BioNTech, DualityBio ponder next steps for HER2 ADC after 'modest' breast cancer results",
-   "link": "https://endpoints.news/biontech-dualitybio-ponder-next-steps-for-her2-adc-after-modest-breast-cancer-results/",
-   "date": "2026-10-26T10:34:34+00:00",
-   "snippet": "BioNTech and DualityBio are mulling what to do next with trastuzumab pamirtecan in certain breast cancer patients after the antibody-drug conjugate delivered a “statistically significant, yet modest” success in a Phase 3 trial. The drugmakers ...",
    "biosimilar": false,
    "watch": []
   }
