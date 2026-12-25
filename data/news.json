@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:17:51.680314+00:00",
+ "updated": "2026-12-25T10:25:04.188020+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,14 +34,14 @@
   },
   {
    "name": "GaBI Online",
-   "ok": true,
-   "count": 8,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
@@ -53,11 +53,41 @@
  ],
  "items": [
   {
+   "id": "67c2da68a04f",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Receives Approval for Denosumab Biosimilar in Japan - Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1INU52ZUV0R3lUVGlvTG5pSTAwMkYxekxtSWlxS21xZ21qZmxtek5QYTZncWNJOWZSSFVr?oc=5",
+   "date": "2026-12-25T08:21:16+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "5379999cc446",
+   "source": "Google News: biosimilar",
+   "title": "The Oncology Patent Cliff: What Happens When Blockbuster Cancer Drugs Lose Exclusivity? - Onco'Zine",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTHg0cWNhR2lSTnBPMXdPdmFYamVfMnc3Sk5iMVZfVHN3Sy1lTTQ5c0hlUHdDVHgzY3E0MXhnT1BzQWQtbEhSZ1kzTnNZbER0NjR6clgwekZZLTFvQjNEcEtxYWJlY2NhYk1JVXpMMUoyNG9pWHVPQVN4M2thVkhtVkZlSE4xZmtKbzVzOUlERTZGTmxjbjNtS212QWZZOFM0bUs1b0VKLU5fTFJyZkV3bg?oc=5",
+   "date": "2026-12-25T06:30:28+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "f14e349440b4",
    "source": "Google News: biosimilar",
    "title": "Lupin’s Denosumab biosimilar gets approval in Japan - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXdlS2VHdFZrX25zMG9wQ1RqUDd4M3UyZzV5LUJwYTRROEhlS3JrWElYbUxENURYQ20zem9kRUZBYjllblBQd3dxaXRGRTJsQklNd3VtQ0FEbDFEeHA1ZEUxYjVJbWhkRFVwdHlvVjZGZDJpMVRrQ2hhYTdlNWtPYUd3YzF4eVpJdzU0bFZjNzcxUlZiNlZZRG1DaDNpa25BVHBnQ1hwRdIBrgFBVV95cUxPemMtWjZieDZrcFN5S0VpbkZZbGU2TEZJcnFMczFZVzdPQkFMdnhRVW9ERmxQcUIzdl9zLVJpZFhjMVhNOTBaNW1iOXNBUWFvTXV6Y1VLNWhHU2xfaHNubi1LcS02NUVIRDB6aFAyVlI3Xzh5NTYzS2duTVZPM29LYTRMWWVjT2ROVGNnM2hPNFNxbkN2dUJtamw2Yjlfck16czFjMFhqV3NwNHljZmc?oc=5",
    "date": "2026-12-24T17:12:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "22057fb6859a",
+   "source": "Google News: biosimilar",
+   "title": "Four Pharma Companies Breached EU Competition Rules Over Ranibizumab Biosimilar Byooviz: Italian Watchdog - Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUHhBbnNQS2JBYWNLQXBCMkFidGpHMWdRTlFDU1lrSzc0SU1MSjQzV3BEb2ZSTUlHMnlWQmZ2LThnbUdNZlE1cmFkbDh4RFNPNmpjaUhaZU5NcjYzajJfMUhQT2tNSmo0MExhNkc2czJfVXlqVFVTSGNCM0hfNEZVQUJsNjBJYzVMZXVaRWs5YjVQTzFmdk0zWW9td21LN01SdUZNTUN5SjJhcE8wNjRJdkVXYmNRd1d0SlVkb0NsaXVLWmx6WVVYODN3S3VhMDZvMjY0UEdQYmJwNlc2Wm40SE1qMUtYd1pqdTRaa1ZWN0Nrd9IB9wFBVV95cUxQWWhWX3VsT21TZ2VSRy10U0VTZmIyV2lLSkNLT2RueEhOZ0Z4WFpRMVp1NUdoakdseWkyMHhDdU4tbXNVRm00Tkgwem9Dbjd5ZXVNbWJiVTR2Y1ZtRllMYV8zbXFfeEc1TVdGSkFRUEdhNzN2RmlJcWoxODFZRXZXZXdsaE9qNUdDaU05SWdpY2o5ZjZsRzUxbFdsem9oWEV2bUtzVlh2Y0J0MlVUQnFUUHYxWkEtWS05TzRaZ1pQNkFFTlNRLWt3bnIydzAtaHduNGJLeGVuSUpmUXYzaWtoR0JhbTA0cklNa0M3WUdmTjNGM2pUNGtZ?oc=5",
+   "date": "2026-12-24T14:48:13+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -113,6 +143,16 @@
    "watch": [
     "Samsung Bioepis"
    ]
+  },
+  {
+   "id": "bc20f8b8190a",
+   "source": "Google News: biosimilar",
+   "title": "Lupin gets Japanese approval for orthopedic biosimilar, but stock falls - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUdBNkNPeVNHX1I4WUpWanEtOVQ3UU12Nl9Vb3dGOTF3VzNIMkRneFU2RXpZR3Y5QVZZN0tmUloyYXRESW9kVVFoWG5CNEVXaEtUM3ZPU3ltT2FlbnBYbkd1eVlQM3AyRHJiWHAzNG9SRDIzT2lXZkFRUGNHNjU0ME9VbW1pdDJNUzVRaXAyU1huNWRwRTBYZHYwc0FOejFGWUdUdkhSa19NRy1mVFBBSFVSWjRfNUs30gG-AUFVX3lxTE1aR0JJcktLamdQQldkOG15Y1h6eXkzY0QxN2FLZnhxQ2p4eXVidXlyRldKTnZMR3BSdVptZXppb25Tamh3a1lVVmtVQzl5TzU3RVZPVXZBdWlUbzV2cWVpdUg0ejJQbl8xZkZjWWV3eElRNU9TVEpHdzl0U1dsX3ozel9TZ0VGLTdIaWNYdW9abDNzVlpVTWJ5SkU4MFhBbWRPZzhHZU9zSUQ3MU01RWwyUGN0c2hGbXpxU19iS1E?oc=5",
+   "date": "2026-12-24T06:26:57+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "bd068b4e856b",
@@ -225,6 +265,16 @@
    "watch": []
   },
   {
+   "id": "eff5357c5c53",
+   "source": "Google News: biosimilar",
+   "title": "Alteogen files international patent for high-dose Eylea biosimilar formulation - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzI3bWVjVy1DbXNuaG1SSlcxMkMxSVNpUGR1Um1VSDlPNWRHbzBJWDR6Tk5wSm8xRjVpeGw2UkpiOEF2aTg0WFpPbXMxd1JLcEJHRzJXYUVWMF9QY3BDZDA1dkthTTFnQml4TjFreThZNE1IQjBuWkdEWHNYRThHTNIBlAFBVV95cUxNNnJiLTd6UTVFa01KLXdEZ01SeVBMaDFYdFVlV1NyNWtJdUN4VmNkckNzNnozMWJ1TmhfV2Fwd3ZTZWF5SlFPQ1c0SEVfVnVGTEsxeGJZVnN2NmQ0aGZMMXl1MUFmbWs3a1VwN0JTQmI5SlY2SnA0VDFGY3loZ19faHB1VXlWVWFyVFlqdGpiNldJX2xQ?oc=5",
+   "date": "2026-12-23T23:33:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "e36751c7a0a5",
    "source": "Google News: biosimilar",
    "title": "Alteogen files international patent for new Eylea HD biosimilar formulation - 헤럴드경제",
@@ -233,6 +283,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "c8dff909ca41",
+   "source": "Google News: biosimilar",
+   "title": "Samsung Bioepis Turns Biosimilar Savings Into Cancer Drug Push - 한국금융신문",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQWkMyNHRjd0xZOFZQbmVLbkp1cXU1TWpDOHdSYmlUSUc4LUxzVU5oMW1pd2xPMVNBWnZOQTNmSmlFNnRyRU44c1Jta3ByODdDc3puZ050M3FzR3Y4a21RZ1RIc2kyVy1ILUo5dG4weVp0d2hJdUNzVmFuZw?oc=5",
+   "date": "2026-12-23T22:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
   },
   {
    "id": "72b77e78a9ec",
@@ -579,6 +641,16 @@
    "watch": []
   },
   {
+   "id": "2efabcfd7b48",
+   "source": "Google News: biosimilar",
+   "title": "Australian Generics Firms Could Accelerate Launches Without Further Patent Litigation - Pink Sheet",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSjd2c1BUSk9qU1ZtcHh0VU9PU29EMUFUTFFtZzlWaElHbEMwb0t5dXduekRfZ2NaWV9NSWVkbWQ1VHdOWjF2bkhKN0FFNk91WEN0S2F6YjdWb2hINi00aXY2TkhCZzZOeThnaV84eThXeUlJU1ZHQlJ1c3VRXzFJMENOX2xId25BTFF6OFhmWUdrSEF4WS1abno3N0w4aXBkMzZXN0hvckYxQXZNSWtrOVdENFhDRkZmZ0JpU1dkZU1hSDBLNmp3SXFuR1hQSEJraUE1WUhVTnJSSG0wUjd2ZzM5WHZjQ3dFUzlYQXJUaUw1MGRpU1F5aw?oc=5",
+   "date": "2026-12-22T14:19:43+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "405e0dcd2d5a",
    "source": "Endpoints News",
    "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
@@ -689,6 +761,16 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SS2QzUm5fOWZ0bXUzX25USmlOSzRsRGwxRldhbUl3MHdIaWRjUVhwRy0tOFhOSGdtRi1ZdlZ5cmVBQmtSNnpJM1pLZFo2eG9YMHlv?oc=5",
    "date": "2026-12-21T23:58:54+00:00",
    "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "c716b06421cf",
+   "source": "Center for Biosimilars",
+   "title": "Thomas Rainey - Center for Biosimilars",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoOEd4UnpDMWgybzN4czZ1cGNoTDlsOU9VdjE5YUlnUTNjUmUxb01qand1SjA4ckxIeVhVSHpreWdyMkE4eVJqc2tEVEZTME45M0NmUkJzNkJUd2g3U0Q0b3poM28tSVNMTmc?oc=5",
+   "date": "2026-12-21T23:05:01+00:00",
+   "snippet": "Thomas Rainey Center for Biosimilars",
    "biosimilar": true,
    "watch": []
   },
@@ -22872,220 +22954,6 @@
    "snippet": "BioNTech and DualityBio are mulling what to do next with trastuzumab pamirtecan in certain breast cancer patients after the antibody-drug conjugate delivered a “statistically significant, yet modest” success in a Phase 3 trial. The drugmakers ...",
    "biosimilar": false,
    "watch": []
-  },
-  {
-   "id": "f11941f58e90",
-   "source": "Fierce Pharma",
-   "title": "ESMO: Bristol Myers CMO touts ‘5 out of 5’ positive phase 3 trials for bispecific ADC iza-bren",
-   "link": "https://www.fiercepharma.com/pharma/bristol-myers-cmo-touts-5-out-5-positive-phase-3-trials-bispecific-adc-iza-bren",
-   "date": "2026-10-26T09:51:20.132050+00:00",
-   "snippet": "Buoyed by a clean sweep of five positive phase 3 readouts in China, Bristol Myers’ Chief Medical Officer Cristian Massacesi, M.D., is voicing growing confidence in the company's first-in-class bispecific ADC iza-bren, even as the New Jersey pharma has yet to match one China ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "adc8d02df8f3",
-   "source": "Google News: biosimilar",
-   "title": "Pegfilgrastim Biosimilars Market Research Explores Growth Within A $2.65 Billion Opportunity - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTNScFhLVHVMYlpIYW8zelgwUEo2dFg5bHRwN3h2STBsZklicWxlUFNMaTZsTkdUbFk4emkweFBYR2o3cUhjdHdFbEdQTlFnQTNDdm1oWlEtc0YwUlUtNjIxZmtMbWQzRGVYU1dPSW1BckV4c3B0Wkc4bHFReXZIcnd2OExPVFhacTZDd0RDVkw0cXYzekVOTQ?oc=5",
-   "date": "2026-10-26T09:26:18+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6a698957e468",
-   "source": "BioPharma Dive",
-   "title": "The molecule was fine. The moment wasn’t.",
-   "link": "https://www.biopharmadive.com/spons/the-molecule-was-fine-the-moment-wasnt/833616/",
-   "date": "2026-10-26T09:00:00+00:00",
-   "snippet": "Some overlooked medicines aren’t failures. They just arrived before the market was ready.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5e94ddb23431",
-   "source": "BioPharma Dive",
-   "title": "Novel protein and peptide therapeutics",
-   "link": "https://www.biopharmadive.com/spons/novel-protein-and-peptide-therapeutics/833429/",
-   "date": "2026-10-26T09:00:00+00:00",
-   "snippet": "Explore manufacturing challenges and solutions for ADCs, bispecifics, peptides and more.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c4629804e208",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Signs License Agreement to Commercialize Stelara Biosimilar in Nine Markets - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeGxsM3FkNEU2R3pYSGxpYm1mdkxMZ0tSUE01TDh2aHNpWDUwZ2NIZG94SUJDRm1EajhfbDZVeC1mTzBwQlltWEdyOHB4Um9Qa2NKTWg4N1gySkhmZGZrSmNkaHFKOTdYZlh1RDNOV3RCeTNTWHpyU3ZFeHlhdWs0YjZIQWhwU1NPRkZRRUxoYldPZzVxc2pXaEwxU21heS1rdDVjcHM3VlNvdXF3dlFHY3l0bzNvalh6QVFvZlRNM3RhLU5hMzAweVpJVGJjaTZX?oc=5",
-   "date": "2026-10-26T08:23:34+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "f86e8c0cbeac",
-   "source": "Google News: biosimilar",
-   "title": "Biocon inks settlement with J&J arm to launch Stelara biosimilar in nine more markets - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPai11UnhTQ0VKSEdRd1NQNGFRdE9VYmJBclRJRzExTTFSMVBYdlpaQndrTlZqQVpweWpxZmxIZUhERnJLNE04SHMxNVV2cVBISWx0VlJEUkI1NEVaNF9aN3k4TDBKZWRZc1J6bm8wRThENkRCdXNnQ2xGblI3dlFUQl9OUkwybzFYRnM0RlAwOGlQTUZNSzZ2WVZMaFJVZkhYWHl5QUFhYmpudzVpWWN0MjZwT1kwRnVpN1VRSGhab3FhbkpzUmxaX3ZJczFEMU5xbkszX3pUTno2bVBLbjRMejRTZTlnbmc3bkp3R3pOdTHSAfYBQVVfeXFMTjFsemtCeTlaaWlNTG9hWU0xNlc2bVdrTE5rRjl1R3dUZ0JtYnp2ZFMtRTR3X0N2V19PUTBodm5tdWxhYmZxM3FKb1laMUV6bUpnT3ZHTXpoV28wWGlERzg5UWlMa1NaSmVWQzVDQnZuNGd4QWpZV240eUk2Ykt0ak04bnBFMXdLbnNGc20yN1o4dWRSc25sM1E3ei1DRVdsdm9yaktxS0pyQm1nb1RCOHE4RnMxNTVFSEFieElsd3FJT3dYRmRNeC0ydENjQlZiSFlxZGw1QjRuNFVWdURVWlZhdkVxWDJXbjllTldjNHlhUWI0N0Jn?oc=5",
-   "date": "2026-10-26T07:25:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "c9727be6493f",
-   "source": "Google News: biosimilar",
-   "title": "Oral Biologics & Biosimilars Market Trends Support A 21.6% CAGR Outlook Through The Forecast Period - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGlNbjNVcGN0WTNYeEtYTnFiUnlyV083d2YtOV9VMUNOOVZnVWdweDdTcll5ZGhxNFFqRjJNbXVFOEVPdHoxTXFYUEliZ1JWeDl5YmotOTFld080QUY2Tjdzdk9mMk5mNGZpVGx1T0FQb0Rkak42MnFqcWh1anpud2h3ZURNRTY1VkRIR3VBUU1wMTZHMVVqc3UtSE4?oc=5",
-   "date": "2026-10-26T07:19:31+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "f08b409e7418",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Expands Stelara Biosimilar Access To Nine More Markets - APAC Media",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODZtQUFzdkFEN2lIUC1sTVFhNDhPekZkS3JmSFBXMkNwcElrV1l1YzhRUjRMcDVXdEd0ZWs2Z2cyWE5qeHhkQVVTaTRCZzhQWlJIOWVNZzltVVczeWRfQWxvcGwwdzhnaWNpMDgxc3JwQjE0UUZxWnhSYmRzQ2ZhSWx1enNDbGNmWVBKeTFLVk9vYkFyamUwU1Mxclo2elU?oc=5",
-   "date": "2026-10-26T06:11:56+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "32538fe65828",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Limited Secures Market Entry For Yesintek, A Proposed Biosimilar To Stelara®, In Additional Global Markets Through License Agreement With Janssen Sciences Ireland - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON3VZSVJCY3hkU2ZySnBsWERHdFVQRnNOZ3ByX0J2WUNHaVNRN3BpQWpBVk1zQ3lkeTBOS0hWTHlnendwc2dUYVZwcVFHVTYwbHlKd2JwOW04UTFnVmR5Y3UtQTB1aXU4a0dsT25ZcmN5dmVyZUg2ZXdHTjNqRV9GRWFGOG91NlptQlR2eWkyekNQLVFOVk11eDdrVTB0R0RLNFJBWjdXak9HVThyWl9IUy1DV1dKSk4wVlZRcjk5VXEyVk53cVhpdXBCVThNN0lLZVhNYkpHTjZXUV9GUi1uTzhCR2c?oc=5",
-   "date": "2026-10-26T05:53:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "b3334d9c97f6",
-   "source": "Google News: biosimilar",
-   "title": "Biocon secures Yesintek biosimilar rights in nine markets - Express Pharma",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1JhS0dyWUh5NUQ2SU9tSTFaNUl1WmNNZ3B6dmtzWnpSdThfNm5rcXY1QXJKOUVlV1ZkZkI2UVRSZW9NQ1RlMkVfNzhjMjkwc2xjdVA3bG5kUXVrdUR0REJSX0Y3V0JMU2RpLWJMdE9YbWZ6eXZaUlYycFVhT0pvNlNtd0xSYXRvXzFhVExDbEE?oc=5",
-   "date": "2026-10-26T05:31:16+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "d3e14f1dfa7c",
-   "source": "Google News: biosimilar",
-   "title": "Biocon signs Janssen deal to sell $6 bn Stelara Biosimilar in China, 8 other markets - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZFpoX0ZEVlZZTmNoSFBpQ0tMb1ZaUDA2ai03dUdQMm12M0FWclVldzNKZDJIOVk5azZjVG1xWWVWdFh0ek9hZnhSTVJWcWJDMWtkMTVpcGxXX0ZybnFYOTRGcUdNZUh3QjB2aE8teS1wbUdKQ3FZNzV3UkVoYVlkbF9ONmJKX1pxcmhsbGlHbTZsWVdWQzFEVHZkak41ZW1OUHdhUkQwZWlwQUk0T0tsSnExQ09OY0NyRTJCZUdJcmRfZGFhUDVUMVZSZ0JDYmp4UndOV3RCS3NZUdIB4AFBVV95cUxPTlhYNTVMeU8yaE5mS0F1SkF1RDNQWXp3R01odUdLdDFIUW9NVlA4dkwyVFJHMnk3NDdMbS1RVzF5QURwamU0blYzUHUtMnA4OC1xVktfdVpVbUpOcmVaT1ZrNkJnS1k5TE5iVzlSNTRicFpJT1U3QUlPLTFjRndQSS04OGxWdDEtQkNvM3FLSXpFcUlndmJSWWtja25WUVBjYXNnbFFHZmtPblByWS1Vc2wtRVVTMkFzZkN2cmpnZjlUajNEOVFMejZTRjdiX3Nod0lfR09pc0NrRW5HUXk1QQ?oc=5",
-   "date": "2026-10-26T05:02:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "42b4290ee627",
-   "source": "Google News: biosimilar",
-   "title": "Dr Reddy's Bets on Semaglutide, Biosimilars for FY28 Recovery - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTy1nYkpDS1lRRHpWd3dNYVVaNUxMNXoyQjV4QUNzWkZLR1FzeFdneHgxWFpzenlMYUlmNmZBMUxKaFBhcVp4ZmpHYlZMSW5XZE5KNDdud2g0NDFLTENRekxiRkxLVDNseC1IdHlTY3VjYk92RGNQTVRJSHh1MXFWZE8wVm9uZmVLU015VEtoUWlocERmTWo4NkotUHQ5bUxpeFlSbE5ydjNiRmxINGJZcm1ESVEwZW1K?oc=5",
-   "date": "2026-10-26T04:26:34+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "94afd66c9e87",
-   "source": "Google News: biosimilar",
-   "title": "Biocon expands global reach of Stelara biosimilar to nine more markets - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ01odWRrZWNab2lFTGJEN2FqUlloSlZjUC00dTRlN1pOTFR5cWQ4djJabmpOOURHT0dYVF9hOFhRVERGZFZqZDZmZEhvX093YVNneUp2TDlYUXQ1UHhxRHc4cXctVU5Lb1VCNHY1MHJrVTdKR0EtOFNJM0RyNjhsc1BxUnJpRklMcnJfanFtaVBtOFljWXY2dndWaDFhOUZQRFhSTWJNM0QzRDRCZVpIM3JiX0kzZXI3dGQ0eUR4ZVlmUkxOWW03V0J0WdIB0AFBVV95cUxNMjZaTUpUMTZDNG1hSWRzNk1RdVJ6Q3ZwZlQ3X2FSel9qVTZGRUJhczNualhnQWdXc1BhWG41S2ZFQ1F3QnNqa3F0MmNfbE5vZjdFTUtKeUlGLUZJdFNGY3k0cWN0c3ZkTDlKTWJ6UzNObWpvczJRU0FJY2E3em4zbjRIdkIyWUJHOWlXQ2ZMcUtHN3BqaWFqRnhkZ0FLVU54VFRYM2hLaDcwazJhRFU3M1ZkVTlZRGota1cwS2hCTTgzWGVkNE9SVUxUTVpaTVdv?oc=5",
-   "date": "2026-10-26T04:09:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "029b800f8e74",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Gains Approval For Yesintek Biosimilar To Stelara In New Global Markets - Sahi",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV1hjUUltbG1UcjQ0Q1BhWGJKWkpGMWNuOEhRaDJ6cjExajB1RXctcGtnMXdWNElrMDZhVkNnQzlmb0ViSE9UcHpzWU1FRW1XWFNMbjdzbnc0NkRaaG05UnRUaG5tZXc3ZjFxeGliTkpFWE9SQ0J0aE9CZmQyUTN1YVRYSzlyZ1R6U1J6cjJJSWZxanA1MVlRVEZxY3NqMFR5S2FTVVJ0QQ?oc=5",
-   "date": "2026-10-26T04:04:44+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "a04d7aabf8b6",
-   "source": "Google News: biosimilar",
-   "title": "News by CNBC TV18 on TradingView, 2026-10-26 — cnbctv:2b4fe5561094b:0 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04ekxmalBaOU95N3NNZ0sxeVJ1allKNmJGRDBkQTBGcS11emdkUjJUa2hqZkpLaURjNk9WdFZYb2xTNWU5T0ktZkFTUzAtWVpyTC1Jc20xak1hOGt1cDFJWG1NZkNtMHM?oc=5",
-   "date": "2026-10-26T03:28:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "9169f25b29f7",
-   "source": "Google News: biosimilar",
-   "title": "Biocon secures market entry for Yesintek™, a proposed biosimilar to Stelara®, in additional global markets - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcVJodVdQSDlueUd5NnBNN1hKQ2pSdDdJWW1zQmR4c1JfaFRubEhKMkdBY1gtcW5FcG5OaHRwV1NwRXE2ZEVEZ1RjSVppSDFBa0l4YTNoTmhzdFVGenFNWXRUMFFZbDhaZmtucTR5ak96ekhaT3pGd3MtZTlaZmRxc1o3eWlTaTNCSk8zR2lDR1hIUW1SZEdUNkQ0MFFWRlpHd2JidGRENTV4bWZseVBFX0JHWUdIZWZfZDlkcXNyS2pUSHVOS0lZZXBELUhVa0R0Z29QRHNYWEZlS28?oc=5",
-   "date": "2026-10-26T03:13:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "81633c033cff",
-   "source": "Google News: biosimilar",
-   "title": "Biocon secures market entry for Yesintek™, a proposed biosimilar to Stelara®, in additional global markets - Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDBEU3BJdlR0REVIVVluSkRPbHNfMWx0RHIzdzVkOGRGdnpidkt6cnZiNXpPdDBuUnpMdTlNeWNQZEVSbW1yVmpVOFpRX2RQeW1IZ3FFWEl3UlptUTVhODVBODZjLTdvM3czb1ZMOFhIMFFlNGNlUGpwOHBUU19nZm9jZGNCYjlmZGliQ1dHcnptZ016eTBqb1BlcF9yVnAtYVptcWJoNDd2c3hjYVhicGFEdmJ1U2dGWWhDdU5nc3k0WEpxMmFNMXBkMU8wSkhQRFMyY1RB?oc=5",
-   "date": "2026-10-26T03:13:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "637376c42035",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Biosimilar Expands to Key Global Markets - InvestyWise",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmFZWDU1VnJ1TkIzTjVEUENkQ3V4NGlrU0lkUWhpdkk0NURsYl9nREhFY3kyVmUtTlFKa2pFemFOZW5TUE1XV1pwOHM1TmEyVFpTVmFkaVRrc0MwSWtRVDJHbC1aR2RYT09Zd1hNLW5iM0R0a2RSUkFVZzBpN0FMYWNleXFicGRh?oc=5",
-   "date": "2026-10-26T03:00:44+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "ffdca538d37b",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Yesintek Biosimilar Expands to Nine New Markets - Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUG9vcmd4SzZab3VtVGFDc0dpcWVoUG02ZnVUMTBJOUptNnN5SHM0dTU4bnZpM1FoMkZnUUE2WWxlektZVS1QY1ZKOUFoUWp1R3pvenlRVkRSU19iMnNRNUUzdEZTV0hvZzNZWmVmN0tneWpqV19uTVFsZmdpd3liMHFEcjFvZUhkbkR4ZndMdi1jaXhweHZVX0ZsSE5nSUY3NThPTFN6aVUwQ0JxUV9nU0dGeE8xeE8zYUt4Rnpfbw?oc=5",
-   "date": "2026-10-26T02:56:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
   }
  ]
 }
