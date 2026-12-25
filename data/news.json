@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:42:55.791149+00:00",
+ "updated": "2026-12-25T01:17:51.680314+00:00",
  "ai": false,
  "feeds": [
   {
@@ -41,7 +41,7 @@
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -58,6 +58,16 @@
    "title": "Lupin’s Denosumab biosimilar gets approval in Japan - The Hindu",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMXdlS2VHdFZrX25zMG9wQ1RqUDd4M3UyZzV5LUJwYTRROEhlS3JrWElYbUxENURYQ20zem9kRUZBYjllblBQd3dxaXRGRTJsQklNd3VtQ0FEbDFEeHA1ZEUxYjVJbWhkRFVwdHlvVjZGZDJpMVRrQ2hhYTdlNWtPYUd3YzF4eVpJdzU0bFZjNzcxUlZiNlZZRG1DaDNpa25BVHBnQ1hwRdIBrgFBVV95cUxPemMtWjZieDZrcFN5S0VpbkZZbGU2TEZJcnFMczFZVzdPQkFMdnhRVW9ERmxQcUIzdl9zLVJpZFhjMVhNOTBaNW1iOXNBUWFvTXV6Y1VLNWhHU2xfaHNubi1LcS02NUVIRDB6aFAyVlI3Xzh5NTYzS2duTVZPM29LYTRMWWVjT2ROVGNnM2hPNFNxbkN2dUJtamw2Yjlfck16czFjMFhqV3NwNHljZmc?oc=5",
    "date": "2026-12-24T17:12:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f6831dfb6696",
+   "source": "Google News: biosimilar",
+   "title": "Policy Watch: Health-care package with biosimilar boosts clears Congress - Chemical & Engineering News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3l0TUJXai1oMUdjdmZpaGtTOXNYZUtHSG9Zd3JZSnRFRjB6ZnlvcGc2ZmNEeTNEci1OUDlCdE5wMHZVN0lPUUZTMDV3NHRUdFp5WXJ1dGZHMl9zMEQ0RTZleDg4Tzg1QjRoZVdjQWEyazk3MVdNM3lkM0dWdFRIbm56VTBBUG1CNHRVMA?oc=5",
+   "date": "2026-12-24T14:25:44+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -170,6 +180,16 @@
    "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSFNyeHlBTW5SRnZ4Q3ZsdllSR3N5S3R3ZTlUNFQ2VXRSMzNBanQ5dkhCd3pETGJVMEp1Q2RGNmU2VHEwUlNZZGtYUzd6RUZaRVdsNzRoY3gweE4zSGtIeTM1ZUpaODZFM3JJWHEtbG14T3ZIVXNoUjVpQnk5SUgtZE8tbzR0WG9hTHhLdjhYRkVCV1BYdnNZMVFoWTB4NUpFRVRqRTJhVF9saEV0TFV0QkZ3dFgxRlB6T2tyX09oNTl5SDVlRTBTaUpub3kyQllpcXZkQ3Q3M2xEWmFkZlMwcXlIUEFldW9DVU5RT01ONzh3Nm5pY2otTktjUk12NjBmM0xHUmh5Z1p0NjhEbk1pWV9kNVFlaU9MdGtEcVZWbm56US1p0gGqAkFVX3lxTE13dlE2c3AtRzItcjdkTkZ6ay1kZk1FOTlJTlhLRlhmY21LX1UzYzluSUxzYVBGN2hkWVJQY2swT2dBVVV6aVh5WHA5akhaRVNTSkFWdnlVVkQzaVdhODMyMUJxSGRyemVKRGdxVUlndlFzeG5QU3ZpbXdCdE5hdlYwNlN4UnRnbENSUjJ3elFUZEZOWm1xQWwxT2VGRk9WNHg4RUExakFqRHp4dnVsSlVPWlI3bmU3SGpLOVNTZkV1LUZ0UV82bHFId0taSUlmUkt0S1pWc2RqVk5ZRGZrQnJzZnV6djVQMk8yY3pEck55N2lJVmFKdDltUWlwLTBQdTNaOThFcG5RMWxtLUkyQkFBZWt6bEdWUTNuNERkN0JaVUFfN1hDYUlJMlE?oc=5",
    "date": "2026-12-24T04:50:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "4a6045c34168",
+   "source": "Google News: biosimilar",
+   "title": "GNI Group Announces Japan Marketing Authorization for Denosumab Biosimilar - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXBDc0syc3MtMmVISnNoWnNCNUoxY3pWdG5uQWd2NjZWbXoxV0V2UlJWN0ZHajNpWlhNdjZtQlUwR2lWLVowSjFoSXNUaTlTWlN2alphVzU4cjZGOFlrWk5EXzFaUGVQZ3lHZURGTW1NRUtPb3EtVnFETU5HM1l6eFdVeWVkVnhKaUp5dlk2bGpsME1Pc0pjeU5jcjFmbGRTZFR6N0NsNHoxZF9tSnozdUszaEgzQW1yaTd5Ukd1dWNyZThf?oc=5",
+   "date": "2026-12-24T01:32:54+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -671,6 +691,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "3d40bd075aa6",
+   "source": "Center for Biosimilars",
+   "title": "Teva Brings Its Oncology Playbook to Ophthalmology With Jyelei - Center for Biosimilars",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTY3ZHRNZ0VGMlIxWDNRVGFLY1lMSUZYMERETkl5VjR3T0hLcEtvNGhwVlp4cTFEMTNsQVdxcHpHdkk4M3RSTWE5VzlqbTg5d1NNb0tZUnpValQ1VzdnUnBYSUVYaFdxUzU4UV81R3lXaXlhMHE5RE10UlpDVmh6TTVRbTVYdlp6N3VSZHVEV3pXa1JfSFc2NUk2SDMtTVZfSWl0WVJOaw?oc=5",
+   "date": "2026-12-21T23:04:59+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
   },
   {
    "id": "3f10700472ef",
@@ -23054,90 +23086,6 @@
    "watch": [
     "Biocon"
    ]
-  },
-  {
-   "id": "98736aaa3a9b",
-   "source": "Fierce Biotech",
-   "title": "ESMO: BMS’ Massacesi hails ‘very promising’ data for BioNTech-partnered PD-L1xVEGF-A drug",
-   "link": "https://www.fiercebiotech.com/biotech/esmo-bms-massacesi-hails-very-promising-data-biontech-partnered-pd-l1xvegf-drug",
-   "date": "2026-10-26T01:02:08.969976+00:00",
-   "snippet": "Bristol Myers Squibb Chief Medical Officer Cristian Massacesi, M.D., has told Fierce that the latest data for its BioNTech-partnered PD-L1xVEGF-A drug are “very promising,” as phase 3 ambitions ramp up.v",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d8f55160f154",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion lands exclusive US deals for two biosimilars - Aju Press",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rR1pnTER6NUJMc21HQi05bHY2UGxhblVHV2cwR2xFWHlxX29oeDRubmRFa05nRThDT3h2alNrUlJ6WDJrcjJsZlpjV0dVMlE1TXRoUm5tMNIBV0FVX3lxTE1rR1pnTER6NUJMc21HQi05bHY2UGxhblVHV2cwR2xFWHlxX29oeDRubmRFa05nRThDT3h2alNrUlJ6WDJrcjJsZlpjV0dVMlE1TXRoUm5tMA?oc=5",
-   "date": "2026-10-26T00:14:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "52f21c0652e8",
-   "source": "Google News: biosimilar",
-   "title": "Korean biosimilars dominate globally but lag at home, ranking last among 12 nations - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hNnMxbHVEM2xKNjhhMHdqdTNPTzJUZFhKLW8yYlBNTF8zdnc1MHNneEFIazFrWkdjT1BMV0JfWnJDWHh4THB5TDF6c0sybU45dzUtMXE1aw?oc=5",
-   "date": "2026-10-26T00:02:49+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "c97a739d4546",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis Targets 20 Biosimilars by 2030, Eyes ADC and Obesity Drugs - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQzFFdWdIZ1dGdGRWOWlSeXJLYldWdE95ZzdKMlR5WW9HNFQ1M19uYTlGcHdGdEdWMnY4ZHFBSFVPdEQwTFJYeU9FVXUza2RjMW5IU1pqMU4wV182N01DblljUWRDaWJIVjVGNFlXZ3hsUnN1cmJKc1JQTzdoWkJqTkV3aGpsRDhsYVVjSUc4WC10N21XbmpwbmxQZHZVcmh5TmlZ?oc=5",
-   "date": "2026-10-25T22:00:05+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "b785128912d4",
-   "source": "Endpoints News",
-   "title": "#ESMO26: Akeso details ivonescimab's biliary cancer success, drawing Keytruda comparisons",
-   "link": "https://endpoints.news/esmo26-akeso-details-ivonescimabs-biliary-cancer-success-drawing-keytruda-comparisons/",
-   "date": "2026-10-25T21:43:13+00:00",
-   "snippet": "MADRID — Akeso on Sunday spelled out by how much its Summit Therapeutics-partnered PD-1xVEGF bispecific improved survival in a late-stage, China-only biliary tract cancer study, in one of its early moves to find success beyond ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6de5f87e6e1d",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilars Cost Less but Remain Underused in South Korea, With 33.1% Uptake Lowest Among 12 Countries - 헬스조선",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUFl3VklMc2ZkckFNWGRValptUzJnWm5WSktjU0NYTEJkNTZ4TUVJaTVNOUhKSnRpbVlkTHRXRmx2WHpQR2t3b2NZSkpydVhmc0U4Rm5LTGxWaGI2S09zQk8xRkRRSkQwSDZ6ZTc2ZGZZSmJXUWFOMjhkWHdIdmxQaWY1amh6aHVMTkE?oc=5",
-   "date": "2026-10-25T21:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b69762e274e8",
-   "source": "Google News: biosimilar",
-   "title": "Dr Reddy's bets on generic semaglutide, biosimilars - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNZDRBWUlFSFJ3ejFQYU9NdlE3UGMydVlWRWZPdk1SN21yMjRfSkNBYlhSUkZFdnRSQWM2V0w2ZUtBMXRxcEdsMVJhM25sODNnQzBrVHhWcWxoMkh2UDkxVEpZcnhfWE5sOFBoMUNKYjBJZHJCWFNoNkVFMVpvQVpwYV9hYjNwSm1vYURhNzhMOVUxQ2hORXdOZXFQZmoxTzFRSWpETWVBNWpsZHItZ2JrTjRYZ0N1RW9fUEdsWDY1dVd4Qk9wM2FJMnloeG5nR2VXcFQtYTlXQnN2eWh2MkhKWnZjWU52Zjh4a2NBQW13SHpFSjJyN3JjdnE3SXM3YVh0aFJOYWhZQWp1bWMzcklIcTYyT1pJeHYz0gGeAkFVX3lxTFBlQVh6QXRzUHJ3aTc4NzlGb0FYQVBwUTlaZTY4amJBWWprTWIxSU1FcGROcWpxMWhEbHEybUpXQ3paeURWVHJ0c2tkMnZGaFc4V3N6MnVpUjFHVmJzV1M2VTBjdUlZQUVrMWtOZGhWX1Npem9pT1hHVjM3XzVnMnpkUVpTc3haUjA0Z2JzeUtZSGJEV1UzNU1tUExoa2NtZkc2VXF2NmlkVnpvNG4xekFkT21SdWFFWjkzWDBGQnBRV0ljZU5fS0VwQldweWJnWDJWbEYxU0t0dEVwVDVlaG4tMXZQOFNtcktCamhNdzhBQ3BFNUwzaFl3VDJ3YVhNcnRUSF9IVXFVVmpjRGlNOFVuTEVOTjZLQ19yTU9WMmc?oc=5",
-   "date": "2026-10-25T19:49:21+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3108b03d05fa",
-   "source": "Google News: biosimilar",
-   "title": "Dr Reddy's bets on generic semaglutide, biosimilars - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQk1FSmxKNVdEdEFWdmpNaDQ0OVYzZGJxTGJmZXNRV2dPMUVhRkhpS1FpRktPYi1wT1U0MjVvemVkRzdwOFRpVUdJR3htblIwSkRfUlR0d2NJVFlwTGt4cGswSE1aZ0t1R1RVZHUzTUxNaXY1cmNoZnktS2pfdEUzUW5NR1RzN0o1bjFZMFpVcTBLeWFFeDg1UGh1ZTk2M3YxNFhGN25mYWFDeFFNVlA1VXgxZU5VTlU3SV9lXzdra3U4T1lOc2xMeEdfSjAycXpsQktSNXhRZUtETm1RSUVzUUFkYmpKUHNTTEoxeW10ZEs0M2dyNHZGUFJQTWRSMFZlZmVVd1F0SllTZ9IBngJBVV95cUxQZUFYekF0c1Byd2k3ODc5Rm9BWEFQcFE5WmU2OGpiQVlqa01iMUlNRXBkTnFqcTFoRGxxMm1KV0N6WnlEVlRydHNrZDJ2RmhXOFdzejJ1aVIxR1Zic1dTNlUwY3VJWUFFazFrTmRoVl9TaXpvaU9YR1YzN181ZzJ6ZFFaU3N4WlIwNGdic3lLWUhiRFdVMzVNbVBMaGtjbWZHNlVxdjZpZFZ6bzRuMXpBZE9tUnVhRVo5M1gwRkJwUVdJY2VOX0tFcEJXcHliZ1gyVmxGMVNLdHRFcFQ1ZWhuLTF2UDhTbXJLQmpoTXc4QUNwRTVMM2hZd1Qyd2FYTXJ0VEhfSFVxVVZqY0RpTThVbkxFTk42S0Nfck1PVjJn?oc=5",
-   "date": "2026-10-25T19:49:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
