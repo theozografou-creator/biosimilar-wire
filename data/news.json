@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:39:04.923408+00:00",
+ "updated": "2026-12-26T21:45:58.753271+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": true,
-   "count": 9,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Center for Biosimilars",
@@ -274,6 +274,16 @@
    "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSFNyeHlBTW5SRnZ4Q3ZsdllSR3N5S3R3ZTlUNFQ2VXRSMzNBanQ5dkhCd3pETGJVMEp1Q2RGNmU2VHEwUlNZZGtYUzd6RUZaRVdsNzRoY3gweE4zSGtIeTM1ZUpaODZFM3JJWHEtbG14T3ZIVXNoUjVpQnk5SUgtZE8tbzR0WG9hTHhLdjhYRkVCV1BYdnNZMVFoWTB4NUpFRVRqRTJhVF9saEV0TFV0QkZ3dFgxRlB6T2tyX09oNTl5SDVlRTBTaUpub3kyQllpcXZkQ3Q3M2xEWmFkZlMwcXlIUEFldW9DVU5RT01ONzh3Nm5pY2otTktjUk12NjBmM0xHUmh5Z1p0NjhEbk1pWV9kNVFlaU9MdGtEcVZWbm56US1p0gGqAkFVX3lxTE13dlE2c3AtRzItcjdkTkZ6ay1kZk1FOTlJTlhLRlhmY21LX1UzYzluSUxzYVBGN2hkWVJQY2swT2dBVVV6aVh5WHA5akhaRVNTSkFWdnlVVkQzaVdhODMyMUJxSGRyemVKRGdxVUlndlFzeG5QU3ZpbXdCdE5hdlYwNlN4UnRnbENSUjJ3elFUZEZOWm1xQWwxT2VGRk9WNHg4RUExakFqRHp4dnVsSlVPWlI3bmU3SGpLOVNTZkV1LUZ0UV82bHFId0taSUlmUkt0S1pWc2RqVk5ZRGZrQnJzZnV6djVQMk8yY3pEck55N2lJVmFKdDltUWlwLTBQdTNaOThFcG5RMWxtLUkyQkFBZWt6bEdWUTNuNERkN0JaVUFfN1hDYUlJMlE?oc=5",
    "date": "2026-12-24T04:50:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d5acdb036402",
+   "source": "Google News: biosimilar",
+   "title": "[2026 Year in Review] Korean drugmakers make gains but face hurdles in global drug development - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JR011eENZeGRIWlprM0F3c2VUZkx0Ui1UN2hmWE5Ra21xeHZ1LXprNDZJdWRnZm12QllSMWFSSkNSLW55Q090NzRhclZtYnM5U3AzTjZjSUZKLW9xcXgxRUw3eHBjZjRpQmNOUFBR0gFyQVVfeXFMTlE3d2JEWjltVkFwODJTN3o2UzdFS2JsX2FUTUxQYjNKbnNyVll5M1pFQXdyUzNqMnIzREpxSmVfcGpERHVtbW9wZ29BeW4wcmpCV012LV9mbE1nTE82RS02MWtmRGxZcjA5UXZjMkZTeG5B?oc=5",
+   "date": "2026-12-24T04:26:11+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -794,6 +804,16 @@
    "date": "2026-12-22T11:45:36+00:00",
    "snippet": "The FDA has bestowed priority review on Merck and Moderna’s mRNA cancer vaccine intismeran autogene, teeing up an approval decision in melanoma by June 28, 2027. The partners submitted the candidate as an adjuvant therapy ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "325b449c5191",
+   "source": "Google News: biosimilar",
+   "title": "Off-Patent Medicines Slighted By New 2027 VPAG Rates, According To Medicines UK - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZk16V0I5Ny1XMkhQSmRfWGV6NXg4cWptMUZGT1U2emFUdkdpdVFtWVdUeTNkSUVLR2NhWDVVenlTVnp1MlhKUk9EN1dGNTczSjhvNS1yN25ocmFqUWV3ME1NZlJhT0pCcndXM3VvLXpfcGtQOE5QZEo2dnpEbjVmLWROcVIwNmVWTUkyT2txRFNrbV93ZnVoNUQwb0xYUEJiRXZNd0hubThpNWg0dnBtQUNpeHlUN3BVZ3VTSU1ySU5kWmRBMjV4d0xHb0hjOVgzT1NOdW91NkNBdjZhTFcxOUF0bDNUV1ZXaHRxLWJERGEzZHdQdHE2TmhBZUlVVmpzN3c?oc=5",
+   "date": "2026-12-22T11:31:06+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -22003,150 +22023,6 @@
    "date": "2026-10-27T21:54:00+00:00",
    "snippet": "",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5f0721b87e12",
-   "source": "Fierce Pharma",
-   "title": "Vanda eyes GLP-1 nausea indication with Nereus phase 3 win in hand",
-   "link": "https://www.fiercepharma.com/pharma/vanda-eyes-glp-1-nausea-indication-nereus-phase-3-win-hand",
-   "date": "2026-10-27T21:42:35.936913+00:00",
-   "snippet": "Vanda Pharmaceuticals secured a phase 3 win for its motion sickness medicine, Nereus. The drug reduced GLP-1 related vomiting by 27% for patients on Wegovy.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bd6a827b807f",
-   "source": "Fierce Pharma",
-   "title": "Teva telegraphs 61 job cuts amid plans to close 'underutilized' New Jersey plant",
-   "link": "https://www.fiercepharma.com/pharma/teva-telegraphs-61-job-cuts-amid-plans-close-underutilized-new-jersey-plant",
-   "date": "2026-10-27T21:42:35.936913+00:00",
-   "snippet": "Amid Teva’s return to sales growth, the innovative-generic drugs hybrid has been taking steps to cut costs in parallel, with the downsizing push now reaching a U.S. manufacturing facility in the Garden State.",
-   "biosimilar": false,
-   "watch": [
-    "Teva"
-   ]
-  },
-  {
-   "id": "179974a7a6d0",
-   "source": "Google News: biosimilar",
-   "title": "Adalvo Acquires Romiplostim Biosimilar Program from Enzene - Contract Pharma",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQajJQSTd1UklXdmgxV0hpdmtfQnNheHFxbTFJWnVlcldpVUs5dWNqQ0Y3SVdoUlIyX2NrTGx2MG1rcFpiRlNlak1TSktlVGQtVGI1dVNhMGhRUENtQk9lMThqb0t3ZW9ucHB1UkV1aU43S0lYRmMzcjhzRjYxVExnbE1fNnJzbVF5TVkzX1Mxc3R2Si1fU256ejJGZmV3Rk4zTU9zWC0zOA?oc=5",
-   "date": "2026-10-27T21:00:58+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5bbbbfc80f95",
-   "source": "BioPharma Dive",
-   "title": "Ferring to acquire next-gen IVF startup Gameto for up to $1.4B",
-   "link": "https://www.biopharmadive.com/news/ferring-gameto-acquire-ivf-fertilo-womens-health/872904/",
-   "date": "2026-10-27T20:53:00+00:00",
-   "snippet": "The buyout hands Ferring rights to a technology capable of simplifying the lengthy and burdensome process of in vitro fertilization.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "da4d23ff291e",
-   "source": "Endpoints News",
-   "title": "Backed by Amish and Mennonites, a new kind of gene therapy company takes shape",
-   "link": "https://endpoints.news/backed-by-amish-and-mennonites-a-new-kind-of-gene-therapy-company-takes-shape/",
-   "date": "2026-10-27T20:52:03+00:00",
-   "snippet": "LANCASTER, PA — This spring, Lorraine and Mark Martin, a Mennonite family with a tax business, adopted a stubby-legged cow named Royal Lite. Lorraine, Mark and Royal Lite all have one thing in common: They ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "794bd1eb6943",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar Makers Join Forces To Fight Takeda Entyvio IP - Law360",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjlJdVhoQmU0ek5vR185UFN6U2V3N05ZbHR4M1ZUOXhvZlgzeDJCcHpTcnE5b2p2TUo4bUhuYTlCTGhYRzVpYlNrN0x6UjlUZzROSU1Pc296ZlNqaTJpUGk1ZGlyUE1QNFpEUTJHUnBDeGlpZERnYlV5akZMNFFod0lyMS1UcW9JTVUxcVRDRFNCQS1wb1FSVW81bDnSAVZBVV95cUxQWnZhSmtFUUJGYnhySHByYWtFRzZ1VmZNZ04wQzd1ZU5lbkJaTExmV0ZLbHZ4bnZpU1A3eHNYNTdCRkJEcURBTGwtejdIMU0teTZlaHJwUQ?oc=5",
-   "date": "2026-10-27T20:33:20+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1be36efbfe5d",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar Makers Join Forces To Fight Takeda Entyvio IP - Law360",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBadmFKa0VRQkZieHJIcHJha0VHNnVWZk1nTjBDN3VlTmVuQlpMTGZXRktsdnhudmlTUDd4c1g1N0JGQkRxREFMbC16N0gxTS15NmVocnBR0gFWQVVfeXFMUFp2YUprRVFCRmJ4ckhwcmFrRUc2dVZmTWdOMEM3dWVOZW5CWkxMZldGS2x2eG52aVNQN3hzWDU3QkZCRHFEQUxsLXo3SDFNLXk2ZWhycFE?oc=5",
-   "date": "2026-10-27T20:33:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "c308136ade2b",
-   "source": "Google News: biosimilar",
-   "title": "Adalvo Acquires Enzene’s Romiplostim Biosimilar Program for ITP - BioPharm International",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0prX1d3OWtGMnVoT2RKTzEwZDVNWWUyTWlZbTZZY184dTZ1cXpNVndMcG5HNFVQc0dONkNWRm1rTmwwREZ5Nk8wOXdqdTNkWFE4dk1oYnRuTlJILTF4MXN5UFdXb2tBRUFodEV3M3pOX0tDbzhUMFBwYlozQVdkM2pzbkZIc0RsZER1LVJUc2Q1SmdCamJyRl84N0lSSGZGcFVxc1FxNA?oc=5",
-   "date": "2026-10-27T19:43:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "de1fe03f57bd",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech (ALVO) Could Be 32% Undervalued After FDA Nod And Eylea Biosimilar Filing - Simply Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV3ZvWi1BT3l0b1NIcEhJVW9jT0llcnA4YXRGOEhTeWNNZzVMQmJLYjNwZTRKb0FzM0dRR01nZnM1MnctaWxfaG1MNlMtUFJxckN5Qk9tMVZCcFZSV3ducm1iT1ppbnRPd0lzUnlSdHZ2a3RReTZKd1VXN1YwVjFNQzZkQnEtSElzR3RRUFJ2RFZQbERzV0R6X1N6YTNpX2xZMGppSGh6SmJ3aFhHYldXZGxDVjV5RUFXQTBvd1RBR1A4dTBvZ2FHazZfaTd4VGxJdXF0aUl6Y1plUdIB3wFBVV95cUxQdnZMTVgyOUxrZlF5eExQdWtWOER2cUxWUU1NbGRYaFFXZ0JQZ1FLMmxVTGNUaFpGSnBtZEFkdnl3YWxGc2RZYVhnX25PWVZiTWxpTGYtTElhZFVvNnpnN3pNWlUtRGo1V0RoaVZSR2xoVVRlRXkzY2t5YTFKRkJtdUVQNmN1SVdEQnlxOWhvbmxzN2d2TkN0NkJOX3FtM294b1l1a01lX3BUaVE1ZnZzd0k4NW1QaTI3MWpsTjJWZk9NemEyZGtWRENrUWhrS1h1cGNoeUMycjE0c01BWGln?oc=5",
-   "date": "2026-10-27T19:26:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "bcdfb5d0312c",
-   "source": "Google News: biosimilar",
-   "title": "Cipla and Qilu plan US Keytruda biosimilar launch around 2029 - NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzRIejVMMzBHeEM2YW9NamsxejB5ZXlpMlhWaGVuYXlodGlCR0laT05kRE9SSkJtNFktcTQyTWlRWEI4SlliUVg2cXFsX19LV2tGSVUyVHlJZzFoOXpIb0JrTTZmd3RTNUxDdU85ZEh2NE5hSnZ5Q0RqRVJaaFFFSFpzQm5yRmp2Nlc3UHE1Um5RWXYzQXNaaVh6SmpiNTkzV2hwbG5nWG9tZzZlSUE?oc=5",
-   "date": "2026-10-27T19:05:47+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "820d027fd90b",
-   "source": "Google News: biosimilar",
-   "title": "Cipla sets sights on first-wave gains from rollout of Keytruda Biosimilar - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQVpYTXllazBmbzdYcVNqdnRhSk9SSDVZendENTM5RFJ6QU9ucElEY3pUZkI1TDFKdGFyY1FIcXo5SkVfai1zenVta05EWHJJYWJpYlhmd1JfdWhHekdDZnhhYUhNTXYzMS1uT19OZkNsX2R6b0ZJUU9RTDltWHdkYy1KM3ZrRmVOaUtISkRuRE1hNnJoZXVBbTdFWERmOHdsM0lKN21aUnRwSzM2VVhaTl9CUzRTNjJ3al9sRjg0TDh3WWJzVjI1alY0YkpMbXNvXzhDOGRwMzZwY1ZlZmdBcTdYZUI5Wkh3ZGh0RjRsZnFYRHNZYkcyZmZWb3NrNkk00gGGAkFVX3lxTFBwUUlNNTZpa0tYekp6cVZzYTRwUUFRX0I0cFJGVThPa20wODh3TmJZT1E1THZGZUFPWkpSbFJFTEoxWGhOdVVYQUMxWWhpbHdOdVViQXRGOTV5Rm5rZ2d1M3dvVnB3bGJsOG84cUwtYktieGZFalVXSXVtR2J5Y1p1a005LVNzWkpOYU5naWNrQktoYm9wYnUyc015NDgxNUVYeHlmZ3dxRGthS1BXXzVjR2lUUVhNME9FcDdROW9sbEM2S1FGQ2dxclJQaU9mMTlDSE1oZ3hzcHFSY1VnMHhfMzlLejNYRTFZbF9hV1JaVUUydXU4S3JJNlU5dmY5NFJGa0N6SlE?oc=5",
-   "date": "2026-10-27T18:51:26+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "dad1aef27782",
-   "source": "Endpoints News",
-   "title": "Draft COINS rules could threaten broad China collaborations",
-   "link": "https://endpoints.news/draft-coins-rules-could-threaten-broad-china-collaborations/",
-   "date": "2026-10-27T18:50:49+00:00",
-   "snippet": "The release of draft regulations from the Treasury Department has spurred an intense debate over the future of China biotech deals, which could be sharply curtailed under the proposal as written. The draft bars US ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4b62d13204d6",
-   "source": "Fierce Pharma",
-   "title": "UCB’s Bimzelx leads pharma’s Q3 drug ad spend, but who will take the annual prize?",
-   "link": "https://www.fiercepharma.com/marketing/ucbs-bimzelx-leads-pharmas-q3-drug-ad-spend-who-will-take-annual-prize",
-   "date": "2026-10-27T18:50:23.721759+00:00",
-   "snippet": "We’re heading into the final quarter of the year, and things are heating up in the drug ad spending space.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "41c69d2c6801",
-   "source": "Endpoints News",
-   "title": "Lilly's ads can continue after Novo challenge, judge rules",
-   "link": "https://endpoints.news/lillys-ads-can-continue-after-novo-challenge-judge-rules/",
-   "date": "2026-10-27T18:23:59+00:00",
-   "snippet": "Novo Nordisk has suffered another setback in its uphill battle against Eli Lilly in the booming obesity drug market after a US judge rejected its attempt to block television ads that Novo alleges are misleading. ...",
-   "biosimilar": false,
    "watch": []
   }
  ]
