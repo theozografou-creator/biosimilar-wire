@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:41:29.989720+00:00",
+ "updated": "2026-12-26T01:08:17.366285+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,11 +53,33 @@
  ],
  "items": [
   {
+   "id": "c5f4496afca9",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy’s Receives U.S. FDA Approval For Denosumab Biosimilars SYBDENSI And FIDONCY - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOanM1aEJydjBLM04waXZjT3dvcmFpUXhYMzlaZVU3a0ZUb1JwVnBrWi0wOVlFcTNVak9tdElLMmZtOXdQTUIxVUtCejFRRXNObnRkTzlQUWdwWUlVcnp5VU54OWhCZVNTaWRnMlVCb2h6THdjWi16eElILTFQUVdHTlhSTEQtcGJiQjYtQXJRY2M4aDkwSkRLcjRTTEtNZWVsZzJUSzhWeG5fSzA0bUxoNjRIazdWT2RKZ0FsTVZvWnRmd2x5allqSW9nLVV4ZjNWRTBoTkZiUTlGbGNrcmkzY1E3cWRQTXJvSHlyUTNIQl9CRFVPY216U04yUU5pUQ?oc=5",
+   "date": "2026-12-25T19:23:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
+   ]
+  },
+  {
    "id": "67c2da68a04f",
    "source": "Google News: biosimilar",
    "title": "Lupin Receives Approval for Denosumab Biosimilar in Japan - Howl.link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1INU52ZUV0R3lUVGlvTG5pSTAwMkYxekxtSWlxS21xZ21qZmxtek5QYTZncWNJOWZSSFVr?oc=5",
    "date": "2026-12-25T08:21:16+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "8454aee6573b",
+   "source": "Google News: biosimilar",
+   "title": "Jordan enacts updated regulations for biosimilar drug registration - وكالة الانباء الاردنية",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVhMMHlEWkwtUDhxbWVLenFGWm1ZVU1NZHFPNkZJemdlWjc0N09waHFlenhnclk0Nkw2SUlJSlRwNGNoZklFeFdiQldCbVRFTXFwSFlXNU44SEpBQ3lfaVV5OW9XWlpxYkw4b1R6bXI3VnlKYUlXbkpoc3l6UE5DVm0zTUUxenVWMFFjdmllRnNTSmhldkVYeERZSXgtc0lqMVQxRGI0ZVJvSFZsZWxsMDNobw?oc=5",
+   "date": "2026-12-25T08:16:10+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -22532,172 +22554,6 @@
    "watch": [
     "Samsung Bioepis"
    ]
-  },
-  {
-   "id": "9244d4143728",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Q3 operating profit jumps 74% on strong sales of high-margin biosimilars - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwdGRVZDcxaEJjbWVnQ2FXMzBwTDNzd0V2RHY5c0syRFZvcHhnNDRDSThZVE84SEI4VTBYRUhQWER0cGNQU2tRRUs1SnptXzMtZ28wRjduUUpvN2JQZzZiM0hHemFGVlhzUlpFNWVR0gFyQVVfeXFMTTBZQjU4YWdBRk9WQzhQYmVmQ1hYZ2FPZ0tNdGtXdkRWTEpkWWZMWXB5cjJJNF9HdVBOTXpKcTJFQkxsYjR6MVczUHpldnRGWUd1MnV6SVdKejU3R0lGbXJ0UG1CZDFPTGpyaWVWNkRjVTF3?oc=5",
-   "date": "2026-10-27T01:06:25+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "74d221e6b010",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion boosts Q3 revenue 53% on high-margin biosimilar sales in Korea - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONVU1WXUxMmdZS0xJMVNJNm5WZXhfQzc1UXlhb1ZVS3oxTHBfM1ROdC1DT2dobjBvY25QUTg0cjZzSnpNUFFaTFlZcW9QLTFpeVAwMUVNaUlBRVFHRWlqc1VlRGlYT1dxYlZXNElHVHdVSUZrVUd2TFAzVTdhal9IStIBlAFBVV95cUxORzhZVkN1eml0clNGQkdNRkd0empMQmx3cGVOal90Z2M1SVdHQjNaeGpiMlQ1UHEyOTVKRGlYT2lBMk1WMS1vN1Jpcm5rWU94Vi1YREhhYjFscVpIZmI1ZXlULWlxWG1heDlwcG03QURDVTh1UElCSmZZanZubDVscTlyUTBhME5iSVExUXcydGlvNFdJ?oc=5",
-   "date": "2026-10-27T00:28:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "897a722bb69b",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion boosts Q3 revenue 53% on high-margin biosimilar sales in Korea - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzhZVkN1eml0clNGQkdNRkd0empMQmx3cGVOal90Z2M1SVdHQjNaeGpiMlQ1UHEyOTVKRGlYT2lBMk1WMS1vN1Jpcm5rWU94Vi1YREhhYjFscVpIZmI1ZXlULWlxWG1heDlwcG03QURDVTh1UElCSmZZanZubDVscTlyUTBhME5iSVExUXcydGlvNFdJ0gGUAUFVX3lxTE5HOFlWQ3V6aXRyU0ZCR01GR3R6akxCbHdwZU5qX3RnYzVJV0dCM1p4amIyVDVQcTI5NUpEaVhPaUEyTVYxLW83UmlybmtZT3hWLVhESGFiMWxxWkhmYjVleVQtaXFYbWF4OXBwbTdBRENVOHVQSUJKZllqdm5sNWxxOXJRMGEwTmJJUTFRdzJ0aW80V0k?oc=5",
-   "date": "2026-10-27T00:28:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "288a7187579b",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis proves Keytruda biosimilar matches pharmacokinetics - CHOSUNBIZ - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnhseGQyQzhWSlhIWEg5NTJFZUlKalpqVEFidUloQ3ZLbHNYU1dyNGRtVHJDWDVxem9YeDU0NFN6Q0xYMjFRaHdMajVRMWg4MHRUS3VQcF9IaVY1NGNkNGZuMnVpSlpSQ3k1a1lDajZ0M0R5MV96YWNHcmRfaGd4X9IBlAFBVV95cUxQcFlXR1luZDlDUlhKT2U5TmVvT055di1hRnBmRDd6Ml9RM3ZsNUZBa1BhTFNNaC1ycC1TQ3hFcjlvX0k1S3lEeVBJcTFDaG1BNV9LcDFicW9rWUp6aWxENmJjWVFrVllCWF8zUUhOdGEzLXRFRUdZSUVCdkRGS211eWk3R25pZW5XRmd4V25uMWl5dUdS?oc=5",
-   "date": "2026-10-27T00:22:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "601895847302",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis Keytruda Biosimilar Matches Original in Phase 1 Trial - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2k2QVhER0s3MzlxOC1aRE5rZTI3T3lKTFJ6VmlPaWhDZktiOUxXZjhuNjVaeHF5eW1zcHFtY2JRbm1JSDRYRDYzSTJsbmhMcnh4NWRzVjA2XzM5MHVpM3FtcnFycjNuck9Mc1JOVjdqbEhBdmtDU3hhd19weExCQVIxMmNoQkYwSTJuMlp5eGFReEtJZmh0T1NiQzBEUQ?oc=5",
-   "date": "2026-10-27T00:21:02+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "ddb1efdbe8aa",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis presents Phase 1 trial results for Keytruda biosimilar at ESMO, confirming equivalence - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13QWVpSzE2MTdBQzFGc2RES25UQUhwMkFiTVp6dlBTaHpIT01tUTRKSWw5TVgxdHE3WndOWnl2ZXBjbDlnenVDLXNJUDZxNVQ2SlZNTVhYYw?oc=5",
-   "date": "2026-10-27T00:01:51+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "23ad34872341",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis presents Phase 1 trial results for Keytruda biosimilar at ESMO, confirming equivalence - 헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mVFpGWDM1eEdiLVhRaFJtcFZJSmtLb2lmOWxFam5XdHNRTF9pb2xhR1hVN1NHci1BTEozUHVvOGJ5cHNxMzNKNzkxVzlteG1TQU14OHVn?oc=5",
-   "date": "2026-10-27T00:01:51+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "c7b01c43b77a",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Biologics Epix Presents Phase 1 Results for Keytruda Biosimilar at ESMO, Demonstrating Equivalence - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfWHZRQ292dHZVSkRyUXBLV0RwdmN5Rk5IaDQ5WHBhZHhJU3JURUFsdS00V2xIQXByeGpPQlotQTlfanNGMURQOFUtUndoSkFKTXRPSV9WX3g1eXZPSi1UWHhwY0JEQ1BFSXg0eVBn?oc=5",
-   "date": "2026-10-26T23:26:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "461a7f8209a3",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis presents Phase 1 results for Keytruda biosimilar at ESMO, demonstrating equivalence - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoNlJmeXdnV2FYcVdfdWhKRV9rbjByb2RQRDJKVUw2ekpndFl6M3Z5ZFhWU2ZxQW5nME1RbWNrZ3FrNXJtNkZWdm1fN3FLTllmWjhSQXEyYXJDbXpQVzg0QUFzaThLV2lBekJGcDltak1rSnBOQWJnRm5jZw?oc=5",
-   "date": "2026-10-26T23:26:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "039b369954dc",
-   "source": "Fierce Biotech",
-   "title": "Boehringer, Microsoft team up to explore digital patient twins for clinical trials",
-   "link": "https://www.fiercebiotech.com/cro/microsoft-bi-team-launch-digital-patient-twins-trial-design-improvements",
-   "date": "2026-10-26T21:40:57.724515+00:00",
-   "snippet": "Boehringer Ingelheim and Microsoft have launched a collaboration to explore the use of AI-powered digital patient twins to improve clinical trial design.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "dc439e86bc3d",
-   "source": "Fierce Pharma",
-   "title": "Pfizer’s Talzenna combo moves up treatment line with new FDA nod in prostate cancer",
-   "link": "https://www.fiercepharma.com/pharma/pfizers-talzenna-climbs-treatment-line-new-fda-okay-prostate-cancer",
-   "date": "2026-10-26T21:40:57.724515+00:00",
-   "snippet": "Pfizer’s Talzenna is now the first PARP inhibitor approved by the FDA to treat men with metastatic hormone-sensitive prostate cancer.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9ae49c6b65d6",
-   "source": "Endpoints News",
-   "title": "Employers accuse UnitedHealth of overpaying medical claims",
-   "link": "https://endpoints.news/employers-accuse-unitedhealth-of-overpaying-medical-claims/",
-   "date": "2026-10-26T20:50:03+00:00",
-   "snippet": "Six large US companies sued UnitedHealth Group, accusing the health insurance giant of overpaying for workers’ medical claims and driving up their costs. Aramark, Whirlpool, Grainger, Kraft Heinz Foods, Ralph Lauren and Sterling Jewelers allege ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3f952eccb070",
-   "source": "BioPharma Dive",
-   "title": "Corxel, an obesity drugmaker, to go public via SPAC deal",
-   "link": "https://www.biopharmadive.com/news/corxel-pharmaceuticals-spac-public-obesity-drugs/872772/",
-   "date": "2026-10-26T19:17:00+00:00",
-   "snippet": "Armed with a $300 million financing and two GLP-1 and amylin-targeting medicines, Corxel is set to become the latest weight loss-focused company to join the public markets.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a5b9147e23ce",
-   "source": "Endpoints News",
-   "title": "Microsoft's AI gives more accurate diagnoses than doctors, study finds",
-   "link": "https://endpoints.news/microsofts-ai-gives-more-accurate-diagnoses-than-doctors-study-finds/",
-   "date": "2026-10-26T19:00:50+00:00",
-   "snippet": "Microsoft says its AI system was around twice as accurate as doctors in diagnosing cases from a medical journal and from emergency room visits, as the tech giant looks to bring AI into clinical care. ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0f9727aca05f",
-   "source": "Fierce Biotech",
-   "title": "Anthropic lays out drug R&D ambitions, risks in mammoth IPO filing",
-   "link": "https://www.fiercebiotech.com/biotech/anthropic-extols-ais-drug-rd-potential-including-risks-mammoth-ipo-filing",
-   "date": "2026-10-26T18:53:58.624819+00:00",
-   "snippet": "Artificial intelligence giant Anthropic is pushing deeper into drug discovery, building its own molecular biology lab and investing in research that could eventually produce drug candidates, according to the company's blockbuster IPO filing.",
-   "biosimilar": false,
-   "watch": []
   }
  ]
 }
