@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:52:07.842960+00:00",
+ "updated": "2026-12-26T17:39:04.923408+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,24 +34,34 @@
   },
   {
    "name": "GaBI Online",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 9,
+   "error": ""
   },
   {
    "name": "Center for Biosimilars",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 7,
+   "error": ""
   },
   {
    "name": "Google News: biosimilar",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 60,
+   "error": ""
   }
  ],
  "items": [
+  {
+   "id": "bcf0270f3e2c",
+   "source": "Google News: biosimilar",
+   "title": "Fourth-quarter 2026 FDA actions in eye care: a recap - Ophthalmology Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdVdzMnBwaG9nY3VUMk1nRFl4ZTdmVEJTR0ZLQlk3eVhXSlNTd05TX05oNzNTYW1ralZvdVZhQzAtQXZ0bHpGenNuaVhwWnlNRlgxdERLOC02ODA0VDhTUlFDblhkQjNONElvZFFBVnNTdTNFRC1lY2ZrR29EbHJWQkM1LXRhNlRVUDhrWC1SZ3hqUEhuOGc?oc=5",
+   "date": "2026-12-26T12:07:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "c5f4496afca9",
    "source": "Google News: biosimilar",
@@ -294,6 +304,16 @@
    "title": "Korean biotech Alteogen files international patent for high-dose Eylea biosimilar - 더파마뉴스",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wRVVVX09reHYyTFp2Qi1CUUQwcDA0Y1BOOEtPSTZzYU5LMXI0RzUxZ3RWLUQ4VERfY0dIR2RpdzJHbDN5M3d2d0pfSV9ZNmszTHotYzNpZy1Idlk0SnJWSUp1ckF0VHA4R2FGaEYwRXdaYzlQQTR3SkZB?oc=5",
    "date": "2026-12-24T00:10:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "fb3325fdf7f2",
+   "source": "Google News: biosimilar",
+   "title": "Alteogen Files International Patent Application for High-Dose Eylea Biosimilar Formulation - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ReW9LMFZubU5hc2NKQVZuZG1CZkxqcUVHX3lnTUs3QktqeHdsYlppS2ppZlZ4Y3l0dTBBZG9qMnFzZW1zLUhWd203cGItMUVDZXRZam1Ba2JLWUhwbEs0cU9jZ20?oc=5",
+   "date": "2026-12-23T23:44:59+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -1053,6 +1073,18 @@
    "watch": []
   },
   {
+   "id": "24aa7c0ab65e",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy's Falls After FDA Rejects Biosimilar Abatacept Application - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94WUV2bWFjcmE2cVd1SEYxVTh5R3I4cDAxYk5tQWJaMFlBTDh3X0llZkhmTGltb2hpNm9KQ1liYmpmSGxQNXR0amVQZ0VXeFBiQnNhQUIyTU9oV2VnYXNrUU1R?oc=5",
+   "date": "2026-12-21T14:43:26+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
+   ]
+  },
+  {
    "id": "b3c038ee9ca9",
    "source": "BioPharma Dive",
    "title": "Senate passes healthcare package in Congress’ final hours",
@@ -1174,6 +1206,16 @@
    "title": "‘We Are Entering A New Chapter’ – CEO Erick Roche On Biogaran’s Evolving Leadership In France - insights.citeline.com",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSnNKSUhqYndDTmU2a25NREN6OXhRS1oyMVdFQzJmc2F5RGVES3BFUFh2RkdHZzQzbmc5VWFNUVRUN25MYV9VTkdYdW0tYjVFeEdhSWd2UVkxQVFyUFdyLXBRLWJlX19iYUJHNGdLNGlxOXNfUHYxbGo5TmhEcnFvcVpkYjViLXZzakhjVUo5bEZHUFcyTnVFdlJKODhkb1ZHejdiUXI0WW5sUkpnWldaSzZZeE8tM0k0U1hDRzROSzgzanh3aklvVlphTHR5UEdBQ3dnd2NEQ25IbVJsQjMwNktoVmlhYTFXVkE4R19NOHRPaUY5ZkFsMnpPbHpKaUExd3VQaF8za0lOR3lEdVFnQ1lyR2o?oc=5",
    "date": "2026-12-21T08:14:26+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "7dd844fdd64c",
+   "source": "Google News: biosimilar",
+   "title": "Dr Reddy's shares tank 5%; Goldman Sachs retains 'Sell' as Abatacept biosimilar delayed following CRL - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRGdxX1QtdWwxUDh2eDhyZF92dmN1Q2xrbDhzVzlaTWhyZzdzTUFTQzZUOTJEYlVXWWM2YUhXWHlZd2JyWEZVQ0ZHWF9wQmhLZURXRFV5X1ZOZ09pQS1OdlhTNzloREVnd1RHWE9jdllBc1p4ZERyRXNwRks5MjJ3cUR0S0tWbDhaUGcyRzVfWTVQZGJLUzBkd3RlZ3FRUXZQMUVBN1d0dHJRRkk3Y0pTeFhHeGJwT0xwVEZMLTJwUGJuaVhmMEpNaW9xN0JSc2hPeHE5eU5yNENpRVNmcWlnUkpOb2hxSk15blFZSlNyRjBuZkhsVmpn0gH8AUFVX3lxTE1QMTdLNm5TdHhCMlVLdHlBTGM4aVpacG5JNUhLTnZqaXY2a1hXZ08xZ3htREZfXzF6OHRpdzJJRFllQTdrUTZmdzJfdHlwWVowd2phYlRjdUpmbEVOR092UHEtTmxpc2tHcnVpaE9BQ0tLQm40ampXNklzVndTb0tST0tBajFtVTB0Z3VjTmt1dUNiWGh6c2Q5eGl0ZXhva3A5WWpMdy0xbjR2dzZxaGFaWUg3NkNpbUJsY3o5RTdGZTFzTXZaVEdHVnA3STR1a0F5WjR1N2dLMlEzVjF0RkY5dEVZbEdVT09lSHA1eklHUTJ2YUw3UV9YTExxaw?oc=5",
+   "date": "2026-12-21T07:49:22+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -22105,346 +22147,6 @@
    "date": "2026-10-27T18:23:59+00:00",
    "snippet": "Novo Nordisk has suffered another setback in its uphill battle against Eli Lilly in the booming obesity drug market after a US judge rejected its attempt to block television ads that Novo alleges are misleading. ...",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "59b91c812868",
-   "source": "Google News: biosimilar",
-   "title": "Xbrane Biopharma Wins US FDA Approval for Lucentis Biosimilar - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekI4YkI0X2sxVS14a1hWTEF4R0xhOS1pRTZDTHVQYVh6VUU4WjRlaGhxOTBld2M1NjNURFotS2Z2VGJuY0dVcmg5emZlT2QxVUxOeFBTZXprWW1DSm55VFJVVjd5bVlvNDR1TUY5X2hodG5PUVRmX3hZajNTRktVTnRHeTBfSmtELWlvaUw4cmtqak1jTDA5SlVJMEhkemwtMDdSeVR2WmJ5UHNYYnFkWnM3TEQ?oc=5",
-   "date": "2026-10-27T16:23:20+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8bf968ec3349",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves Xbrane's Lucamzi, a biosimilar to Lucentis for wet AMD - Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbzVDbGNYa0RHMTdDdjdzZTZrZFBPVTltamF2X3l1Q0xQdG9JUmtvOG9aZkhwLUl1UTd3LU9OMFZTWkJ6VHhSeVcwT24tUEIyQ3BoX3Z5bUQxUExTY2ZtUG5yZWFWQlRacjZ1TERUMFNxV3VhYm9FYkMxd1pmcHdDVUVnenpjT3ZUbXVOQTR6OVNaMDZla283WS1JTHNVOHE5Mmc?oc=5",
-   "date": "2026-10-27T16:12:18+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0a8945361fb1",
-   "source": "Google News: biosimilar",
-   "title": "Japan Biopharmaceuticals Market: 6.5% Forecast Growth Puts - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVEV4UWJrSjYyR2FEN1pydkNKbGFYZjJtUWN3eHY0MmhUMXZzZ0xRQUxIbkZmX0w1WGN0NHppUk5vc0RDZERVdTMtNVV1MHJlcFp6LTRXVVQtdC1qOE1uYVVYcmpUMEdHNkpLZlJ1V2EtWXNqc3BQZUM2QlNyYzdEbENTbnJlR2o3T3dYV3dFMzVEbDV3cDlZ?oc=5",
-   "date": "2026-10-27T16:12:14+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "12dd2d439e97",
-   "source": "BioPharma Dive",
-   "title": "Court rejects Novo bid to block Lilly obesity drug ads",
-   "link": "https://www.biopharmadive.com/news/novo-lilly-lawsuit-ruling-false-advertising-wegovy-zepbound/872856/",
-   "date": "2026-10-27T16:03:00+00:00",
-   "snippet": "Novo failed to prove that Lilly’s campaign — which featured claims of obesity drug superiority — meaningfully harmed the Danish company’s sales, a federal judge ruled.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6808011c1a6f",
-   "source": "Google News: biosimilar",
-   "title": "Inflammatory Diseases Biologics Market to Reach US$157.31 - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3pWcDFnX3RYSmlNa1ZPZFZ0WDNlR0pwQjZ6dEFPakxTT180b1hfSF9mRUo5V3NSOEMxZW1PWWJwQ0MzdUkzWk1oTDVHZDVNRV9PYURycUcyR1NidFB2YzZ0ZEY4M0lWejZpVUQxd2NVY0RTWFpicnh0UmZLM3ZvMk9DRGRzQVFhcFFFWXJ4QmlTSkNNY3VDTQ?oc=5",
-   "date": "2026-10-27T15:58:48+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2a3337b65ee1",
-   "source": "Fierce Biotech",
-   "title": "From RAS rivalries to leaked cancer vaccine readouts, ESMO brought the data drama",
-   "link": "https://www.fiercebiotech.com/biotech/ras-rivalries-leaked-vaccine-readouts-esmo-brought-data-drama",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "Every ESMO conference is eventful, but the drama kicked into gear earlier than expected this year when the eagerly anticipated phase 3 data for Moderna and Merck & Co.’s cancer vaccine were leaked two days before the Presidential Symposium.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "09880ea5627a",
-   "source": "Fierce Biotech",
-   "title": "Labcorp continues acquisition spree as it buys up Millennium Health",
-   "link": "https://www.fiercebiotech.com/medtech/labcorp-continues-acquisition-spree-it-buys-millennium-health",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "Labcorp is acquiring Millennium Health to boost the medtech giant’s toxicology testing capabilities throughout the U.S.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e92a97f36b69",
-   "source": "Fierce Pharma",
-   "title": "Novartis CEO unfazed by high-profile clinical failures, maintains long-term revenue goal",
-   "link": "https://www.fiercepharma.com/pharma/novartis-ceo-unfazed-high-profile-clinical-failures-maintains-long-term-revenue-goal",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "Two late-stage clinical failures of high-value projects have not changed Vas Narasimhan’s projection for Novartis over the next 10 years. Based on early launch trajectory in chronic hives and a positive phase 3 readout in relapsing multiple sclerosis, Novartis has increased its ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "3919604d0704",
-   "source": "Fierce Pharma",
-   "title": "Pfizer heads to FDA with phase 3 myeloma win for Elrexfio",
-   "link": "https://www.fiercepharma.com/pharma/pfizer-heads-fda-phase-3-myeloma-win-elrexfio",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "Pfizer touted another Elrexfio phase 3 win in earlier-line relapsed or refractory multiple myeloma. Next up, the drugmaker is taking the data to global regulators in hopes of a label expansion.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7610dd7091bf",
-   "source": "Fierce Pharma",
-   "title": "WuXi AppTec bucks DOD uncertainty through Q3, lifting forecast for 2026",
-   "link": "https://www.fiercepharma.com/manufacturing/wuxi-apptec-bucks-dod-uncertainty-through-q3-lifting-forecast-2026",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "As it continues to confront a potential existential threat in the United States, CRDMO juggernaut WuXi AppTec’s finances certainly don’t seem to be feeling the pressure.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "eb8f40b52075",
-   "source": "Fierce Pharma",
-   "title": "Eli Lilly fends off Novo’s legal bid to block GLP-1 marketing claims",
-   "link": "https://www.fiercepharma.com/marketing/eli-lilly-fends-novos-legal-bid-block-glp-1-marketing-claims",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "A U.S. judge has ruled Eli Lilly can keep making marketing claims challenged by Novo pending a ruling on a court case brought by the Danish drugmaker.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b27f53454549",
-   "source": "Fierce Pharma",
-   "title": "Regeneron lands $270M in renewed US supply pact for approved Ebola med Inmazeb",
-   "link": "https://www.fiercepharma.com/pharma/regeneron-lands-270m-renewed-us-supply-pact-approved-ebola-med-inmazeb",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "As the fastest-spreading Ebola outbreak on record continues to grip the Democratic Republic of Congo, the United States is taking renewed steps to protect its own citizens from the devastating virus.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "606bbaeadfa7",
-   "source": "Fierce Pharma",
-   "title": "Sun locks in first DTC spot for alopecia areata med Leqselvi",
-   "link": "https://www.fiercepharma.com/marketing/sun-locks-first-dtc-spot-alopecia-areata-med-leqselvi",
-   "date": "2026-10-27T15:51:52.573818+00:00",
-   "snippet": "The new 60-second spot follows Sun’s fashion-forward “Regrowth Restyled” campaign and aims to spark awareness and hope for people living with alopecia areata.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "91c17ddd9337",
-   "source": "BioPharma Dive",
-   "title": "Artiva to quit autoimmune cell therapy work, cut staff after patient deaths",
-   "link": "https://www.biopharmadive.com/news/artiva-discontinue-nk-cell-therapy-autoimmune-patient-death/872873/",
-   "date": "2026-10-27T15:44:00+00:00",
-   "snippet": "The disclosure makes Artiva the third company to recently report fatal events in an autoimmune cell therapy trial, following announcements from Novartis and Bristol Myers Squibb.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1f58d0918bad",
-   "source": "Google News: biosimilar",
-   "title": "Xbrane wins long-awaited FDA approval for eye drug biosimilar - www.lifesciencefocus.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcE5uY0RoZGJxUXVXSTRxc2VIcDVkcG1lakNOb1QtQXhvQkM2YWJvSFFLVjlGUWFoMkNGMk16ZW5XWTZFOXFYQ0lwai03bEIxQzZiOTdzblNTVlJQN3h5TVBHVERXTk4yNjVYa01LcjA5cGZidHVpRXBkSWNxbWVWQTUyeWdUOHlEWGpyNW5JeW5NMUFBeEhTY2tzaW9VeUZkSk5yZlctbXlkLTkxZ3RrcXU2Z3k?oc=5",
-   "date": "2026-10-27T15:32:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b9cce008b24a",
-   "source": "Google News: biosimilar",
-   "title": "Xbrane wins long-awaited FDA approval for eye drug biosimilar - lifesciencesweden.se",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkY5ZFhqNGVGb1hXdWxYei0ybnZiYTQzUEJaTTdhY2RHb09xa3ZfYmlxOEJDZUgwMlpoY0VYeDZtQy1WN0dLbTR3cUk4Qk5GSVRES3VhWXhseUJqcWIxMS1XOXFMVUtVYXIyeDdtVzJBSVNhR1p5NkhVSkxpVFR5cDN6dmw5SzNlbld0cnBsZVZoTkFfWVRmSkhRSDBCb01KV2haS1YtUzkwU3lDSXc0d3ZtYzU?oc=5",
-   "date": "2026-10-27T15:32:16+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bfd32cfbd9a8",
-   "source": "Endpoints News",
-   "title": "Gubra looks beyond metabolism, hopes for first portfolio company this year",
-   "link": "https://endpoints.news/gubra-looks-beyond-metabolism-hopes-for-first-portfolio-company-this-year/",
-   "date": "2026-10-27T15:21:31+00:00",
-   "snippet": "The Copenhagen-based drugmaker Gubra's present is mostly about obesity. Its future will need to be about a much broader pipeline. The company has a portfolio of weight loss drug candidates but is moving into the ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6e47b37dfc62",
-   "source": "Endpoints News",
-   "title": "Artiva to wind down after two patient deaths in autoimmune cell therapy trials",
-   "link": "https://endpoints.news/artiva-to-wind-down-after-two-patient-deaths-in-autoimmune-cell-therapy-trials/",
-   "date": "2026-10-27T14:45:41+00:00",
-   "snippet": "Cell therapy biotech Artiva Biotherapeutics abruptly announced Tuesday morning that it is effectively shutting down and laying off almost all of its staff after two patients died in its clinical trials. Researchers had been testing ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5a5b0ad0ee46",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves Xbrane's biosimilar Lucamzi in the US - www.marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzNKNVFfWGJxdTlXRmNnSWRPd25PWkxpajdBU1Q1X2xJM2IyZXhnSURGZUFHSHlySzdLUWxkd0JjRDNPOE1jRE9oT0JkYldHNUd1b0oyMHlWTkV6aEloV2h6OVhSQzRnSF9tUTAwbzJjWEgtYkpma1ppMmg1b3RER01JU3B6M2RvUDFCbjA3ZmZubFQycmRlMGJoSzBWSTRpLWo2ckxR?oc=5",
-   "date": "2026-10-27T14:45:26+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "be4f01b20770",
-   "source": "Google News: biosimilar",
-   "title": "Xbrane Biopharma AB (XBRANE) Wins FDA Nod For Lucamzi Biosimilar - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUN3NkN4WXcyaWczU0VabldPUFktd3hEZDBwZllaQkpjVHFRc1dQVGwtZU5MRlFjVjhwQ2tsWW9EX1dZdW9oV3NOWmpyNGgyY1FkQ0dEclJKRnFfOWR6bndGR0lFQndrYVBTLTVEVTk5ZlJBaUNnemhMbldRN3lWWVM3OTZMVDJ1NTlOdExPNFVzaWtEOVJzU2VqMnJTX2VRRVlnbmFvYi11c0w2X1Z3VW5BUFJhSTg5Vk1rYUlHMDU2Zw?oc=5",
-   "date": "2026-10-27T14:40:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1df0f3240156",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves Lucamzi™ - biosimilar to Lucentis® - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXlpZDlrelNCNVpQQVM4OVczTFhCWEIxbVZPcHlEdDFkYzA3WG56dm5jY2pDVXRzSGItVjdlVGZLRENUaVc1VGZvd21RbUNqQVVOVHphQkYyTFRwSWFLNmI3YWlnR3NhUDJFcXh0T1MzbTdvTnZRWFNwYmxleFBKTVNNeFNPeDZ0SUZ2TUtzZHliSzdSbm5la05ja1hKX1Vsc0dITDVtTk04S2daQ1E?oc=5",
-   "date": "2026-10-27T14:40:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "766444cdd388",
-   "source": "Endpoints News",
-   "title": "Outpace ends an ovarian cancer trial; Incyte data impresses at ESMO",
-   "link": "https://endpoints.news/outpace-ends-an-ovarian-cancer-trial-incyte-data-impresses-at-esmo/",
-   "date": "2026-10-27T14:38:38+00:00",
-   "snippet": "Plus news about Genmab, Rumi, Prana and Fractyl. Outpace Bio ends cell therapy trial: The Seattle startup canned a Phase 1 ovarian cancer trial of its mesothelin autologous CAR-T, called OPB-101 ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6cf947bcee48",
-   "source": "Endpoints News",
-   "title": "After Makary's FDA exit, biopharma exhales: Signal Survey",
-   "link": "https://endpoints.news/after-makarys-fda-exit-biopharma-exhales-signal-survey/",
-   "date": "2026-10-27T14:04:06+00:00",
-   "snippet": "When Endpoints Signal released the Q3 Biopharma Sentiment Index last week, it showed a level of industry optimism not seen in years. Behind the topline figure, one area of improvement really stood ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8a2410b496a1",
-   "source": "Endpoints News",
-   "title": "Ferring to acquire ovary-in-a-dish startup Gameto for up to $1.38B",
-   "link": "https://endpoints.news/ferring-to-acquire-ovary-in-a-dish-startup-gameto-for-up-to-1-38b/",
-   "date": "2026-10-27T13:16:29+00:00",
-   "snippet": "Ferring Pharmaceuticals has signed an agreement to acquire the fertility startup Gameto in a deal that could be worth up to $1.3825 billion, the companies told Endpoints News ahead of a",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9c28629b8548",
-   "source": "Fierce Biotech",
-   "title": "Artiva lays off 94% of staff after deaths and durability sink autoimmune cell therapy",
-   "link": "https://www.fiercebiotech.com/biotech/artiva-lays-94-staff-after-deaths-and-durability-sink-autoimmune-cell-therapy",
-   "date": "2026-10-27T12:51:44.886566+00:00",
-   "snippet": "Artiva Biotherapeutics has halted development of an autoimmune disease cell therapy and laid off 94% of its staff after two patients died and durability data fell short of expectations.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "69699b0b3006",
-   "source": "Fierce Biotech",
-   "title": "Parkinson’s-focused Aspen and bispecific biotech Bambusa both shoot for $134M IPOs",
-   "link": "https://www.fiercebiotech.com/biotech/parkinsons-focused-aspen-and-bispecific-biotech-bambusa-both-shoot-134m-ipos",
-   "date": "2026-10-27T12:51:44.886566+00:00",
-   "snippet": "Parkinson’s disease cell therapy-focused Aspen Neuroscience and bispecific biotech Bambusa Therapeutics are each hoping to raise around $134 million from their respective IPOs.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a5b3e008657f",
-   "source": "Fierce Biotech",
-   "title": "Corxel claims oral obesity drug is in the ‘right lane’ as biotech plans SPAC route to Nasdaq",
-   "link": "https://www.fiercebiotech.com/biotech/377m-spac-deal-corxel-says-its-oral-obesity-drug-right-lane-or-corxel-takes-oral-obesity",
-   "date": "2026-10-27T12:51:44.886566+00:00",
-   "snippet": "Corxel Pharmaceuticals may not have always planned to dust off the SPAC route to the public markets, but the obesity-focused biotech is happy with its choice.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c55850dd983e",
-   "source": "Fierce Biotech",
-   "title": "Novartis CEO keeps faith in Avidity deal despite taking $1.9B hit from del-desiran fail",
-   "link": "https://www.fiercebiotech.com/biotech/novartis-ceo-keeps-faith-avidity-deal-despite-19b-hit-del-desiran-fail",
-   "date": "2026-10-27T12:51:44.886566+00:00",
-   "snippet": "Novartis CEO Vas Narasimhan has insisted that the phase 3 fail for del-desiran is just a “bump” in the Swiss pharma’s wider plans for the drug, despite costing the company an estimated $1.9 billion.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c46d03505972",
-   "source": "Google News: biosimilar",
-   "title": "Japan to Launch First Biosimilar of Novartis’ Xolair in December - NAVLIN DAILY",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbW1INEhiejhuOGNkYmpzbU03eG5BMjhkLVBLYzI4cUpNNEI0MEdqdDlSYTVXU0VRcmcydkVzZS12T3BMWEt0SkNPUVRzcE9SVkhEc0lWNkRNYnRmUy1SUnRNY3RzQXpBT2JzblFvUVZQaHlqcnpGalFveDZaeVR3aDNPaWh2bFRmNlZPeldPTVFwODd5dzVwLWpBSzVzMHVXZFdkWV9aSjg?oc=5",
-   "date": "2026-10-27T11:20:01+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8df3dd341c30",
-   "source": "Endpoints News",
-   "title": "After $1.9B impairment hit, Novartis stands by $12B bet on Avidity",
-   "link": "https://endpoints.news/novartis-stands-by-12b-bet-on-avidity-after-1-9b-impairment-hit/",
-   "date": "2026-10-27T10:57:52+00:00",
-   "snippet": "Novartis’ $12 billion acquisition of Avidity Biosciences “remains absolutely on track,” CEO Vas Narasimhan said, after the company disclosed a $1.9 billion impairment charge on a failed late-stage neuromuscular disease asset it ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9dff9f106a24",
-   "source": "Google News: biosimilar",
-   "title": "Psoriasis Biosimilars Market Outlook Signals Expansion To $13.79 Billion Through 2030 - openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdk0xX0tFT1RTd0s1Q2x3U0hjVVM3dVlkWDhnaGVSbC1VcV9nYUlMSTVlb2VGcjlDOUVwMS1YR3pGaEhOQnc3ekJKZTF3YzFOTFpSelJtSnQzdnd4ZjNXT2o0MTZOaDFyMHB2XzhZR01YQ3dxU0Vld0hNY203ZUxFODRrWTdaQW5na1lsRGFCOGxway0w?oc=5",
-   "date": "2026-10-27T10:38:38+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "9b9e5d9db9e5",
-   "source": "Endpoints News",
-   "title": "Novartis considers bypassing European government payers due to MFN",
-   "link": "https://endpoints.news/novartis-considers-bypassing-european-government-payers-due-to-mfn/",
-   "date": "2026-10-27T10:34:44+00:00",
-   "snippet": "Novartis CEO Vas Narasimhan said Tuesday that launching new drugs in the private market or in a self-pay market in Europe is not off the table in response to the so-called most favored nation policy. ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "7c133d9d0e60",
-   "source": "Google News: biosimilar",
-   "title": "17 APAC-Made Biosimilars Approved in the US or EU in 2026 - BioPharma APAC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVktaTjlleTVZczFoQW0wSnNGalZvb09vdHk1dzUzckNxek54aVdyQjV6TjFKUXR5QmQtZGV4OTJLT21weWMxMzNtelR6UFVkNjRrd1NqeXlWMmxRa25ON21aN2pyeVQxeWc3NnZrVDZodUxCNjhnd2pSUG9MeFBfT2N5T051OG9xdHZkbXdkUkZVSkxKNEtGa01WalRuUFViN3BaRTF1bEo?oc=5",
-   "date": "2026-10-27T10:18:28+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "43c3dd750652",
-   "source": "Google News: biosimilar",
-   "title": "17 APAC-Made Biosimilars Approved in the US or EU in 2026 - BioPharma APAC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWQ1YVBUQ3JxalV5dkxiYXlpRkl3MW9UMF9CXzY2Z0dldFZpWXducE4yQy1iRGJqUzF4by1wR3VkTjRpQ0JCbllBZFpVZFdtMmFYSTItbkRpRVppanl0VWlocC1GSzIyQUdKOGxORlpJSmlHbHNVUzRSSG5qUzZXQ0VkMjZVOTFyRjhWMndYT1hVR2JlYkJuQ01idjVzS29UVXNCLTZrNng?oc=5",
-   "date": "2026-10-27T10:18:28+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
