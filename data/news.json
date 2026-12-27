@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:45:58.753271+00:00",
+ "updated": "2026-12-27T05:39:18.221426+00:00",
  "ai": false,
  "feeds": [
   {
@@ -34,9 +34,9 @@
   },
   {
    "name": "GaBI Online",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 8,
+   "error": ""
   },
   {
    "name": "Center for Biosimilars",
@@ -103,6 +103,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "4effbe0e217b",
+   "source": "Google News: biosimilar",
+   "title": "Italy's Antitrust Authority Finds Samsung Bioepis, Biogen, Genentech and Novartis in Breach of EU Competition Rules - ChemAnalyst",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWFvbVB6ZkNTMTZqcXctYWNqWUlMZGZtcmRPRXpIR3dCcE04M0l1TnBMOHVwMXdIR3l0X0dvRENQUUhJRWRpRWQ2TkZhN1U2WGd6NkdWQndzTVc1LUtOVmpLcjZaY21acFBFQS1ObHBQRlNzbVFYU2l3S21tVGZETWFWSHctNWZMeWNlM1hKS29KLUxMZUlFRmF0Z1prYzgyd1RkOS1CY0Y0cVNXZFdLenV2REQ?oc=5",
+   "date": "2026-12-24T18:12:59+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
   },
   {
    "id": "f14e349440b4",
@@ -1111,6 +1123,16 @@
    "link": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
    "date": "2026-12-21T14:35:00+00:00",
    "snippet": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk for his signature.",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "fb373e262050",
+   "source": "Google News: biosimilar",
+   "title": "Dr Reddy's earnings outlook may be hit by biosimilar approval delays - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkM2al9fSG1ZOHF6TWhnSjg0X2RRREk0dEF5NE9iTjVmNEFUNDVsUy1sOTJ5RTUwS3hOamxsTEZCZW05SW1PVWdJbzhocENkaXdhNXZKOWF1MTd4S2F4NnRpbDdSZ1I5ZjlRRnNQYjJTeHpHZ1FzME9ENVhsakN3QVNLZTlMTTAyQ0d3WDZRU3RWYUExNDJFb05B?oc=5",
+   "date": "2026-12-21T13:12:41+00:00",
+   "snippet": "",
    "biosimilar": true,
    "watch": []
   },
@@ -21939,88 +21961,6 @@
    "title": "Cancer drug price cap: Despite steepest cuts on generics, biosimilars, most patented, single-brand drugs keep their prices - BusinessLine",
    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVWxsZ1E1andEYW5mdHNHS3JHQ2tvRERlaDJUR1dicDFfOWtJcTVwM1B2aDdsZDRQQnViMDlkbFl5XzRlal9tQ2g3RW1ld3NMN2dXRzFpckt2WVZjTFNDUWpQblNvMFFJeHJxVVJ2a3A5Z1Bqckg1VUVEa3FKZTlZdzV1eFhXUTZrUEg1TVhiTnI1RnRzWnlCWG9Ubmk4S011QkxWM1dydENLNk55NTJKZXdJM1FWcmh6VThEVHYzVHg1bTlvOWR5cE9vV0tCMmQtWkJLZlgweldRcVFySWF0MDQ3Ym51dUVoaVpiN1lJaVRxeUk2LUNPMVQxd0hsNG83M0E5M2hUTFJIRjRS0gGTAkFVX3lxTFBwaHpIUUI2SThxcDRIWWV3R3pMWWYybXZiWWdnSVFNM0xNOGpPeXZXRXRfdklZMVpBRVMyMEhmM0R0T3Frb1BzWUVRSmZfY1RJNHQyV0hBNEM1NmRQTkY1N3VLNU1Uby1lTnlqMFpSbjh1Rk5jc2tBRzlVTXN6aXNwemVjeHoyMHB2TjM3SFd6dVMzeVVzOVdHVlE3R29DZHVFTWl3UGg4YjVtVlI1eHNWVmFybVplUGZtMllNb0ltXzVGRnNvck94SUhtbnBXR0xIUXZWWkhBcUx6QTd4YW1ldzZJTElnelJOcFg2M2lZVUJiLUVRWnZGWEx4SlRNOWI0NUI3ZzRxUTgtXzR0ZVRFalpR?oc=5",
    "date": "2026-10-28T05:58:17+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "fe25019b0a34",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar SB16 Matches Denosumab in Exhaustive Analytical Comparison - Bioengineer.org",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjFsREV5ZXNkTzIzSjBQSUloVzdiaVlqWXdIdGppWm1hN3dDSFM0WTcycUpiQ1BqTDgzdFduOUp1U2hvTGVWSjZheGxZLVdvTzd0U2hLS2RoRHRybDRGSkhxV0ZEVWlKWkpKLW9tUDZUZkc1S254TWVWQWFra2xPdW5ncXdQT3pnR19CWFg3dXI5eDl6dUVhWXhn?oc=5",
-   "date": "2026-10-28T04:52:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "759a718e5f7a",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Hits Record Q3 Earnings on New Biosimilars - Businesskorea",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtX21DNW0zelREcE45dFc5eV9QOEpZNnlzeGw0MXFVdGJFUkoxdGM2REljSF9peXU5UVZWY0tOYlFzUjFMSjJiMEdFdzBWSm42QjhIODQ0QmRhM01lQjE4d2txejdzSHdYWXFPWUQ1WkF3Mzdk?oc=5",
-   "date": "2026-10-28T02:17:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "744d48d301e8",
-   "source": "Google News: biosimilar",
-   "title": "Cipla’s US recovery, biosimilar pipeline key to future growth prospects - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWDdnVHVpX09aREM2M0ZTU3VsMGdXZXVoNkd5NjF4bHhSeXh3UnNwdjV4dEZjLVVaTG1UMVk1RHlNUU1tZ1BlYnBuVlFzRlpwekpjejhnUFNKZzVkRFRpOTlUOWtQVXFHNHdVcXhEbmlXdkdUNVY3bTVPczhWQl9OajB0VGxpUGtzcUQ5czB6bGl1aUVoVGt1ZHgxYVNJcHRvU3E0bEpmMkxUV2t5V1FfYmpHbHc5RHkwd0kxS1Y2OVRuN3lEX1VpSVVWWlFfQWNMS1FMZU0zWmlHSmZpd2NELVdqdmk4UdIB6wFBVV95cUxPbDJfVmQ5aGM1SExqTGlnekFsREZNcGNMR0JTaVptVk51dDJtREkxOVA0aDlhMmQ0bnhjQkR0V3g0UkF5S1ZJVkdwWDdLbjFHWmJkNFF0OEd4Um5tdHNSU2hsUDhsMVlFalRkbDRpdGNZR29fbTFDb084WU4yNjltNm1GSkkwUU9qUFl4d0daVWZpaXNXU3VOVDN2bzJUQWpqOTJjdndySnZpbWFicDRyMF9NcHFBNEhhTGVKcHg0R011clA0TTBUWGlUSFM0UDNtXzUwRDI1eDBiRDVDN1pHVFd3RmpDWUt2OTE0?oc=5",
-   "date": "2026-10-28T00:19:51+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "fd46798672af",
-   "source": "Google News: biosimilar",
-   "title": "Cipla targets first wave launch for Keytruda biosimilar; sees 5% monthly gain in Yurpeak sales - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa1FiYnpGaUx6VGFiVTIwaU5Cek8wbkx3Y3hvM3h4TkY4d3pMcHM3c3FEeXNvNnZoUEFTX2lvbG1OLVpuaWF3cTROdzlsTlMzcnJPM1BjMWwycER3RS1hd3NxbDF3WnhZSDdKaERqZUNKZHJkbTk0SnIzM1ZSWVBaWmxQeXhBSGpEc2swa0JMdE9VWkZ1M1dobVRXTDBaUERubEZ0VC1hN3VaM1Bxd0U2emdsR1dqT1c0MzlhSF9RblladDVrQzJEb2s4RjU1U3VsaFJZUmJDU0dFTmdfTlVCZE4xUlp2aGVRNGNpQnZIekNqN3FZazJEOTI4QXZRcnhT0gGAAkFVX3lxTE1rUWJiekZpTHpUYWJVMjBpTkJ6TzBuTHdjeG8zeHhORjh3ekxwczdzcUR5c282dmhQQVNfaW9sbU4tWm5pYXdxNE53OWxOUzNyck8zUGMxbDJwRHdFLWF3c3FsMXdaeFlIN0poRGplQ0pkcmRtOTRKcjMzVlJZUFpabFB5eEFIakRzazBrQkx0T1VaRnUzV2htVFdMMFpQRG5sRnRULWE3dVozUHF3RTZ6Z2xHV2pPVzQzOWFIX1FuWVp0NWtDMkRvazhGNTVTdWxoUllSYkNTR0VOZ19OVUJkTjFSWnZoZVE0Y2lCdkh6Q2o3cVlrMkQ5MjhBdlFyeFM?oc=5",
-   "date": "2026-10-27T23:36:06+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "256c2b8044ad",
-   "source": "Google News: biosimilar",
-   "title": "Cipla targets first wave launch for Keytruda biosimilar; sees 5% monthly gain in Yurpeak sales - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV2ZfM3lEMkhPbV9RRzRmbDhucmNvOVNVWkI4LTNqN1hoZWRfa05UQnFIa2xhSkVLenBlQ2xnWjdPMTRJN1lhd3FBd2prRXkwSlB5dHJnUkdTWmxZeHR0TWtkbFRaMW9XQnFjaWxkNkxGRTRmcWZ0OTZoQVVNd3NMaWlMQlc0TTdtbzIwNUo3MmVTdUJVc0k5Y1p0SkcwTHUtLVJybHZETjZvUkJfSnlFYmZrWWRadEVtWUd5YmZrRkQwbUZ3THdwNk5GVkw4ckU0VjVXNF9FUHdwRHdQMUFyd0NvdDFGYnQxMVpLS1YzQmRjYnYxVEZHWDB2UdIBgAJBVV95cUxNa1FiYnpGaUx6VGFiVTIwaU5Cek8wbkx3Y3hvM3h4TkY4d3pMcHM3c3FEeXNvNnZoUEFTX2lvbG1OLVpuaWF3cTROdzlsTlMzcnJPM1BjMWwycER3RS1hd3NxbDF3WnhZSDdKaERqZUNKZHJkbTk0SnIzM1ZSWVBaWmxQeXhBSGpEc2swa0JMdE9VWkZ1M1dobVRXTDBaUERubEZ0VC1hN3VaM1Bxd0U2emdsR1dqT1c0MzlhSF9RblladDVrQzJEb2s4RjU1U3VsaFJZUmJDU0dFTmdfTlVCZE4xUlp2aGVRNGNpQnZIekNqN3FZazJEOTI4QXZRcnhT?oc=5",
-   "date": "2026-10-27T23:36:06+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "08e2ffb51c63",
-   "source": "Endpoints News",
-   "title": "Anthropic buys a single-person biotech startup backed by Atlas Venture",
-   "link": "https://endpoints.news/anthropic-buys-a-single-person-biotech-startup-backed-by-atlas-venture/",
-   "date": "2026-10-27T22:31:54+00:00",
-   "snippet": "The AI company Anthropic has acquired a drug discovery startup called Mithril Medicine, as part of its push into the life sciences. And that's where things start to get strange. Mithril is ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8223a529f6fb",
-   "source": "Google News: biosimilar",
-   "title": "Regeneron, Amgen Further Narrow Lawsuit Over Eylea Biosimilars - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObU14RHpFRzFaZExvZjNWUExHckZ2VmhnTEFwOVA1YVZqZnpVWnhGbkhYUHZQeVh0eEV6Y2czSXA5dkItNkVQNTZuWVFvUkw5Z1ZSV3JJQVRGZU1jQ1p5U2dLY19ndWlKX3o5Z2EwLTY3Sk50emRmcHg5Wk5tMkllbmRGYkhQYVFtTU5HWk4zemw0MUszR0lMTFJxRF9uZUUxSmdIMU16bnY1QUg2bU5Fa290dHZ1MVU?oc=5",
-   "date": "2026-10-27T21:54:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "db042a181892",
-   "source": "Google News: biosimilar",
-   "title": "Regeneron, Amgen Further Narrow Lawsuit Over Eylea Biosimilars - Bloomberg Law News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUkxRENhb1JBNnZ3ZGpCYUotVDMtVG1Vbl9fUGFOeEd3ZTdTRHBlVHNNcjNydmpsd1NCWlhBa0hhM2JwengwbWZBQ0lHU3NxQlBzaWV0U1N6VTU1RlJzUy1hcm4wVWQxRHZ5RGVLSkUyeEdVeVFySW5NTXZBOWxzVDRnQXFKZk5GSERDUnF6Mnc1Z0RwN3lWS1lQVl9iQ3M?oc=5",
-   "date": "2026-10-27T21:54:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
