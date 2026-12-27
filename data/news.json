@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:09:27.202093+00:00",
+ "updated": "2026-12-27T19:42:41.123614+00:00",
  "ai": false,
  "feeds": [
   {
@@ -503,6 +503,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "41c739c7e141",
+   "source": "Google News: biosimilar",
+   "title": "Italy Fines Samsung Bioepis, Biogen, Genentech and Novartis €100,000 Over Byooviz Launch Delay - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12YVc5dGF3Z0stSHNCQ1FuUGNWRldxZGtNeGVzWkk1dUQ3NjF4SmVmOEtRbXFoRWFKN3hSLUppV2RMRWx0NWlQWlBaWVgyTFpGRVhFYXBIT2g0RGkzVmZDTXBTVHhIbHM1MlhoOVFSVEFoN2hUbnc?oc=5",
+   "date": "2026-12-23T13:55:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
   },
   {
    "id": "3ee3a1a2f29c",
@@ -1292,6 +1304,18 @@
    "biosimilar": true,
    "watch": [
     "Sandoz"
+   ]
+  },
+  {
+   "id": "768227e20d3b",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy's Shares Fall Over 4% After USFDA Delays Approval For Arthritis Drug - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZU1UWGZhRzZVMllTNHdtZnVlSEZTa3V4bmZ3UllEdnhQTl9WczJ3LWlLUUJER0J5ZTZIa3A4blBfNXZWTlhkOVhoNWpBcmE5WnRlN0FuUDBGenRRdUlBU2VNTkIwYU9PNDhmVHRXS19qTU5uUWlKUTd0QUs1amlwZlpPdm9oZ0JCRXRfZHFHbnVyYm1ORm44RzZFRzRERG02TGdyaVBPVDdLR3ZEYVQ5aGdSbVNzNjVYLXhSX9IBxAFBVV95cUxOeTRNdWFVVUZnQmptLU9oS0l1VFlwRG5waXJGaGozVkdFLV96anJfVllIWlkwb3NpTldrT2tuc05nY2d6T0ZoSW1ZRmZTNTkwRFE3NnZ1NURvc0Jxb1hPSEdUbDhMVHJHTHdXQmk0SzFJVTVKbGR0Y3l0RWEwZXNlcXQ1eUhiaXp3STBVTjdQN2c1YzV4cXh6RjUtYkNmc05oa3NvMmxnXzJSRVBZZGxpTDlhSkRjaEZjV1JCQjN2Rm1FeFVU?oc=5",
+   "date": "2026-12-21T04:02:20+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
    ]
   },
   {
@@ -21225,272 +21249,6 @@
    "date": "2026-10-28T21:19:23+00:00",
    "snippet": "",
    "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "ba68a6e60899",
-   "source": "Endpoints News",
-   "title": "Why Zocdoc is clearing the way for AI personal agents",
-   "link": "https://endpoints.news/why-zocdoc-is-clearing-the-way-for-ai-personal-agents/",
-   "date": "2026-10-28T19:16:37+00:00",
-   "snippet": "Amazon, Delta Air Lines and major US banks have blocked people from using personal AI agents to shop, book flights and manage transactions. But as agents start handling patients' healthcare tasks, at least one company ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "87908bb50f28",
-   "source": "Google News: biosimilar",
-   "title": "Opportunities Remain as US Biosimilar Adoption Advances - The American Journal of Managed Care",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN285dVY3OTlrbUppU09lT0trSl9JOHJDeHh4YlF1azVBMDZrTHRGdUVBdXFobUluMXdOSUc1djFRWVk2NnFNUWwzZ2wxSmQxR0RyNXlIWW1BYzMxZ185a3pSYmlJenpxUG9JSlJHaTVGbVQzcHN1VG1xQTZGbXVSSTNBRHM1Wkdr?oc=5",
-   "date": "2026-10-28T18:59:37+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "e3c52e8eb017",
-   "source": "Fierce Pharma",
-   "title": "'Numbers speak for themselves': Biogen's Apellis buyout fuels best quarter since 2020",
-   "link": "https://www.fiercepharma.com/pharma/biogens-claims-return-growth-q3-earnings-boost",
-   "date": "2026-10-28T18:55:00.301318+00:00",
-   "snippet": "Biogen CEO Chris Viehbacher said, \"We're dramatically changing Biogen\" on third quarter earnings call where the biotech announced revenue increase 11% year-over-yera.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "90dc23a6f459",
-   "source": "Endpoints News",
-   "title": "Formation Bio unveils $600M fund tied to existing model",
-   "link": "https://endpoints.news/formation-bio-unveils-600m-fund-tied-to-existing-model/",
-   "date": "2026-10-28T18:40:59+00:00",
-   "snippet": "Formation Bio, an AI-focused biotech that acquires outside assets, develops them and then hands them off, has raised a $600 million investment found to double down on that strategy. The new fund will help it ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "53ae29a12a9b",
-   "source": "Endpoints News",
-   "title": "FDA charts path for approval of individualized gene editing therapies",
-   "link": "https://endpoints.news/fda-charts-path-for-approval-of-individualized-gene-editing-therapies/",
-   "date": "2026-10-28T18:21:40+00:00",
-   "snippet": "The FDA has outlined steps drugmakers can take to seek regulatory approval for gene editing medicines tailored to fix a single person's disease-causing mutation. The announcement is part of an ongoing ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9f424fee6d93",
-   "source": "Google News: biosimilar",
-   "title": "What Could MariTide Mean for Amgen (NASDAQ:AMGN) Going Forward? - Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVkVGU0dEY0pUT2l3UUJQY2w3Vkl6Tm10RmlLOHJxRVBXQWVPNWc3Mm1ReXdkV2k0Tjlyd0s3WVkydzdJamFHQnJyY2JOcVhXQ19GYngxeDdZU2lSZ1NVMzdFR2pta1JxenQ3MVlyMWVadDI3d0dEb29uZXZJcXFldmRSSVFnMU1PRlo2a2FJNUlMZGZXSWtRb1ltRG8zQVRWYkY2SlhaZ2E?oc=5",
-   "date": "2026-10-28T18:08:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "213bf759fd79",
-   "source": "Endpoints News",
-   "title": "AstraZeneca’s bruising summer raises the stakes for 2027",
-   "link": "https://endpoints.news/astrazenecas-bruising-summer-raises-the-stakes-for-2027/",
-   "date": "2026-10-28T18:04:01+00:00",
-   "snippet": "When one of AstraZeneca’s medicines, Wainua, failed a major late-stage heart disease trial in July, it was a jarring setback for a drugmaker whose research pipeline had become one of the most admired in the ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fa77b61ceafb",
-   "source": "Endpoints News",
-   "title": "Citing 'safety' and 'freedom,' HHS will allow compounding of certain wellness peptides",
-   "link": "https://endpoints.news/citing-safety-and-freedom-hhs-will-allow-compounding-of-certain-wellness-peptides/",
-   "date": "2026-10-28T17:04:59+00:00",
-   "snippet": "HHS on Wednesday said it will stop enforcing a ban on the compounding of certain popular peptides used for wellness purposes while the FDA works on rulemaking to address the substances. The federal agency released ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "36194d58a62a",
-   "source": "Fierce Biotech",
-   "title": "Biogen CEO tells analysts he’s focused on early-stage R&D as ‘we were not very good with that’",
-   "link": "https://www.fiercebiotech.com/biotech/biogen-ceo-focused-early-stage-future-company",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "Biogen's CEO has pointed to the company's ability to take five drugs into clinical trials so far this year as evidence of its new focus on early-stage R&D.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "ff196f6d8ccf",
-   "source": "Fierce Biotech",
-   "title": "‘The patient need is enormous’: Syntax programs stem cells into pancreatic beta cells in 4 days",
-   "link": "https://www.fiercebiotech.com/research/syntax-bio-programs-stem-cells-pancreatic-beta-cells-just-4-days",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "Chicago-based Syntax Bio believes it has cracked the code for turning stem cells into pancreatic beta cells in as little as four days.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "779ad6551800",
-   "source": "Fierce Pharma",
-   "title": "After GSK's Q3 approval spate, Hibsago preps for 'concentrated' US hep B launch",
-   "link": "https://www.fiercepharma.com/pharma/after-gsks-q3-approval-spate-hibsago-preps-concentrated-us-hep-b-launch",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "Armed with a trio of recent high-profile approvals, GSK is banking on its specialty medicines to drive its next wave of growth, even as investor enthusiasm cooled Wednesday morning amid reports of restructuring charges and a vaccine sales dip at the British drugmaker.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "0be08e23629c",
-   "source": "Fierce Pharma",
-   "title": "Lilly combines global markets under new leadership role as 36-year veteran retires",
-   "link": "https://www.fiercepharma.com/pharma/lilly-combines-global-markets-under-new-leadership-role-36-year-veteran-retires",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "Eli Lilly is consolidating its U.S. and international commercial divisions into a unified department, tapping current U.S. head Ilya Yuffa in a newly created role as president of Lilly Global Markets.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "aea27018c90e",
-   "source": "Fierce Pharma",
-   "title": "GSK vows not to ‘park crap on Page 41’ in transparency push",
-   "link": "https://www.fiercepharma.com/marketing/gsk-vows-not-park-crap-page-41-transparency-push",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "GSK CEO Luke Miels has committed to a transparent communication strategy, telling analysts that “we are not going to park crap on Page 41 of a press release and hope none of you notice it.”",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6f6bd1013cba",
-   "source": "Fierce Pharma",
-   "title": "Blue Matter ‘turbocharges’ global reach of comms agency Cognite with acquistion",
-   "link": "https://www.fiercepharma.com/marketing/blue-matter-turbocharges-global-reach-comms-agency-cognite-acquistion",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "The deal stands to \"turbocharge\" Cognite's global reach and growth opportunities, chief business officer Sean Cush pointed out.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d74da38aef64",
-   "source": "Fierce Pharma",
-   "title": "Amgen hit with FDA warning letter for ‘misleading’ Vectibix promotion",
-   "link": "https://www.fiercepharma.com/marketing/amgen-hit-fda-warning-letter-misleading-vectibix-promotion",
-   "date": "2026-10-28T15:57:19.463774+00:00",
-   "snippet": "Amgen has been handed an FDA warning letter over a video promoting its cancer drug Vectibix, but the company said the issues stemmed from an “inadvertent” submission and was not made available publicly.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "250f439060a2",
-   "source": "BioPharma Dive",
-   "title": "Lilly’s ‘triple-G’ drug tops Novo’s Ozempic in diabetes trial",
-   "link": "https://www.biopharmadive.com/news/retatrutide-ozempic-diabetes-trial-results-lilly-novo/873016/",
-   "date": "2026-10-28T15:53:00+00:00",
-   "snippet": "The highest dose of retatrutide beat Ozempic on measures of blood sugar and weight loss, but was also associated with higher side effect rates and treatment discontinuations.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bccb808d8dd4",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar Entry Should Trigger a Fresh Look at Biologic Access - The American Journal of Managed Care",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUg0bUFTcnpfR3k5bGEyRTEzRkljT3R1YUJ4ZnVLVGRWczM4ay12cC1JQ1Fqbi1pSlZPRlpSbkVzZWhLSW1sTWZaSjE3U1ByTmI3R2dLNUJtMXdDRVhKa0szTG1Vb2lEckEzY1E4YTliZVdIS3k2SUd3dlVtbUFQbDB0ZTBNdGJRWGljbTIxdkYtYkk?oc=5",
-   "date": "2026-10-28T15:40:07+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "dc7b3c9656de",
-   "source": "Endpoints News",
-   "title": "Analysts press Biogen on lupus drug litifilimab ahead of pivotal readouts",
-   "link": "https://endpoints.news/analysts-press-biogen-on-lupus-drug-litifilimab-ahead-of-pivotal-readouts/",
-   "date": "2026-10-28T15:25:26+00:00",
-   "snippet": "Scrutiny of Biogen’s late-stage pipeline is intensifying ahead of several Phase 3 readouts that are pivotal to CEO Chris Viehbacher's turnaround efforts. Analysts lobbed numerous questions at Viehbacher and other Biogen execs about the trials ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9abc19fd0a80",
-   "source": "Endpoints News",
-   "title": "Pfizer India site closure risks exacerbating cancer drug shortages",
-   "link": "https://endpoints.news/pfizer-india-site-closure-risks-exacerbating-cancer-drug-shortages/",
-   "date": "2026-10-28T15:15:11+00:00",
-   "snippet": "Pfizer has been forced to temporarily close a cancer drug factory in India. The factory won’t reopen for up to two years and is already contributing to cancer drug shortages. In July, heavy monsoon rain ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e253bcfa9173",
-   "source": "BioPharma Dive",
-   "title": "FDA unveils guidance for ‘plug and play’ gene therapies",
-   "link": "https://www.biopharmadive.com/news/fda-personalized-gene-therapy-rare-disease-guidance/873004/",
-   "date": "2026-10-28T15:15:00+00:00",
-   "snippet": "The plan advances recent agency moves to accelerate “personalized” treatments by offering an approval framework for therapies that can benefit different subsets of patients with the same disease.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e7aac81d9737",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz Earnings: Biosimilar Strength Continues To Impress As Demand Outpaces Supply - Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYUczcjBLMkU5Z2s4elJ5TkZpa0ZKWmxJWGIxSlkydmpFWWpqNExSR25SZEhDTFZVdHJmU0U3WnhaVzhUTU5maFNmLV9SZlZ1b085cHNhdjdBR2p6SjZET3o0VF9tLWRyMkR5V1dMM3BMTFFPQTA3Q3RhRkNaaWJCUG9wVUJteUVDRFNUeXJYdTR3Tm5KNjhBLUZZbVZUNFp6SG1ZemJrTzZRY2hYUUtHQmhOeC1YUEFXV1A4dkFnNFFVWnE4TEs2UVlRdnBXalBKcGdQeFBjVjMxWnZOVkF2eXkycHRxT3ZK?oc=5",
-   "date": "2026-10-28T14:53:01+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
-  },
-  {
-   "id": "33e69112f60f",
-   "source": "Google News: biosimilar",
-   "title": "Bio-Thera Announces Chinese Approval For The First Secukinumab Biosimilar - insights.citeline.com",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMGtJTW9mdTM4R0JSLWVjZU82VDEwOXJ4dldURFRxQnptV1oxTGNqUW5VMjZVbTVVVWQtazZweWtNZE5vT2NQaEt2d1JfR2JmN1pLN3lqTFg5UUJ3dEhvZGVZd0N3NlFrYlZGSDJWcEtZOFBidlhjUDF4Sy1UYnhhLWdKekVnX0p6a0YyUFIxQ0dvUXJFYW9TMkpHY1RKMmR2SnBkVEg4MWl1SFQwZjlTZS1tUUQ2Q01HVUw5dzE4UkFvTzd6WE1DRHphT1hUSXJJVC13NUFVXzhiVzNKZ0NMaEJXZm9jeGc0bG1Gc0F5bEZLMHRxUW5xNkY0SmNlTEk?oc=5",
-   "date": "2026-10-28T14:35:54+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Bio-Thera"
-   ]
-  },
-  {
-   "id": "97ab54202cd1",
-   "source": "Google News: biosimilar",
-   "title": "Amgen Q3 Earnings: Will Strong Drug Sales Offset Headwinds? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEhBZlhBVHdJa3huNkRieXRJZGFWX29EUHRqbldmM0t4UDhzVzZvT19vQ3FTZ196M01iSVVVcUxEaUFIZDdpVUdVb2NiRWRfc0JWMWM3YW05OXdJV2pUX284Ty1nclV0TDBEQUJfNTE4b3lnTERfSGRCMG1mbkF1Z3Utb3h4dWVfNjVBZ2h1NTRXZGgwdnhrZ1R4VkNTYm8xT1JHZ05sV29pelVZclRpVkl6VQ?oc=5",
-   "date": "2026-10-28T14:20:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "31a8160c3e97",
-   "source": "Endpoints News",
-   "title": "Beijing-based BioGeometry gets $100M+ for AI drug R&D",
-   "link": "https://endpoints.news/beijing-based-biogeometry-gets-100m-for-ai-drug-rd/",
-   "date": "2026-10-28T14:08:53+00:00",
-   "snippet": "A Chinese biotech startup has raised more than $100 million in Series A funding for its AI-driven protein design. BioGeometry, a 4-year-old company headquartered in Beijing, said in a statement Wednesday ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "eb200542854e",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz reports strong biosimilar growth but overall sales disappoint - The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYmZPOUM1MVpIT1hxTE94UXoyZWEzaEtiNVp0RElRYVV1Z3BUTjU5c3VOeUFLMWIta0k3S3d1d0E5dlQ3aU1jWWk1c3dJc1pTQ3VmLTU5SHJ2b1Z0WWRhMURvOXU1RmlucWFybmd5RlFLZk16RHRtYjA0WXhtdWlZUUVzV2x2b3VERGk5Q01tcFJwZjYyUzY3RkxxMHdGVmQ4azlfb0gyMHFmVk5DV3FNZEJVRlV5QQ?oc=5",
-   "date": "2026-10-28T14:03:45+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
-  },
-  {
-   "id": "552cd00691db",
-   "source": "BioPharma Dive",
-   "title": "Lilly shuffles business structure; Novartis writes off part of Avidity deal",
-   "link": "https://www.biopharmadive.com/news/lilly-global-markets-novartis-avidity-astellas-talzenna-prana/872857/",
-   "date": "2026-10-28T13:27:00+00:00",
-   "snippet": "Lilly intends to merge its U.S. and international divisions when a top executive retires. Elsewhere, Astellas closed in on what it believes to be a “best-in-class” cancer immunotherapy prospect.",
-   "biosimilar": false,
    "watch": []
   }
  ]
