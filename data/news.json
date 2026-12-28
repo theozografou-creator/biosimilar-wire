@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:02:11.299731+00:00",
+ "updated": "2026-12-28T11:21:28.765755+00:00",
  "ai": false,
  "feeds": [
   {
@@ -46,12 +46,104 @@
   },
   {
    "name": "Google News: biosimilar",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 60,
+   "error": ""
   }
  ],
  "items": [
+  {
+   "id": "a9d02bbdeb91",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Secures Japanese Approval for Truxima Biosimilar - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXhaWlB5T2pkNm5uS01MLTdFMTlqaVo1TTVFa0R0ZmJJYUtWQUgwSkktblhvTnE4clZNaVRMMldpY0hhMkpyWE0yUmNJYzQwbkVlSWYzVDFVYnJEM1pDMEhXbFVKWWplSTJfZ3U3RWxRU0dBZnkzMzNKMXdBRFZqNVRYTU95Ulc4R1ljQkpyVXJkbVItRDlLcmVqSHJMeUsxRTdPREpSWEx6UTByYTBGaQ?oc=5",
+   "date": "2026-12-28T08:31:12+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "eb19b70bc0eb",
+   "source": "Google News: biosimilar",
+   "title": "Malak Alharbi: Biosimilars in Oncology – Share Your Perspective on Improving Cancer Care - Oncodaily",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LRnBTNzNCQXJSU2Y3a0E0SkJibjZqVGFxRDFQcWVzcEdQblVGR3VDRDBYTHZRQS1XbE9rUFIzdm5kblh4TTJheGVrVmlrY2VzWWJzT2RuYUpKYmNySnZ1M0tDMUNrV3F0RUJfT0JB?oc=5",
+   "date": "2026-12-28T07:57:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "d64fe343f94a",
+   "source": "Google News: biosimilar",
+   "title": "Korean drugmaker Celltrion wins Japanese approval for Truxima - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkllS3R3NTFSU0d1UkFBb1BxRjJ6MlFWNDZ0dnNhMk82aXFJeHBkRlNYVzN2d256ZnpBNFNCNkpXX3QyV1V0WkVyaXdOS3JHbnpVVjhIVGZVZ0NLY0t5c0VrOTdQLUwwTlA3dExxOWl0VjZLQXJ3NUZwQnJjMUlDSUFJUGJrMGlQWG9rRlNFcXp5dFVTSmJETXJiRQ?oc=5",
+   "date": "2026-12-28T03:59:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "5fbad2c33f48",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion wins Japan approval for blood cancer drug Truxima - The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWNSbXJLRF9jT2dCWElSeTFqU1FEYmtraG1ZcnV6a2JqUDh1MTM2SDlKdXJSdjJfVTc4cWV5ZmtEOVZCeFVmaVRxWGNHcGdMRnM2MEZNNTVPRUwzeGRsSFlPSkRxNXlJLVVBN1FqZ190cEU3Z3pEY1BsQVB4cDZfcG9XLXNGNjZNTHc4NV81VzlWaTRfQ2lfWlZqVVM4R3JQTmtFQXc0eUx0MDNBME1ZU2NNNVBhNFXSAbwBQVVfeXFMT01Ba3hqMGs3TThJZEdJNDVScnZ4cmFOUGRYQ1AzTHM3MHVsNDdVLVhYLWN6N2hHUzFqSzBjc1JhSFM5dlJqcnVGelFnaU5BOHN1U2EycGZydzloT1o3c2pPSjVBOWwta1dsOTZYMjUtN0lZOWd6cE95MXNQWFphdnM4YUVoNW5KcTNVd01UOXRJaUZSaXkta0NLMmphZHhoYlZQTW50b2RNTUFYd29DZlhTM2FVTExMTlpkemo?oc=5",
+   "date": "2026-12-28T02:38:03+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "5e7cefd1d6c8",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Secures Japan Approval for Truxima, Expanding Oncology Portfolio Into Blood Cancers - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GR2xZc2VaaVBsSnpITHFKX0dERU4wZXB0R2w2YndrRlhOR2Z5TzJQNEM5NFNjckZldks2SjFXZzJaV3BYdTFBcVdwN3dwUkdpa0NuM3lIcFFUcHhlMzNIMWozTlhGTXhzNGNVVFo1OTAtVmx4?oc=5",
+   "date": "2026-12-28T01:57:54+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "258336c4f126",
+   "source": "Google News: biosimilar",
+   "title": "South Korea's Celltrion Wins Japanese Approval for Blood Cancer Drug Truxima, Completing Oncology Portfolio After Solid Tumors - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91dExTazFoWS1sMmJHMUI1U1VtcDF3cnZ2ZXR1Mm1yeUZyLTNHNnNOcE1ZelpSZUlWNEN2Y0RJOTVfaGxpYmd1cVk3c1NFUmpUZG85bjRPeG10UEItMW1wSHd4RzJQSW5pX0hXNjJST1MzSi1RVVE?oc=5",
+   "date": "2026-12-28T00:55:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "fb08eeab80e5",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Wins Japan Approval for Blood Cancer Drug Truxima - CEO Insights Asia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDVNMWNDM210MFhYaEtZS3ZhUS1PYTVDWnpTc2hOdk1XX3VvREluY3I5Y254b0k1NTUtdnN2RTRmcGNweGRHMW9HazA2TnlZdTA5Qlc5QXlyX2pseWNVeGdjNnpMTFFoSzFCVnViQmdDQWRzVllHMFVCN2dCelFablk3VXlvZU05TmNwOVRDMTRVWko2UUFoc2hQYjFiY1o1dzRwMVd0aXFEbGRqRDlNUk1B?oc=5",
+   "date": "2026-12-27T23:11:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "955be69f1449",
+   "source": "Google News: biosimilar",
+   "title": "Jordan enacts updated regulations for biosimilar drug registration - وكالة الانباء الاردنية",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNU9sUHNKWUM3dTJzNWkzUFJ3WTJwdUpRS0dkRTVpTXRTZzNuRFcxZ2FMTnpoc2RTYU0ta3BEZFNUc0JvQUk0MDhteHNieWpiN0tVMFdmYzBYNHptSXVRRFVIX3ZBbElXb2pFQ29qTkFVYnZFRk5XZE9YR01vMDNnckxyM3E5aW9qQS1RUzNwY1hHWVZfaEFKQ2VmRGVHbXlqUTFLX0g5eWtPSkZBaV9hT0o0WQ?oc=5",
+   "date": "2026-12-27T10:49:51+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "bcf0270f3e2c",
    "source": "Google News: biosimilar",
@@ -281,6 +373,16 @@
    "watch": []
   },
   {
+   "id": "79e6ffc91519",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Gets Approval For Denosumab Biosimilar In Japan - Sahi",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVBmb0x2Wm5vVXBVSW12WWpFYmdRUzNkWlB1SnA2QmJZbXhPenhKUFZhZTdwY3JpYTFJVDNrZkV3SEpKSkYzOUMxMnRFZURIUWRSOVVNelJSbDItNHI3dEFRTkRQa3BaSHczenlxMzVmVHVBcmZISGZxLW15QUxGYkFCamM4QQ?oc=5",
+   "date": "2026-12-24T04:55:27+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "5219cb938fd1",
    "source": "Google News: biosimilar",
    "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment - The Economic Times",
@@ -296,6 +398,16 @@
    "title": "[2026 Year in Review] Korean drugmakers make gains but face hurdles in global drug development - Korea Biomedical Review",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JR011eENZeGRIWlprM0F3c2VUZkx0Ui1UN2hmWE5Ra21xeHZ1LXprNDZJdWRnZm12QllSMWFSSkNSLW55Q090NzRhclZtYnM5U3AzTjZjSUZKLW9xcXgxRUw3eHBjZjRpQmNOUFBR0gFyQVVfeXFMTlE3d2JEWjltVkFwODJTN3o2UzdFS2JsX2FUTUxQYjNKbnNyVll5M1pFQXdyUzNqMnIzREpxSmVfcGpERHVtbW9wZ29BeW4wcmpCV012LV9mbE1nTE82RS02MWtmRGxZcjA5UXZjMkZTeG5B?oc=5",
    "date": "2026-12-24T04:26:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "759c15b1733d",
+   "source": "Google News: biosimilar",
+   "title": "Lupin gains Japanese approval for Denosumab biosimilar, enhancing global biosimilar strategy - TaxGuru",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbHFNcElKVWEyYU0xSWFuQ3FtdEVia1hISm5oT0NSY3hhSEtRNnVJUVpxUkVrVlpCeUl3MnFCQTRBUGxlbFpCdmEtNVEyZERlRGtqSDh0Y1QxMHpzcndwbmVHVF9SbEF6T0N2bW5ZMFdIWERkSXNDWVJJa1lqSDlhdzBOUE1kZTduN1k3VndIRlNrREhsYU5HanNlbDRFOGNkcHJOTGl2VW94NzROLTdtR3VMYlJXZDE2elpEXzNQS0Q1NGhwQnItck1TNkI?oc=5",
+   "date": "2026-12-24T04:24:31+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -445,6 +557,16 @@
    ]
   },
   {
+   "id": "71f90410ba15",
+   "source": "Google News: biosimilar",
+   "title": "Italy finds Novartis, Genentech, Biogen, Samsung ran pay-for-delay deal - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnNITHh6cXRXdWpBZEFHOGJiQUJWRllzS01xaWJiakFMLWd4OUQ0X0NtUm45R01RVnJfRFc0NEc4VFBVZmdQQXkzUzFmNjh3T0ZVZTRaUnRMYVNkV2lLVjV6alRBdXd5b3AwWGJyY05abENzUnNqZW1pelllOTZocUF2aTdOdWJpVlZFOFhqcEw2bFU?oc=5",
+   "date": "2026-12-23T16:24:19+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "332cf9f6b9a8",
    "source": "Endpoints News",
    "title": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
@@ -591,6 +713,18 @@
    ]
   },
   {
+   "id": "d99cf7345fd7",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion's Oncology Biosimilars Expand Prescription Market Share in Major European Markets - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44YVhndktFa1ZaVnhhcE5JUTZLanI2VWJQdUdZb0ZVSjE4Q2pfVUs1emUzck9WaHFxQm9Gd3FpWm9YT25IbzJhWTBPOE40UGI2aGZCb28tZHo?oc=5",
+   "date": "2026-12-23T00:31:19+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
    "id": "6c9dde6f4dd6",
    "source": "Google News: biosimilar",
    "title": "Low Hanging Fruit: Biosimilars, PBM Spread Pricing, Pharmacy Legislation Is Bipartisan Win - Pink Sheet",
@@ -638,6 +772,16 @@
    "date": "2026-12-22T17:19:32+00:00",
    "snippet": "Acting FDA Chief of Staff Lowell Zeta will leave the agency on Jan. 9, an agency spokesperson confirmed to Endpoints News. Zeta, who's been in the role since May, returned to the agency as deputy ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "b417ead78e97",
+   "source": "Google News: biosimilar",
+   "title": "US Congress passes biosimilar reforms, likeness law, but not right-to-repair - MLex",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT0FKcE5oX0EyVkxhT0I0ZjNYMjFiU2R6b3F4aGFqNFRjVVpmUkwwcUo4QmxCT0VDalE3ZXduMVFJU1BPUDBUUVQ3R0F0VG02LUVKZ2NEVWFjUXdsTjN2WkhuTmpCX3dMSC1OQnRDSmIyVkN4Z2dXREdSWFA5YUp6T1lLb1ZKeFhjMlhkTmtWR180Zm00STdUOGRBdFBnMW1TSEw1ejFpdlVZYWsyR2lmVjlicThZZ0w10gFaQVVfeXFMTmpWOEMtZklyaFk1M0pIcWg1NUVaYUdXMk9USHhCY0V6cGd6LTR2Z2w0MFRzbDFmT0dkTXRndW1UemJMZWVCa1ZwTHFra01vNFE2Q2EtcElCcGNn?oc=5",
+   "date": "2026-12-22T17:06:14+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -850,6 +994,18 @@
    "biosimilar": true,
    "watch": [
     "Teva"
+   ]
+  },
+  {
+   "id": "acfb540b33c0",
+   "source": "Google News: biosimilar",
+   "title": "Dr. Reddy's faces Abatacept setback. Can semaglutide remedy the situation? - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmxrQmVyaTRvVFJFYnhOblROTU1zclZvYWdWa3BXenlpc25HRFR5VFotTEhGTTFPdjlsUHVvNFFRblo5ZndFMm9jZFhkTG90eVNMTkI3SVFmckVTMmJvTEVxTmVLRlFqNzAyRWpNd2NNTnlRWVRkYTdmRnBQZVYzV0ExcFJSNzFtbjZUa0tiS25uTTNNS3NtNmQ2U1RIOGZ3S2RKb2tFOWtwYV9PZjlGcGxvSUdFWENLM1ozSHhqMmtCRzBWNFE0RXk4WEZ1SE3SAdQBQVVfeXFMUHpyaU5oUkhwZHV5bXpJQVB5bl9YSHcwOHd2NEdhZnlxc0pwYmJEQUo3SzRyV0Y3QkU5ZWNPaXRoc0xjX29UTEw4dV9CUkZ0TzV3bWRWT1FwMWtRU1VndkpfcF9iUTJWU3E3ZDlOLXhoZHBTWkRyc3JnRERXemJ3U0xQMFRSd2NDd0drQ05scElTUk8yVVk3UzZ6Y0NZZ0JRS0w0Uk1ueFAzVEpxbXF2UXliT2tIa05BRkZxSm9fVkVMN1pqOXBXeF9CemVZWWc0Qjg1aU0?oc=5",
+   "date": "2026-12-22T08:24:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Dr. Reddy"
    ]
   },
   {
@@ -21095,110 +21251,6 @@
    "date": "2026-10-29T11:21:53+00:00",
    "snippet": "Eli Lilly once again dominated revenue expectations, blowing past Wall Street's estimates by about $2 billion. The world's most valuable healthcare company posted $24.4 billion in third-quarter revenue, aided by what ...",
    "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d8c675cd1d1f",
-   "source": "Endpoints News",
-   "title": "Dren Bio raises $350M to get blood cancer drug onto market in 2027",
-   "link": "https://endpoints.news/dren-bio-raises-350m-to-get-blood-cancer-drug-onto-market-in-2027/",
-   "date": "2026-10-29T11:00:08+00:00",
-   "snippet": "Dren Bio has raised $350 million, hoping to get its lead blood cancer drug onto the market by the end of 2027, the California drug developer exclusively told Endpoints News. The Thursday morning haul will ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "e00e3e217eca",
-   "source": "Endpoints News",
-   "title": "Flagship Pioneering merges three of its companies for AI drug discovery",
-   "link": "https://endpoints.news/flagship-pioneering-merges-three-of-its-companies-for-ai-drug-discovery/",
-   "date": "2026-10-29T10:30:03+00:00",
-   "snippet": "Flagship Pioneering is combining three of its portfolio companies, including one that has been around for a decade, in an effort to compete in the bustling AI drug discovery field. The Cambridge, MA-based incubator and ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "6fad439f7442",
-   "source": "BioPharma Dive",
-   "title": "Flagship blends three biotech startups to form Etcelera",
-   "link": "https://www.biopharmadive.com/news/flagship-etcelera-etiome-empress-cellarity-launch/872947/",
-   "date": "2026-10-29T10:30:00+00:00",
-   "snippet": "Etiome, Cellarity and Empress Therapeutics are being combined into one new AI-aided drugmaker claiming to possess the ability to better predict the way new medicines will fare in humans.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "8792367229bd",
-   "source": "Google News: biosimilar",
-   "title": "Stada secures US approval for Lucentis biosimilar Lucamzi - The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnJRUWRzMG9sWWZZSmNUbHJTRzgzMC1rMmpnVER0cFN6eUxuTmtKaVZNSDNSWTBRM2Y3S0NpNHJhUW0xbWR3TVkycVY2eThIYWQ2MFJXVDhhQ28xWi1GblA3OTl4OHpsZkVpVjBUYjJvSUpfTlBzR3BuQ1VaZ2tGeXRwNmxUMEpzVFV3ZzI2bVpkYmpVQzJjbl84WjFjRHJIUC1kUlNIRUdKUQ?oc=5",
-   "date": "2026-10-29T10:15:12+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3b37f162aada",
-   "source": "Google News: biosimilar",
-   "title": "Another Voice: Biosimilars can drive down cots but only if managed attentively - Buffalo News",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjBFNGxtVjRZM3JlenpXY0ZmU2xnRFVaVzhVSVZ2RG9uODRBaDlXU1lCdFFUcFJpYzNQRUp2cUhzWFhxQWNhMzk3alpBdUk3RVd3UFJSUU1OSGxXcjQ5ZjhDckNHd0VsTjBEZkpmeVQxbzBzWXozd0VjWGU5RUMtUUwwLWJBRDBJ?oc=5",
-   "date": "2026-10-29T10:15:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "163c0fe9709f",
-   "source": "Fierce Biotech",
-   "title": "Ascletis’ challenger to Lilly’s Foundayo hits goals in phase 2 diabetes trial",
-   "link": "https://www.fiercebiotech.com/biotech/ascletis-challenger-eli-lillys-foundayo-hits-goals-phase-2-diabetes-trial",
-   "date": "2026-10-29T09:56:21.095681+00:00",
-   "snippet": "A phase 2 trial of Ascletis’ oral GLP-1 drug candidate has hit its primary and secondary endpoints, positioning the Chinese biotech to mount a two-front attack on Eli Lilly’s Foundayo.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "134af235ac17",
-   "source": "Google News: biosimilar",
-   "title": "Adalvo expands biosimilars portfolio with Romiplostim programme acquisition from Enzene - Manufacturing Chemist",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR1VoZC1tM1RjMFhDcmlwMGdsM3ZGSjBKeUgwTm9ORTd4ZkpvM2hjRWZ6VWN4endZQnQ2LXB0WUl5RkZCbVRBYUE1ejB4NHlUUEFfczdmZ1FySDBPYUhfUnNSMHQzbnlndkdPQ1A0ajZGcnFRSUNaZHhyS0F4cEdpck96TDJNUU5XZEpVTmI2bkN1SDhYVWhyclA2Y052WURZQjZEZE1CYnBOR1Nu?oc=5",
-   "date": "2026-10-29T08:48:11+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6a2017b2184d",
-   "source": "Google News: biosimilar",
-   "title": "Biocon Limited Expands Global Access to Affordable Medicines Through Biosimilars and Generics - Machine Maker",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQi0yOGlndVcyZTVMTmZSVWlKMFpLbGpUcGpSRTRyTU9UTTVISTlaWlVsbnp4SnpXeWxweXRQRTlBN1UwVUhBdTliQ2ZQZDBJRkJKZ3ZxQmpIeHVSLTRfNTB4Uk5zOUpJUGFySUVkMGdqRVBSN3pSSmtXN2xaUjQ5dUE3S3czWUhpS2hxTzZoWGhpdm5RYldtcUpGdmdMZVZQaGtYSlV6UnAyaThFdUszQW93YThUSGV6bFF1STVDQ0NJbVM2WkE?oc=5",
-   "date": "2026-10-29T06:28:25+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Biocon"
-   ]
-  },
-  {
-   "id": "53549c121a19",
-   "source": "Google News: biosimilar",
-   "title": "Samsung Bioepis Q3 revenue inches up on Epysqli, Pyzchiva sales - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVSlV0QjQ4R1o3OHI1SFExeGZiWmg4bEU0NVUwUzRPc3JDTGh0b3dZZDJyMmZqbGc0S2lGRFNySVl6MDNVYzlDQ0pqWGp3TF9paGJPa0RtNkFwaE4zRFFod21ra0dxcWItbGYwaVA0ZEFDZ9IBckFVX3lxTFBVSlV0QjQ4R1o3OHI1SFExeGZiWmg4bEU0NVUwUzRPc3JDTGh0b3dZZDJyMmZqbGc0S2lGRFNySVl6MDNVYzlDQ0pqWGp3TF9paGJPa0RtNkFwaE4zRFFod21ra0dxcWItbGYwaVA0ZEFDZw?oc=5",
-   "date": "2026-10-29T02:00:36+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Samsung Bioepis"
-   ]
-  },
-  {
-   "id": "f5b7cedae9a3",
-   "source": "Google News: biosimilar",
-   "title": "The strict regulatory barriers, which have been considered a chronic challenge for the domestic bios.. - 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHZjhab1RuajRSVkdWa2wzUXVBSkxpczNXUEpHdXZ3V1ZtMHk5Vm5oa055bVI1X2NnUnB4T2hrWk9sdHdPN3h3UEgzVQ?oc=5",
-   "date": "2026-10-29T01:13:19+00:00",
-   "snippet": "",
-   "biosimilar": true,
    "watch": []
   }
  ]
