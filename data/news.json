@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:42:41.123614+00:00",
+ "updated": "2026-12-28T01:02:11.299731+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
@@ -46,9 +46,9 @@
   },
   {
    "name": "Google News: biosimilar",
-   "ok": true,
-   "count": 60,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
@@ -21197,56 +21197,6 @@
    "title": "The strict regulatory barriers, which have been considered a chronic challenge for the domestic bios.. - 매일경제",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHZjhab1RuajRSVkdWa2wzUXVBSkxpczNXUEpHdXZ3V1ZtMHk5Vm5oa055bVI1X2NnUnB4T2hrWk9sdHdPN3h3UEgzVQ?oc=5",
    "date": "2026-10-29T01:13:19+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "121042f94c5b",
-   "source": "Google News: biosimilar",
-   "title": "Korea Eases Biosimilar Rules, Waiving Toxicity and Phase 3 Studies - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSEYwRGhWa1FnOUdOT2tnWWZLd3phZUpyYkVfN2pmdEhYRWptbDJOdmxWRjE2WnFQMFYwbC1jZ1ZPaTRMMjdlMEVpb3NOUFRKclBCU29MVzUzbDZoZ0ctNW5yeW9iNFFUTER3NkktWC1zekN5Mzd4aUk1MXVDTXpZWGtBYWEta1ZSZGdBSFZSQ2lXNGFEdS11RzM4UDhtTXhX?oc=5",
-   "date": "2026-10-29T00:25:48+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0ab5ebd42acf",
-   "source": "Google News: biosimilar",
-   "title": "Regeneron and Amgen call a truce on two Eylea biosimilar patents - Life Sciences IP Review",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbC1idWFKMWZMR1YtLU53NzIwSDBaYS1Iei1CZmVERkVfX0stVm9kN0xEN3Z3MllHd0JfWVhKRzRrUGNfV1A0WUVhTFljVFBiak1WazQxaUZLMml3d0tRWnF1Z3pIVTdTaWNsQm9PNm9yR3lHcVZtMmwyU0NydmM3R3hzMHpZM2Z6WVdUZGhqdW96Q2RBaC1fcWZHN2F0b0E0dHFCREVPdDlNSnhvT0E?oc=5",
-   "date": "2026-10-28T22:26:45+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5a3495574796",
-   "source": "Fierce Biotech",
-   "title": "Genmab's $8B Merus bet delivers as bispecific combo halves risk of death in phase 3",
-   "link": "https://www.fiercebiotech.com/biotech/genmabs-head-and-neck-cancer-bispecific-cuts-risk-death-half-ph3",
-   "date": "2026-10-28T21:47:49.595290+00:00",
-   "snippet": "Capping off a busy few days in Spain, Genmab reported results from the first interim analysis of a phase 3 trial showing that adding its bispecific antibody petosemtamab to Merck & Co.'s Keytruda cut the risk of death by 50% compared with Keytruda alone in patients with ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b5811fec32eb",
-   "source": "Fierce Biotech",
-   "title": "FDA’s rare disease framework aims to ‘stand the test of time’",
-   "link": "https://www.fiercebiotech.com/biotech/fdas-rare-disease-framework-aims-stand-test-time",
-   "date": "2026-10-28T21:47:49.595290+00:00",
-   "snippet": "During a public hearing Wednesday to discuss a newly proposed rare disease framework, FDA center director Michael Davis, M.D., Ph.D., said the agency aims to design a scheme that “stands the test of time.”",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5255d0e71e5f",
-   "source": "Google News: biosimilar",
-   "title": "Biosimilar Cost Cutting: Saving on Humira, Remicade, and Stelara - GoodRx",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVBlR3JnaHdmelQ4Q0hleEFFZkh3SmFhX2FiUHpPVW9hTXRfWEF5MGZ6U1ZBRzMxaHFwZDlseEdDU2pmaTVPcU1WdkJ6RTJDWGxwNjlramxXemJNeGl4WUpOclEwRHFtbGtDQ3BPZ05SSV9iNTIzSjEwelVMWnRDd1pJaw?oc=5",
-   "date": "2026-10-28T21:19:23+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
