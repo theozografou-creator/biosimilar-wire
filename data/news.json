@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:23:24.398078+00:00",
+ "updated": "2026-12-29T07:00:05.359360+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,16 @@
  ],
  "items": [
   {
+   "id": "9f307aeb6e6e",
+   "source": "Google News: biosimilar",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-29 — cnbctv:dfc5e6033094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQ1UxX1ZCLW1oOGlYaERINmRFbi1EMnJ4eENRRkk2TlZQbjhhVmtRU1hNOC05NU5GbzNBZFo4QXNxTzB2a3IwU0VQd3BJMmJCM0tPSERLSUxKanBaOUtxX2NtY1k0OEk?oc=5",
+   "date": "2026-12-29T04:30:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "5716ef2a5615",
    "source": "Google News: biosimilar",
    "title": "Did Denosumab Biosimilar Launches Just Shift Teva Stock Investment Narrative? - Simply Wall St",
@@ -70,6 +80,16 @@
    "title": "Multidisciplinary Care Could Close Gaps in Biosimilar Denosumab Use - Center for Biosimilars",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjJ5WXltYkg1Ykh0ZUJsTWVYQlBHZjRIa3VMR3lTTzJnVEMyMXBMUjNuTFBINEQzU05aQ1FvanROVjR2SlVuWS1DeUNlTHBfdS1vaDk5TXFqXzVvQ2prY0tpVVEwdk9OdS1GMkJYLWRPLVZtRTBGSEFQQ29jWmFxRDVzYWhpcTFReTlUS0Jwbnp0YXhUUlc2UllVR0VRNHVMeEhQOVIwM1haeFhCYkE?oc=5",
    "date": "2026-12-28T20:16:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f96f0fde0dc2",
+   "source": "Google News: biosimilar",
+   "title": "FDA's Year-End Approval Finale: Amgen Biosimilar Pending, Cogent's New Drug Faces Liver Injury Concerns and Possible Delay - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wbk42bUJGZVVMa1c3Sk5FVVUwd0lERmFjU3ZrNW1MLXlpMnVwTFdjU21NZ0tQRkFlQXJVVjlBVWUzRWZuRkNJeU9CU2JyWlN3SEd6MXNLNzB0QjNzMGhSWnFNYUU5Mkc4cU1GYkJZY1RVY0J2MHc?oc=5",
+   "date": "2026-12-28T18:15:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -277,6 +297,16 @@
    "watch": [
     "Dr. Reddy"
    ]
+  },
+  {
+   "id": "1b748fe1279b",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Shares Fall Despite Japanese Biosimilar Approval - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOENVLWdheGJOdzQ4Y1kxdWdBN3gxU0NlbGs1bTNmeGZ0R0tPNXdUOHRvbkUtaV9paU13V1daTFN3RWVONGs0VEFOdVRhOFBVNW5aTjFjNEF0OExMM0ZUS3ZwT0p5aFBpVXVnS1o2bFlRTWtRWDNNY2phSE4xQWFLNDRJTFpVV3hLM0VGTmF5b0hVc0FtSlM1SU5NOTJQTFF0NDRXUjRnOGRKQVJySUpNVFRGb2FLWFNJdFZZ?oc=5",
+   "date": "2026-12-25T17:30:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "67c2da68a04f",
@@ -831,6 +861,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "a341679d0262",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Expands Oncology Market Share in Europe as Vegzelma Leads Prescriptions for Second Consecutive Year - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OM2tmMGxkbUVIYTZHaXNjRlBZWHA4cV9fRWVIdjF0dUZlckdTZnFaYzlXOWFnWlJsTVJ0Z1huNlA0SV9TOVRwMnJ2dUQ4VWlrczczNmxn?oc=5",
+   "date": "2026-12-23T07:18:53+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
   },
   {
    "id": "c0f3b3c982b4",
@@ -20988,60 +21030,6 @@
    "watch": [
     "Samsung Bioepis"
    ]
-  },
-  {
-   "id": "d0858eb11c81",
-   "source": "Endpoints News",
-   "title": "Aspen Neuroscience lands $141M IPO, while Bambusa secures $169M",
-   "link": "https://endpoints.news/aspen-neuroscience-lands-141m-ipo-while-bambusa-secures-169m/",
-   "date": "2026-10-30T06:11:31+00:00",
-   "snippet": "A Parkinson's cell therapy biotech and an I&I startup from former BioNTech leaders will join the public markets on Friday, extending a sizzling IPO streak for drug developers. Aspen Neuroscience will collect ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "63c16e76b622",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Expands European Biosimilar Market Share as New Products Account for 67% of Revenue - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxUmNiSDNtemlQb01wTFhvMHNpTEJzZjBRZl9iZ2VkR2x3WnVnWXQ1UHYwUGhWNTh2VzR5WTMtSlFFMDNYeDRZQml4eVlWbWg2SVp2TkVGamcxZDJlMmQybVY4ZXlvNFZKTkZTZ0RRVFRlR2I1Mmc?oc=5",
-   "date": "2026-10-30T02:55:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "9b1ac70643d6",
-   "source": "BioPharma Dive",
-   "title": "Aspen raises a $140M IPO in pursuit of a cell therapy for Parkinson’s",
-   "link": "https://www.biopharmadive.com/news/aspen-neuroscience-parkinsons-ipo-pricing/873050/",
-   "date": "2026-10-30T02:38:00+00:00",
-   "snippet": "The San Diego biotechnology startup is one of several firms working on a cutting-edge technique with the potential to slow or even halt the neurodegenerative condition.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "66aeb189d48e",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion grows Europe biosimilar sales as new drugs drive 67% of revenue - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdG1kRkk4VWpKYi1lVWFnRFBBYjVRZTdVQXJBcXJkbFU2ODYzbkNIRkdiVHYwdkcwbTZiUFd5MGNkWXdUSW9WRHFnSlhzS29XSHowYXZwQUNZWWFudDYtVjdfU0VxbGQ1Mm5kMkNJRk9qZGhmTHJfLUNnYm1VbFczOdIBlAFBVV95cUxPTUpva0xKWVB4MWFMbUxvVHJPWE9JTkluUVRNa19ha1BhM2lCV0tzWFcta29aQkVhb3gzeTB2Z3ZaNTZYS2lRTzI2TDhEcXNtWFJudXd4MTZBRXI1MTdTOUFva05mSkR1cElSX3Z5X0ZNUjRUOW5NdlItd0NpUC1UaFV3NTJhOFZiQ2xPOFhmYS1SQkkz?oc=5",
-   "date": "2026-10-30T02:24:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "4279b3b81229",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - Index-Journal",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IcXpycTBVRUp5MEdMMkIyWlVnNzFoZmVqd0NkY1Z3MlU2R1pOY0JxMjRySGp6ZGtoczhieHRFU0U1SndwaUFWQ0p1LU9aM0V1WFV3MUhtVWo5ZTk5Uk03MDFaNENGVjRhMXl2aEdiMmxTQWF1?oc=5",
-   "date": "2026-10-30T01:03:59+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
