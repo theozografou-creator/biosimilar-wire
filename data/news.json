@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:13:26.763282+00:00",
+ "updated": "2026-12-29T23:32:28.032416+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,38 @@
  ],
  "items": [
   {
+   "id": "2313147f792a",
+   "source": "Google News: biosimilar",
+   "title": "FDA Accepts Samsung Bioepis’ BLA for Review for Proposed Keytruda Biosimilar - Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUdXLTl1YlpSX0JIdWJJN08ybGN1SE5Qb2lyeVBBRVE3UFlSVWcyYzNNOHd2WUpDeVc1OWkxSHhWTTJRU01ldzdQU0ZSRmtWQjI4TV95amJ0aGdueGVYaGhnQ2h6R0QwcTF4amhrSDA2QnExMG9fT2I3RUZZMFpHTDZCQzJRbmxnbkhhenNjVnpOckxRczk0VkIyYi1URncyRGJTRjlOOVEwRm9fbGJoa1p0XzhzbXpuT1dueFZR?oc=5",
+   "date": "2026-12-29T19:26:32+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "0e633a8faa70",
+   "source": "Endpoints News",
+   "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+   "link": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+   "date": "2026-12-29T19:25:45+00:00",
+   "snippet": "Moderna may be done paying settlement money to Roivant and Arbutus Biopharma, after an appeals court sided with the global Covid-19 vaccinemaker in a closely watched patent case. A federal appeals court for the federal ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "70460e2fa078",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilars Deals Explode In 2026, As Industry Leaders Lay Groundwork For Future Opportunity - insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdWUwTlJSbHA3ZWRLQnJsVjNBakFLbGJZVkc1Y3RXRVNoX1UxQ3k5dnRTd29MYzZXbldmbWVOVml6ZFY3NEItaGRqV2FwV1M0Q195aU00Um1LaFhvZUVVQWJOUDQxNU1rMVJlVjgwZnlFRTZCdE1XV1VrZEh2MTNjejczdW9RUHZPUGl0TVdJN1lua1JsaUZYcTQzUnp5TkI0TVRrQlRSUFl1cHlDY0JDaWtlRXVGTnhLOTNycnpBUnYwcHhQU3p4S1NaanVLY0kzbXZBb2tOV3hRS0lkU2c0ZDZjc0luQ2Vab1daVGw2NzNfbG85MUU0SmQ2Qmo2WnA3LTJYSThsSFV5VFZL?oc=5",
+   "date": "2026-12-29T17:24:09+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "d7ab5323ad6d",
    "source": "Google News: biosimilar",
    "title": "Merck & Co. stock: FDA accepts rival Keytruda biosimilar filing - AD HOC NEWS",
@@ -75,6 +107,18 @@
    ]
   },
   {
+   "id": "e18bc5755b9d",
+   "source": "Google News: biosimilar",
+   "title": "Merck faces another Keytruda biosimilar challenger after FDA accepts Samsung Bioepis application for review - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTUpRbEZVZXd3Nk0wODIwYk9IVXFuX3NkRjZ0dW5PclNObWFJV2VDZmh5T29SRF9BbVFwT3JJdWVqUlNUYkx1NEgwcFBFNEtQWWdtT2JCbXhONFhvV2pWS3hhOFdrNDZhR1h6Y1lRcUFZYWdfenZxNHhJazBGZEYyZGVsSXpKcThIaUxIUGdjVzFEeENnV3lXQUFieFhOTENheHV5RG9wTEVXVkZsbllrTHM5TkdvMlBzZHZRSEo0b2hwU28yaldmeHduU2c5aV8zMTlOaEx3b21wMjF6ay1GWm9DMGNsWVl6WG5kaw?oc=5",
+   "date": "2026-12-29T14:14:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
    "id": "253c7e858b49",
    "source": "Google News: biosimilar",
    "title": "U.S. FDA Accepts for Review BLA for SB27, Samsung Bioepis’ Proposed Biosimilar to Keytruda (Pembrolizumab) - Business Wire",
@@ -85,6 +129,16 @@
    "watch": [
     "Samsung Bioepis"
    ]
+  },
+  {
+   "id": "33dc61e1cff9",
+   "source": "Google News: biosimilar",
+   "title": "Biosimilar Notice May Be Given Prior To FDA Approval - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGJIblVqSWEtdzl1QWZZOHFqWm1jd2R5Qm9EajFhRGNoNW1KM1BtdGRBTy04OHVRS2hmcWlwTzNwdVdXNldsdDlDX2Vja216ME5lSjh3RndFQ1RQclU3eUdUeXlILUlBV3hZRWk4NHJKOHlCV3hLam9BdnJwT1BiMDNuc2I4cHF3aExnNXFOWVlrTXBRWkd6elVrTU0tUHZ1eDJJMGt2cy03bHpmSmF1aDcwM1JZcFdZUE9ySTJHU2paZGRS?oc=5",
+   "date": "2026-12-29T08:02:24+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "9f307aeb6e6e",
@@ -637,6 +691,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "10e8f42ca5a9",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Expands Oncology Market Share in Europe as Vegzelma Leads Prescriptions for Second Consecutive Year - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13dk00NWVFYldTRDVXN18xc1lrSGp0cFdHMEhTUV9qMXNpNm5nU1JuZ1RJZWRva1VvdnBzYXFPMF9lS2l5QXRhaXRyc2NwODhrdmRDZjJ3?oc=5",
+   "date": "2026-12-24T05:31:13+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
   },
   {
    "id": "da6d440353db",
@@ -20651,56 +20717,6 @@
    "title": "Cancer drug price cuts average 50.8%, but reduction is just 13.8%, say access groups - The South First",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamt5TE9rd3R0Mzd4OTNLVE1UY0syX1pGSzRUUERleHFibkh3cjFManktN0ZYSjU5dzRxeWtfSFdlM1g5c1JQYnpKdmlVMlRJYzF3QnZSWUhJU0VCZ0hnSUdhdFgwV3hwd2RVRl9ZUGJvazk3Mk5IOHZ2U1d4TWp0bk13UWlQZkdmcldVUVhfeFR6bnVodkpUQU5ybWkyYU40eV96UnhqUmZnU0E4UTVIZ2FxQWEwWnIyZTJB?oc=5",
    "date": "2026-10-31T01:31:15+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "ccbe5db9876a",
-   "source": "Fierce Pharma",
-   "title": "As Skyrizi and Rinvoq dominate AbbVie's Q3, analysts ask what's next",
-   "link": "https://www.fiercepharma.com/pharma/skyrizi-and-rinvoq-dominate-abbvie-q3-investors-question-whats-next",
-   "date": "2026-10-30T21:44:27.253147+00:00",
-   "snippet": "Analysts were eager to learn more about AbbVie's plans beyond immunology as Rinvoq and Skyrizi headlined the Chicago drugmaker's third-quarter earnings.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "24999878189b",
-   "source": "Fierce Biotech",
-   "title": "Bracco invests $230M in first US diagnostic imaging manufacturing facility",
-   "link": "https://www.fiercebiotech.com/medtech/bracco-invests-230m-first-us-diagnostic-imaging-manufacturing-facility",
-   "date": "2026-10-30T18:52:18.662845+00:00",
-   "snippet": "Bracco announced it will invest $230 million to establish its first U.S. manufacturing facility for injectable contrast media in Sanford, North Carolina.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d0f1cfbf2153",
-   "source": "Big Molecule Watch",
-   "title": "Armed Cell Therapeutics Acquires Preclinical CAR-T Portfolio from Lakefront",
-   "link": "https://www.bigmoleculewatch.com/2026/10/30/armed-cell-therapeutics-acquires-preclinical-car-t-portfolio-from-lakefront/",
-   "date": "2026-10-30T18:08:53+00:00",
-   "snippet": "On October 14, 2026, Armed Cell Therapeutics BV (“Armed Cell”) announced that it acquired a portfolio of preclinical CAR-T assets from Lakefront Biotherapeutics NV (“Lakefront”), formerly Galapagos NV. The two lead programs focus on non-Hodgkin lymphoma and small cell lung ...",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "056a6fdb71ed",
-   "source": "Google News: biosimilar",
-   "title": "Omlyclo, a New Biosimilar for Chronic Hives, Is Now Available - NewBeauty",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTBGUmwtNHdHX3oxV1JTcjJtVTI4RjNqTEEzcE0wRUxhZjNCb3JCOHNLWS0tV1lxOTJLWk53Wm1vZWVPTGJoemR6aTZVT0pSb3cwc2FsWkpJNmxxWGhFcHFzZHJpbEZLLXpxd2xvQlZSZ0VuWWNLSm9KY2RtNVNOdnBSckI1Z201SHkyTXdxNA?oc=5",
-   "date": "2026-10-30T18:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6a73b896668c",
-   "source": "Google News: biosimilar",
-   "title": "Webinar: Beyond the Composition of Matter – AI and the Biosimilar Patent Landscape - IPWatchdog",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1Uwck9qVUNKX2tGcllRc0RSRm1jdmEwOEVPNUdJcWctY1hOQm45V0dDbHI0VUZwbnJzRWdLNVh6UXlOQllyN1MzcnBFSmM3ZURBVjROQVJ0TS1uV09JY01SaFUwWTdvU2RsZWVCaVhTZkJTQ2EtYzYzN1I4NFpxT0phMXFCQkktZ2hnR1BjZV96NGdGb0E?oc=5",
-   "date": "2026-10-30T17:34:04+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
