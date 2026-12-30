@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:20:15.486974+00:00",
+ "updated": "2026-12-30T23:36:08.392388+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -52,6 +52,150 @@
   }
  ],
  "items": [
+  {
+   "id": "7c26c29d4df1",
+   "source": "Google News: biosimilar",
+   "title": "Circular Dichroism Spectrometers Market Forecast Points Higher Toward 2035 on Biosimilar Analysis and Drug Development Needs - News and Statistics - IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWDVGM01Kc3NBNjRsd1BNWnAtZG1iN19NVHlma2QxZlROLWM4a3JhYkZfdkhNMDM0MnprYzZhNldETXBHZU5uSlJIMk43VmN6LTFfTFJoN21JaGE3X2YtbnlMNlVLWFlaTkFwQ055RHVIYXZ2dGJtaW9tTlN3cjFOaDk4OXF0ZzZ3cVgxQmI5V2lZQlFkMVlNWlZ0OXNaZEdpbndDZGw1dXoweTZTV2FtanhYZ0FWWjhNMFctWWxjeEx5QXVyQnpNTFZKb1ZKcTd3b3FlZkZ6V1BTR0xGTnhGcHowYks?oc=5",
+   "date": "2026-12-30T21:51:19+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f2db8f102f96",
+   "source": "Google News: biosimilar",
+   "title": "Samsung Bioepis Secures US FDA Review Acceptance for Keytruda Biosimilar SB27 - BioPharma APAC",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnRKTHd4VnZfT0dZaDQtUmJYQ2NPUUJfaTZaZllxbmN1ME5tc2ZZLUhkNDhGd3JuMzQ3UVpwSVJQa2FjUW1uV0luQnZSQWh6eXdkckIyaXZmUXN2cE9QTHd4bjNIX1dwV1c0LW1CeXhyMWhGRjNWVzJYd1hRdVRqRmR3aTdQckhOaDQ5X2ZYUjV3MF9LNFVwVXE2WVc3czQ0V1FJNW85a1J1TnE1ZDU5TlZnRC1ub2FZcHhSa3Bn?oc=5",
+   "date": "2026-12-30T20:28:08+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "f053999ad9bc",
+   "source": "Endpoints News",
+   "title": "Oura refreshes registration filing months after postponing IPO",
+   "link": "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+   "date": "2026-12-30T20:11:10+00:00",
+   "snippet": "Three months after Oura pulled its initial public offering, the smart ring maker on Wednesday filed an amended registration statement with the SEC. Oura in September delayed its public market debut at ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "ce819cbfcd74",
+   "source": "Google News: biosimilar",
+   "title": "Amgen (NASDAQ:AMGN) Awaits A Key Regulatory Call As The Year Draws To A Close - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdTVJNVdkMGNqV1I0SlFhSmEzc3cyczBTWU1SMUE1WnRaeF9YWlBINlFVVGs2c0FCLWRreWhDMFlCbUluLWx0RVhTUllXdFhjXzlqa2RUOW5hYjExSVRDRzN2bldRWXlOdk9HaEtaVGk4bVgwOFBWc2xMTXpsLWhCazlBa05nbThJSmgwMnVEYmN2SnN2bE9uOEJLVmVEQzlpdzdZNWhtbFgyZHJiTGktWFRzVm8zbUx3dGRxNw?oc=5",
+   "date": "2026-12-30T19:43:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "7fdafad07233",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon Ink Licensing Agreement for Pembrolizumab Biosimilar in Europe - Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaVk2XzZGbWFhZXVMWk85V3RrSTd3Uzd6aFRYR2g3ZXFYTG53X0VzM1FjMEVVR0t1QmR2VWpsajVaUXlTQk9wQkV6UDZNQVN1Z3pjUDRia3pVakVjUHhkb2NmcWVCRmtCajFiaGFPZEVXek9hVENDcXdYb3QwQllyQmY5ZmxiQXUzYVV3aG5ocXN3dmhNVzM3c2dPNFRBUnBJU3N6T0pudGx0SnVjdG04bFpuclNGQkdFMjl2anFvSm4?oc=5",
+   "date": "2026-12-30T19:26:22+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "a006587add0e",
+   "source": "Google News: biosimilar",
+   "title": "Zydus expands Keytruda biosimilar partnership with Formycon across 21 European markets - Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV3dSNnNwLW55aHczZnAxWXllWUw1d2lubnZ5ZnQ1RVVVTXNQZW9oOGZ1OXhFN1pLY0RvVEdQdHdZS0d2TjhyTk9SeEplYl9TZlVzUDlsaTcydG5uX3RFRTNHM2N0UFpIYkZJZHdJZFRoVWZaM1NaVy1vdUNuZmR4YksxX0FrbUNkaEF6LUhldmpxclk2cllSamZyRnJRV0NkeFlCYy01THFGcl9GbHUyODQxbEhacWdTaUVRd0JkNVR4blFYZ3ZScmJyZHlMNDhM?oc=5",
+   "date": "2026-12-30T17:18:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "2e226c4b64c2",
+   "source": "Google News: biosimilar",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:64fe6bc22094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VR1lVMmhHX1BHeFh3VzAzX014V1hUZVVtS2JIWHZ5SVZzUkd2a0VWa2hsdXhGUVlBUWp2b2NrQ3NubHJUbHF4V1kyWU5zcktoZ185cjRoTnE1Mk1TWm4zZ3J0TU5leTQ?oc=5",
+   "date": "2026-12-30T17:10:08+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "9a5ee92afa3e",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Expands Investigational Keytruda Biosimilar Pact to Europe - Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckw5VVE5VUdFS0hfLWtYQVZwaklKY2g4blRDWmFVZHVGWWhJM2t5NWZVcXlWOEV3Y0ZvTjNoRk1qeWI0LWxhWEUtcHczeXpPQ0VHT2hnREl3MHU1U1pPOVA3UW15cjJGSFhsTzRVNDMxQk9xdEhCUGUza0NrUUc2UVVQR1BOYi1yVUdxVmd5aHYycUV5YkE?oc=5",
+   "date": "2026-12-30T16:14:02+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "c2a5b064b185",
+   "source": "Google News: biosimilar",
+   "title": "Zydus expands pembrolizumab biosimilar rights to 21 European markets - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGFJNW9hRXNkZXhzbXMwTEs1Z2NkQ1duZ0xqRWJ5SkZvaDNBWjJPTlRDTDRXUk1Vckt1cThBNHRXSDdrSTZVSmdvdlJGTkNqaW9fMVhqcmFLb2hkc2NfbTZSOS1hR25aVi14dDRRU2JtcXBkZFNYY0hQQ2VGRUQzV09Fc0x0cTBsZnBlc1NSamdaT0NOdXl1cjhjbGFKemdsN1E2VDBVVGhCQ29KbnVwMnhsMnNpYVhFemk2VU1lYllpMVhFRWN2X3J6dmFuTmFpdWFB0gHYAUFVX3lxTE13blRGWUZlQXhseFlXMllkRDZhc0lzUS1UQVg5bzFabHBmcGJVOXBlUVJYQWdBZUpRY0dmb3I0YmRNQ0Rmc1BTN1ZRMHhvaGtzZkJ6Y0tsM2hnaGtxcHR6b0xOMGQ4a1V6T2YwQWY3a0NhcTRCVDloc09pN2dtWkhybGhSejlfa3ZOMkJmY0dNQk9ya01pT0lUZDRkdU14ZVUxWko2Qzl5bTFlSWhrTDdBME5tVEczMDk5LThHa1p6YktpYnVSaW5YV0FlR0pzbTNIQnF3QVJBcg?oc=5",
+   "date": "2026-12-30T16:01:52+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "a65e20e1b718",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 for European market - PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUldFVVBCUnpRMnJrc1NKRnhhXzlIeFZYUHNyXzJVQmd1aDBzVzN2bi1hR3g1bWpLeXV2QWFQZjI4VDZxc3h2bU9kakhDemtTUm5Na1gzYVRJV3NVREF5aDA3VG0tRFozZ3luRDlnWnZ4SkZZbUk5WmFmVWpFUTFwR1ZmQ25zYXBqRGdIbkpGTDY5VE5jc1gxNDZGeWthMXdRR01ZSmRUOWhRNnJLZ2hmdTN1dk9peTUzMnlGU1NqbWd4NVgtNTVOZnhxOVYzSlA4SVUtYUdlZWktTU56THdyRTMzY3Z3TVlOZVd0MV9nbzFvdW9BWEVVbQ?oc=5",
+   "date": "2026-12-30T16:01:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "b0a4b07f0f6f",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences Enters Exclusive Licensing Deal With Formycon For FYB206 In 21 European Countries - Sahi",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYWwwVFFHNExPSnNHVEJxejZ4TVlSWkZtc2tfemRVd0VkLWxnZ3pkT0dxWjlPcmIyRHFpdzU3ZE9WY0Qtam5WX2N3anZtMmRuWUMtd2k0dzZUSjd6Y1JLVG5BSk0wVVd1Y2k0N0xiMW9MWFFfdEJvZzh0Ym1RZnNKdWRMcGJua3ZET1lmWmxfQTFjS1NrMU55RGR6UVVXa3gxWE5fMmNSWXJKV2ZxM1BFT3VSbG9NeGMyX09Fc2k1UEdHRUZs?oc=5",
+   "date": "2026-12-30T15:15:57+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "ee77bc060dd1",
+   "source": "Big Molecule Watch",
+   "title": "Teva Launches Interchangeable Denosumab Biosimilars PONLIMSI and DEGEVMA",
+   "link": "https://www.bigmoleculewatch.com/2026/12/30/teva-launches-interchangeable-denosumab-biosimilars-ponlimsi-and-degevma/",
+   "date": "2026-12-30T14:55:09+00:00",
+   "snippet": "On December 15, 2026, Teva announced the U.S. launch of PONLIMSI (denosumab-adet) and DEGEVMA (denosumab-adet), interchangeable biosimilars of Amgen’s PROLIA and XGEVA, respectively. PONLIMSI, supplied as a 60 mg/mL single-dose pre-filled syringe, is indicated for all approved ...",
+   "biosimilar": true,
+   "watch": [
+    "Teva"
+   ]
+  },
+  {
+   "id": "6b48e14f1222",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Formycon forge licensing agreement for pembrolizumab biosimilar in Europe - TaxGuru",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVjhBd1lWTUpQUFp6T0VfMkhudl9mM1RzREVzNF81c2I3ekUtWnBNTFlXX1pjTzM0ZWFGVWpuem12ZkQyOEhaREpXNV96bi1ibkExX3Y1em80aEplU3BPQ21IcjBQa1NFZFlxT0VjeHF4VVF5bi1vMlBDR3psU1gxejRTOExneVdMQWFnVEVsS1VHSkxiQ3lHbGNqeHhMR2F5Um02Z2ViTmNVRUd4cjc0cHBKNXFoR2ZBcjlHQ1ZobExIdw?oc=5",
+   "date": "2026-12-30T14:41:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
   {
    "id": "ffaf221031ff",
    "source": "Center for Biosimilars",
@@ -129,6 +273,18 @@
    "biosimilar": true,
    "watch": [
     "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "2de29a1de916",
+   "source": "Google News: biosimilar",
+   "title": "Coherus Oncology retains Oppenheimer to sell legacy biosimilar assets - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcG9INnlhQ3l2VmlnWENMcUswQUFfMmV4bzd6ejJWUjQxbjE1dXAzLUIxTkVLdmV4VS1RX3F1YzhaM3A1Rlg5OGwxdHpqOUlJcU5fZEJQNElhV3I2a3dyUlJPOEpKM0Vud0FTX1BkandWXzNCR1VFRWk4NDBkazVYeGxSLVlXSldZUHF1djUyX0dJR25ETkpVRDdJYUJ6YzBhVnliVko2d2VhdTlaQ2dWd0FaUXN2WnFqOWdqRVpuLWU?oc=5",
+   "date": "2026-12-30T04:18:22+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Coherus"
    ]
   },
   {
