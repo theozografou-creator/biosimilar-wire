@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:32:28.032416+00:00",
+ "updated": "2026-12-30T06:14:35.300435+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,7 +35,7 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "error": ""
   },
   {
@@ -52,6 +52,96 @@
   }
  ],
  "items": [
+  {
+   "id": "839e9ec4f753",
+   "source": "Google News: biosimilar",
+   "title": "Samsung Bioepis’ Keytruda biosimilar candidate SB27 gets FDA review acceptance - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWZfV29icXNiT2xqM3ZVeTA0REVxa19xaHFGWGNYVk1nTHd1Z2JhTDhHTzNLUjB2Mjg1WURPeUZGb2hpbDU0M1F5dERiVUF4Rkw3RmQ5d2RFVm1IU2tjNVpBOHJVWEt2Y1lSNzdpd1VqcGlBQzlBTEFTV0NCV1AwVDRzcHZBWVhYUWY4cjl6X2RtcW0xLUVGbHVyWkdDWVp5VWxPUG1xeTRmcEpwX0NERXRBVXRRcXJ6bWd0SlRB0gHLAUFVX3lxTE54cjZqcU5sNzBoeFdXUGFMZlVGbmo3Y2I1V0pSSjNJQl9BcXF6TTJoUkNIY3dpOE15OHl0eTltM1lxUGZVNlB6a1d3WDUwNVJ6NEpuVndtNkVJSmVWMEJiWUxIUVRRX29mamRLcDEyenVMT1ZaOHg0QW1iMGxjckZQZ3U4RGUtYkkydGZRaWZsYlVHN3hFeGFmakpCcE4tTTBoa0ZyUkluOTRPbXYxNC1RWGRBdzdXbE5pZVJ3Vl9xRnIwOS1tWE82ZFZj?oc=5",
+   "date": "2026-12-30T04:24:50+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "45ece2ad0590",
+   "source": "Google News: biosimilar",
+   "title": "Samsung Bioepis clears FDA hurdle for Keytruda cancer drug biosimilar - The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXhPZFVGTkV5TWdmeGVuNFplazQ3dWhjeGxYa1JJeWgxZGw4OXhHTGRfUVRoUDNjTUNLOEJxSzlxWkZvenNNVEJoNmpRb25feXh5Q2pzaUNDVlJRaHNpSHU0VGtraWE1czZSbE9Cc1gxNVV5VFdfbjBsREdJRWJzRkRlMmhjZm5HdkZRREV1cEtWZFg4QVNHeHprdFhSMzdSSzlwdW00TzEyVldYcmVUVG1xc2ZaZXgwaGd3bVJJcWpaNmZm0gHKAUFVX3lxTE9hQ0xHM3BtRFpzVWFqbzVYR0tPc09pQW9mb1lyZkhhUHVabkpGcE53eExubGhzVDlkV09NLXprRFZMRWlFODcyQmhfeEVvbU80THo5OUo5WUdWU2wxQ2pmVXN0TVJSaXR3TUlMT3ZZSWRYVzNNVEJqbk9Ua2hmbUhzdDVlX3d3V2tzWVVFOGViTGMwcFBsWjY0MWhVc1RpQXg0V0l5ZjhmeUtYSWlBbmVpeTI0bHh5UDJLUG5wYjh0b2l5RDBjb1pjT2c?oc=5",
+   "date": "2026-12-30T02:26:04+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "d78e64cdfedd",
+   "source": "Google News: biosimilar",
+   "title": "FDA accepts Samsung Bioepis' Keytruda biosimilar for review - Aju Press",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMZGEtVC0zNFJYdXRyUVVCSXhURXloNzNWQ0NqRm9HSmpLbnQ2aXlPNEJ2N01JVm96R1BCR2QtZ0syYV9iZmZzRkZ1Vk5kcHdzOWlLN29qMkFZaW8?oc=5",
+   "date": "2026-12-30T00:59:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "138dfb35c6d4",
+   "source": "Google News: biosimilar",
+   "title": "U.S. FDA Accepts for Review BLA for SB27, Samsung Bioepis’ Proposed Biosimilar to Keytruda (Pembrolizumab) - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MMVBiU29CY3NCRzlYUHNoVEcyRVl1UHU4SHBtbThFRkZlb0R6bElnVDE0SDJ4S0x0RUVGcTZKUU1FbFFpWVdXVnZnWmdIZVFaRmtES2NlcXZnWUpqb0FHY0NUOWtYdE9DSkZGU1ZPMDl2QkV5?oc=5",
+   "date": "2026-12-30T00:44:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "6b973e6e16c0",
+   "source": "Google News: biosimilar",
+   "title": "Lupin stock gains Japan approval for Denosumab biosimilar on December 24, 2026 - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0MzODY3YkxCdkxFZTd3akNlZlExdTBkaTlhRnFSSW9XZ0dLOWc1VGdMa0dWODNQMlFBY3ZTeTNqODhVZHJZOGZXQXFOaFA1dHRQdlZLajZDb0p5aHhtU3ZNdTVqZjE5cU9qdlNTLVVqckd5c0d3ZmowUWxMNjRGTTJqdTFqY2dXdmtzYmphR0FYMTNfUzB4ZWQtdnM2d0hwVmduX3hZNWlhSjAyMjhxNmFteFU4bFd5Z2xTUGo2SXRoWldJY2dBZkRVVHBvVXFNaHc?oc=5",
+   "date": "2026-12-29T23:57:28+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "b4ebfb47f5c8",
+   "source": "Google News: biosimilar",
+   "title": "Prestige Biopharma Files for U.S. FDA Approval of Avastin Biosimilar - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81YWVBX3lnNTJSS2w3Y3kzM0dJQTdGTlFQUVJRQXVuZDZXQ29abVM2bkJfT01zY0JISGdsekpaWWRnZ1pXV3lDUnlaUXlrY1FxdDB6WlMyb0s?oc=5",
+   "date": "2026-12-29T23:57:18+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "ecbdef4cafed",
+   "source": "Google News: biosimilar",
+   "title": "Samsung Bioepis’ SB27 biosimilar enters FDA review - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGTl9qUmQwUkp4dXNLUnZiMEk2SHJvQkZEZlZPUElJR1NxQm51ZE5MbERVSGJtMDZmTlZlTmt1N2Flb1JKS1g1b1BPSmtkSWNjOFJFcTNsTlkzWWdMVndUaVlJZmZjZG10Ml9nVklrUTdNdUJYZVYtQQ?oc=5",
+   "date": "2026-12-29T23:10:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "e63dba1c6d03",
+   "source": "Google News: biosimilar",
+   "title": "Korean Biosimilars Run Short in Europe as Prescriptions Surge - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2I1dzJwZUNQLVpQZkVIMkRrNmtYaTVSam1lc0NjOFRqRzd0dDhhek1Mb1JnWVVjR0pmV0ltdUxRMVhpeHJuNlphMG43VFg3WDNodmNWOV90MVV0ZDZGMThuOG81RlRFOElpd2gtRjFCLTZpZ0ZuQXVJOWlWa3ZrU3BScVl2alBfaWJqX1RrQk96VWZtV3RrTUU4YUs5U2M?oc=5",
+   "date": "2026-12-29T22:00:17+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "2313147f792a",
    "source": "Google News: biosimilar",
@@ -161,6 +251,16 @@
    "watch": [
     "Coherus"
    ]
+  },
+  {
+   "id": "45801520dd8d",
+   "source": "Google News: biosimilar",
+   "title": "New BPCIA Complaint Alleges That Proposed Biosimilar Version Of Enbrel® Infringes Five Patents - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORFZ5QnJsZ2pFb2o0SWtmQ3NzaFBaQnF2dmVlY0hwUW9vR0ZyMHhtTy1vWUJFWTU0MUJzX3hGZ1pMM1JIdGdZVnFWbUF5ZkNKOG50WjFSWEZWRUVMWGstZzI4RlJUamE2dGJubkZWX1kycnJUQUU0Um56d295ZU5pREJHTUl5M0tVZEVHa2NXV2lRZFRKQXZuQ2Z2VW5Ka2tQRzBlV1VSZS1KOE1OXzVnaXhlVDNrSW5ibVE5d0k2NUxWWU9wZzdacnNfYWxsUElHMGV4OUdDNFQzMmlqbF8zLUp1dFhHcWpqWl9qQzg1SldaNVg0LVJ0X05EV0NCNS1veXhV?oc=5",
+   "date": "2026-12-29T02:09:45+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "9b88624f3e8b",
@@ -436,6 +536,16 @@
    "title": "Fourth-quarter 2026 FDA actions in eye care: a recap - Ophthalmology Times",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdVdzMnBwaG9nY3VUMk1nRFl4ZTdmVEJTR0ZLQlk3eVhXSlNTd05TX05oNzNTYW1ralZvdVZhQzAtQXZ0bHpGenNuaVhwWnlNRlgxdERLOC02ODA0VDhTUlFDblhkQjNONElvZFFBVnNTdTNFRC1lY2ZrR29EbHJWQkM1LXRhNlRVUDhrWC1SZ3hqUEhuOGc?oc=5",
    "date": "2026-12-26T12:07:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "4e3a8a3b74c9",
+   "source": "Google News: biosimilar",
+   "title": "Pharmaceutical Market Size, Share & Growth Forecast to 2034 - Market Data Forecast",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xd3BaYUxnblo4TmtqaGFXbjZMdHNZRU5kZV81OEh5Q0lNZ2FjNGJocTVPNUNLOUxVbEREbk45T09tVTg1MmxEWmpDLVo4U1BtUTY0NXZCMHM2R21SdnUwb3Jya1g4b0lDTUZ5dmRiOGV3YnVBblJFRVNQcw?oc=5",
+   "date": "2026-12-26T08:00:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -20700,26 +20810,6 @@
    "watch": [
     "Sandoz"
    ]
-  },
-  {
-   "id": "10159e720922",
-   "source": "Google News: biosimilar",
-   "title": "Sudoku - www.the-messenger.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZnVhUENqeVlIVHF3QU8wNDIyX0JGaUpqLUxlTjZYZ01SVVhWOXMwUE1sU1pXaTV2ZS1MUi1YQWY2d1BPT0dtSS1YN1hidldZbXY1X0FjOXo3aVM2Tld6SjZ5SFVCS0RndWF4MWhndV9WT003V1EwbTdoWjhZbUJyeEx3?oc=5",
-   "date": "2026-10-31T01:52:14+00:00",
-   "snippet": "Sudoku www.the-messenger.com",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0fa08a8b9b94",
-   "source": "Google News: biosimilar",
-   "title": "Cancer drug price cuts average 50.8%, but reduction is just 13.8%, say access groups - The South First",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamt5TE9rd3R0Mzd4OTNLVE1UY0syX1pGSzRUUERleHFibkh3cjFManktN0ZYSjU5dzRxeWtfSFdlM1g5c1JQYnpKdmlVMlRJYzF3QnZSWUhJU0VCZ0hnSUdhdFgwV3hwd2RVRl9ZUGJvazk3Mk5IOHZ2U1d4TWp0bk13UWlQZkdmcldVUVhfeFR6bnVodkpUQU5ybWkyYU40eV96UnhqUmZnU0E4UTVIZ2FxQWEwWnIyZTJB?oc=5",
-   "date": "2026-10-31T01:31:15+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
   }
  ]
 }
