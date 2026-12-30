@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:14:35.300435+00:00",
+ "updated": "2026-12-30T14:20:15.486974+00:00",
  "ai": false,
  "feeds": [
   {
@@ -35,13 +35,13 @@
   {
    "name": "GaBI Online",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
    "name": "Center for Biosimilars",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": ""
   },
   {
@@ -52,6 +52,73 @@
   }
  ],
  "items": [
+  {
+   "id": "ffaf221031ff",
+   "source": "Center for Biosimilars",
+   "title": "India's Draft Biosimilar Rules Mirror a Global Move Away From Trials - Center for Biosimilars",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMDJDRThhTmhqUkNwQkhqaThNb1RNS3N5T2lYc3JrYmp1WldUc3pPMzl0a2ZsR29LN2hwcEp5MENGMUt2d2NSZElZb0RZNVNpWnktaGFLblh3ZzgzNkh4ZWVGTmNzS0Y2Zy1rbFhBWlNpcHVhMFR6bFhpNk9SOVBGN0FNekV4ckM5QXRBS2ZXbGpTeDVPZnpZc25aS0t4WmRlb1NkcWVmck96LUk?oc=5",
+   "date": "2026-12-30T12:09:49+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "594752b688f1",
+   "source": "Google News: biosimilar",
+   "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmFzU1d0SjRpU2t5aTRmZW1NWDY4QUhlZ1VOS0g0UGpCS1R4VXR2MGczcE5FVnJ4MDgtU3J5aVUtYmNZODdHNTdXSkF4dlNEOGNpa245ZTYteUQ2N3RmcmEyQm5EZGhyMVBHRVNvSkRmcl9YYi12ZlZIaEZwRl9EcmRTQmZxUUZpdW9OdzJ5aFdzSW52SEE?oc=5",
+   "date": "2026-12-30T09:23:25+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "3e281ad0ed9a",
+   "source": "Google News: biosimilar",
+   "title": "Two Years Before Keytruda Patent Expiry, Samsung Bioepis' SB27 Enters FDA Full Review - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Cc20tdHREWFFxd3NzRDRtMEJhR3FTWlNtUTd1dkQ1NXRhY3pia3BvUXRLeV9yYjdCMWY4M0hFTFE0UFJzdU5FUkF5OTF6X21QWXc3ZmhLYzJuMUluWm0yTzhETFlQWUxhSWJOenpKR1RpR1dWS2c?oc=5",
+   "date": "2026-12-30T08:25:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis"
+   ]
+  },
+  {
+   "id": "2e935c55eac0",
+   "source": "Google News: biosimilar",
+   "title": "Trump Signs 3 Biosimilar Deregulation Bills, Removing Barriers to U.S. Pharmacy Substitution - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXM3Qzbl81UERlZTZBTkc4RHhWdUZvam5jbVZ2c3NVaVRGOWY1UjNZTTgtRjdaNFEyRFRmTzZDY0F6SlZZY3ZRcW1VUHM4M1lvRGhyUkhEdnJySE1YbmljaWJwTlZqNmtCa0NhSjRRT0RieXRrMHc?oc=5",
+   "date": "2026-12-30T06:35:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f3d45fded02c",
+   "source": "Google News: biosimilar",
+   "title": "U.S. law grants biosimilars interchangeability status without separate FDA review - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYk1fRkNuOFFldFN6VlZjQ0FLd04xUDNNSjhGTnBQaGtOM0ExcVdqdTFVOFo4Z1l0YnlMTFdUU1ZSNjYwclZHbHBsR25GR19UMDV2XzRCRUxyUHozTndSWlgyVEV5MGhRZ1hadEpNaEJ6WFlwZndrZmE4TE83UzRFZjBPOTA?oc=5",
+   "date": "2026-12-30T06:10:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "b2b4b85c787c",
+   "source": "Google News: biosimilar",
+   "title": "Samsung Bioepis joins Formycon in FDA review for Keytruda biosimilar - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fckRxeTV1Z1MzbjRoaXBjWlhMNzluY0NLVVEyVjRIRlE1ZEpiMjFDYVZYOHNnNjNQRXBjTy1hWXVfSlo4eU1FanlQUURtZTY2eDN3Wi0xcm1uWmtha3dkX21CV1JjbXBZVVlJbkl30gFyQVVfeXFMTUgwVDF3S2c2NklDSGszc1dRa2FnVGtWQ2xORTRrdnFrT0FHS1kwYlRzc29TTjJtN196SDhmbmo1X1VNLUVwUmx0WHJzR212ZDhQM3Z6alhjeGdERmwwVGIwSW81c19xRXBENk5aNE5hWjFB?oc=5",
+   "date": "2026-12-30T05:29:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Samsung Bioepis",
+    "Formycon"
+   ]
+  },
   {
    "id": "839e9ec4f753",
    "source": "Google News: biosimilar",
@@ -20788,28 +20855,6 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
-  },
-  {
-   "id": "194a6719b9b2",
-   "source": "Endpoints News",
-   "title": "Anthropic’s one-person biotech buy; Jake Van Naarden’s dealmaking strategy; and more",
-   "link": "https://endpoints.news/anthropics-one-person-biotech-buy-jake-van-naardens-dealmaking-strategy-and-more/",
-   "date": "2026-10-31T10:00:28+00:00",
-   "snippet": "Hello and welcome back to a spooky Halloween edition of Endpoints Weekly! Sorry to all the candy corn lovers out there, but just noting that they’re actually made with bug secretions. The Atlantic has all ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9994b8a1584f",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz stock gains 4.91% weekly as margin outlook improves - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONTdqUnlWekhwWElXMnRodm0yQ1BCUVJCWHYyRVJNNm5PWTJwOE9BV09vT2ZzQkV5OTkxS3hReFpyWVB5eTV0TkJiYTVlNm55NFM2bDU2MFE2c0diX0ZkUE0weFloMmh1TWxiQ0JCVktBbXVmenBrVHMwTUcyN3NOUFNNV0cyV3RsYThYdlVRQUItV08xRFRtR0RRVFVKcG92MjlhVWZrYS05bG9VMlJrbHhCV2o3U01wbmJzeQ?oc=5",
-   "date": "2026-10-31T09:42:38+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
   }
  ]
 }
