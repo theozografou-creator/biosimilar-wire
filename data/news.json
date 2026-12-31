@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:36:08.392388+00:00",
+ "updated": "2026-12-31T06:13:26.064331+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,94 @@
   }
  ],
  "items": [
+  {
+   "id": "cab0aeb52d51",
+   "source": "Google News: biosimilar",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:79a6bce12094b:0 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90d1IwN1hMV2xFMUhzOXlaYS1fQWVOc0l3dkdkNW54a3FqaGVIMEZMWDhObTRfdHdpYzVCVV8yM3kwMGp2STZRWlBWZThIZ09pT05sUnNhNHlqVmp3ekRyTjFsbC1CVzg?oc=5",
+   "date": "2026-12-31T05:45:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "e52212dcd30f",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion wins Korean approval for Steqeyma autoinjector - Aju Press",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LOUdoZEFQd2NadWlNWDZfbFhETlZpaGZJVjZTZ253eUtvdEswbTl5MWxsQ3JyNmptdGRUdHIwd2FrZVhCeUVEQmZpVVNmR3A3cWticGpBMEcxblU?oc=5",
+   "date": "2026-12-31T05:20:38+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "c43b2c2649d9",
+   "source": "Google News: biosimilar",
+   "title": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkFjcnd4dElmTDNjUHd5X3F3RE1WTUs5TThjZl9HSl92UF9xanFTTUpWTlUxUFpIZ3o4OWUwSDdzYlpKZzNub2hVMFVuRDNacEM4bDJabTFiTFllakNaZ0pmQmxBVlIwLU1zeXB2ZThZQ1ZTWklxS1RtN3o0dTdTdk56RUFuSzdHcXFLUGtHSQ?oc=5",
+   "date": "2026-12-31T04:57:06+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "6a22e251cdf5",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion Wins Korean Approval for Steqeyma Auto-Injector - Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHJydE45VmhWTWQ5dkRhcU5SVTF4SE9XMkpOQ3R6dmJRdC1fdkhwRmFMeXdCYkNBLTgwdDZRSFhyZDdaNTgxVFdrekVNVElkUDVCN3k3ZEd5ZnVvRmZOZ1o1MzZjX1VROFNDTkY4R1dpZFBLdWNSeGVXZEktYnZNNHNCdzFrclNoS3RXNFItT1cza2hnNUt4N0ZEYnNndXNRbGc?oc=5",
+   "date": "2026-12-31T04:56:56+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "9122814ad11e",
+   "source": "Google News: biosimilar",
+   "title": "Dermatology’s Coming Patent Expirations May Not Guarantee Lower Drug Costs - Bioengineer.org",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGN0SEhGemtvWTFkQW1uSWFZV1A2N0Ffcm95WTRFYnYxek0xOGgxcC1EaUVadGM5b2sxNkhJR0lDWWNaT1ByNk5Wc3pzY1k3SlZHVXFIXzF0ZHB5Z0lpSmJ6SzAwVzJqSWNTTTZzNng0TjNQRWVob1BLLUxHNENrdEFiTDJPWUg0bHNHQWI4SF9QQzJsUEx5Q1RzQl9naHc?oc=5",
+   "date": "2026-12-31T04:46:50+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "30322fe81734",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon expand pembrolizumab biosimilar partnership to 21 European markets - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlZjZzd6eWJSek1NVHBNbi1CbGxoTGNHeEtqamhVZTJqSXZpNmpqTm5FWURGSWtWd0M0bXBIZ21zQUpQWFN5U2RtZmhIRjY2anBXcjZ4UHBHVHIxSjBhMnAwN1RlMGJZWlJCOGNsalJtOXpCSndkckJjbFRCR19rdTJYbVJGSkxmcWh2dDRKZFBIdGgwWVByeWcxc2RmWS05aGJ1bVFxZVEyTWE1dzFvSlhKWW9hLXZZOUJYRTYtSnVOeWPSAdABQVVfeXFMTmxHOThCYVRORHdRbWk4TGdxd1VQaHpsWUkxR21ydUo2ZzJVSHotUy1rSFh2dkNnRjNQUTg0cXBCOHNmc3lrV25zUHFKTXByVGFFck5IdnVKMWNTUkJZWGNlT25oenBSbHdkZkxVTzhBelFuaktlVkNXTFRpYVF6cVRtcjd0cXBFLTVFUWxGOVJCTGROa01IcVZURVRhd0ROYnVrQVBUSU1aU3ROT0p3aFJQTU1mMkliN2l0VXZ6MGd1WmtJb1RfVDdJOHZqTnFLcQ?oc=5",
+   "date": "2026-12-31T04:23:04+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "5059463d7fb9",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences shares in focus after exclusive deal for biosimilar of blockbuster cancer drug Keytruda - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNX200YzhvSlFVckJka1F5OFVuc0VmUlZibmMyc0hpNFBVamRuUnRNZlJEUjh5cEFCc3ExVjdkRHVVR2F5dHhJXzRyS1plSFV5V2Y4ZjlFM09MaWFYQUdHZjQzRmxveDJQN1RMZkhxMGt0Z3V6NE55OHE2MDI4VnNJb1Y3Qldnamhlc1NneXBONU5mOGM3TnRVWVlMUm1QNFdGM2NtZWEzNkxuRmNQTGJDd3EzTHVqczRoNWR6RUJzMnZNSjFfOTYyY3VBcmJRZm9UYU9TX0l3Y0ZqSWJteUFseVlnNE1HVC1OSXdfc1FObktuQjVaeXlRMUQ4VW4wSlZ2Mlhwal9SNFN6NUpH0gGSAkFVX3lxTE15OEFwV3B5V1VSVGdtdUkybFdPRTNGVHYzY2tsQXpMMGhxWGRKOFhDTTFpLWpEVTc1QmFjYlNuTlBZZXhvUlJpVHhyelhqcmhnRUszQjdLalBOXzJOMW44eFh4bUk4OGxuckpVbno1OHQzbDdLa3N4RUR1REJaWEZEcTkwYnJwSWpWRExORmNlVTU3WUxfZnZVdm9oejAzbVRuZUNSQThQR3hDQzRnczhfWjFTTzIwWndKNmtkMXZVQThOWTVUSFY0d2F0aFdXTHVrMGlqOWg0ZnZ2dnhCT01LR0pCT0dhcklsdDc2RG0zOEhGdThNYWJJZlJDaExPaE5oMUJDbVhzVFdleC1fSUl3dUE?oc=5",
+   "date": "2026-12-31T03:53:28+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "ea077c03f31a",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Lifesciences Signs Exclusive Agreement With Formycon For Keytruda Biosimilar Across 21 European Markets - Sahi",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHBHdEcwYmgwNDBsRTU4NE93SklOaUxDeDlFbnBmc0FybFIxcjdYYVJnWmRQeXdiSktjbEpiTTk2RE1ZM0VQTUhodUNVVU5WbWVqWnljYjFqSnJjSUNxUGtnYzQ3NFFvMG1mbFNxMUUwRF9PRTNlVllSTFdVRE5HUkdGbmk3X2J5dFFacGJ2MHNCWG1Kc1hPbmVWNHJUMl9ZMjdrOVNEalZqRkQtR2w1MnVpVk1RUm9GMEd5UmhMTXQyZi0wZHJoSHYzcGhtU1hm?oc=5",
+   "date": "2026-12-31T01:45:59+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
   {
    "id": "7c26c29d4df1",
    "source": "Google News: biosimilar",
@@ -251,6 +339,16 @@
    "watch": []
   },
   {
+   "id": "72c30f7ae0b5",
+   "source": "Google News: biosimilar",
+   "title": "BDR Pharma launches blood cancer drug Ibrutinib generic - pharma.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2NSMHV1MV83MEhWWWhCU01CNVVoN1V0bk1vQlRNR3Z2cVdCMHhEdTlkVWZJamxETF9fT2gwVU1jZEVZdzBPQ0R0R1NCZ0hsTlNvYlZVMWxJVkxta1ZicHlCdmN2U3JQLUdPRkVUQmg4ZmVfR3ZlT0hsNG9WeGZ4M2tHQ2ZTMmtUT0I4cW9xbzNvdk5lYVUtOGo1RWQxWk42SHF4aHUxbzl3QzM1Skt2dGtKeHV1bnBwcHRmU0ctNVBHQTkyaUtJdVJNQmZHWjEtWnpCd2MwZXdWQdIB3wFBVV95cUxONk5HbjdEcUV6dFgzY2JRc01LN3NINlh3LXhPMTNSdjJMV0ZXQ1FXdl9tVjFMWGdyYVZfV3dqWXVGSVRtQkZqNkg4MHVUNUZDc0FKeVd5NkJHWmJJbXNFUEdTNmk4WnlleTdpZlNobmJ2QUhCWWJQcGpFWVZDLUpHd3Z0UE9kTk5xY1RQdDQ2T29FNzhCR2JmTGVsWEdXQnJ5ZlZ5VUNuNFpIdDRGTHZaekxRWlpYSi1LekxqMUdNa1UyOTJVXzRXVnh3dUVMdE9GaGR4VGJkM0RRZndoMWlJ?oc=5",
+   "date": "2026-12-30T06:03:01+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "b2b4b85c787c",
    "source": "Google News: biosimilar",
    "title": "Samsung Bioepis joins Formycon in FDA review for Keytruda biosimilar - Korea Biomedical Review",
@@ -342,6 +440,18 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "fdaba087b8a9",
+   "source": "Google News: biosimilar",
+   "title": "Coherus Oncology distributes biosimilar CVRs to shareholders - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ1Q3RWxpZFBTMGhlM0xhSjU3djIzTnU1VmxZWDBUaGxndUtqVkFRb0w5NUZxcVFlN00yLTYzS0dqS1c5VnhVd1pQNF90T1lJZFVqS0h0R1c2d2FzTEI2VVFfQmFoZFFmZUpBSVhIeUhHUl9Pdy02WWdlWmtQOERCaS1hMjZHT3UzQzJqX2dsOE1jdjBwSW5vQWlHMHVFc1NfNmwzN2I5alhhZXIyb0NqYXZ3cjc?oc=5",
+   "date": "2026-12-29T23:48:06+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Coherus"
+   ]
   },
   {
    "id": "ecbdef4cafed",
@@ -868,6 +978,16 @@
    "watch": [
     "Samsung Bioepis"
    ]
+  },
+  {
+   "id": "c00536afaf85",
+   "source": "Google News: biosimilar",
+   "title": "Lupin's Denosumab Biosimilar Gets PMDA Approval for Marketing in Japan - Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWpkTlNlTHE3czBRSmhqOXo0MGdTbVdOeGFZTkZtLXJIWmdJbG0yUzZtQ3NTejE3N2V3dHdpOW1KMm9rTHlLUHZacHRyZkZDOThFY0xtMjgwdklhYzB4U2xJeVVudnZlckNsZjBNaVl4Nnc1Z1RucEhRd2pRenY1Xzk3azZpZjNKbDg1V1Q4aGx0cEw4UEk4NGxYcG1SVlk1Z0xfd0xEWmdpa25xZTNVaW9kZi1jbnpxWGxzb2dtdUtuUzTSAcgBQVVfeXFMUFhaM2t5bXo4VHFSTWNneXJYbWVJRjJOX25WVmF0ZThIMzhreUtrb3NkTzVMT3pCMTU5MjYxaVNzdm9XaVQ0RlFJMlhYd2x3WkQ3WUV3aTRLS0JjQUFPV0lRZFdzTkt3LUIxOFRKRzF2Q0FfX0FpUmF2QU56ZWltN1NmbDhtSi1keTRTeENpX05uS2h2endIcExyb1FkOWhFSFNrTDVCUlFad040dGxUYk02TmMzUzViaFU4dHEtbDExZ1F2ZGJ4VXA?oc=5",
+   "date": "2026-12-24T14:59:40+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "22057fb6859a",
@@ -20986,28 +21106,6 @@
    "title": "17 Approvals for China and India vs. Zero for South Korea: K-Biotech Falls Behind in Biosimilar Race, Prepares Counterattack With Keytruda - BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQSFhNU084X1lZUHhGVG1ZNDZHLXZ3czl2RWM5dWpfcmx5a2l6UlZvRFdabjBEVnBWZFZWbXVEcW8tNlp0eGpTa2hQQlZfVHpEbDVfQ09uVXNRTnhKV3dFSnZNZ3NPakpxakNfR2xGWTNXd1dmb2c?oc=5",
    "date": "2026-11-01T12:31:46+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "3dfa33713716",
-   "source": "Google News: biosimilar",
-   "title": "Sandoz Cuts Sales Growth Outlook as Biosimilar Supply Issues Hit Quarterly Results - Medical Dialogues",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZVBNNXp1SGtJS0swOERuUmpOeE5GX3Vjc3o5U0ZvSVZKdXZhSm5iOFNudFZ2dWt5X0dDZVR6UERzZjBrWmdGNzBzQlZsUk5OV3dsMjFlRWpVSllKMVlBajVibmJYOHFFelVFNTNSRzFpVHgtQU9mSGUwcDB4OFM2Y25HWVRONy1uWEluMmRMbHRMQ1BzVC1vaVVIUjI5cENvS3IzSUtLNmEwXzJTanIwbUE4N1htcUctdTFNeXFWVE9JVXNXLTBjM1ZLVFkwX3VTbGdNetIB2gFBVV95cUxQOUJVWTEtZXVNaVRaUWtKUHBMNm5FRW05dHdyaktjNzVETWdxYmU0VlpSVHVhc2tTSWhXVVN0MWU4eWoxMlpwX0NZQnBLd3RrMWtNVWxHc0p6SWx2NE1KSF9ucTF2MkpmYnVJemIxZEY4MHliemZSMTdFVzJ0X2R4Qm1MWW83NFlDcW1kZFphV2x3R1BnN0pSQl9LMFN2WFVreEJwNUZVUm1mY01uWWgwajlGaUdBM1Rrc2tzMllsT0ROQ2pYQU1Udm9Ud1htZjVYeHp5U2pwWlJ6UQ?oc=5",
-   "date": "2026-11-01T05:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Sandoz"
-   ]
-  },
-  {
-   "id": "eabe685ec99e",
-   "source": "Google News: biosimilar",
-   "title": "Korea biosimilar approvals stall as India and China gain U.S., EU wins - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEFEaXBPY1dFVDdoX2FzbkVKSGJYSGEwY1Z1N3FNcUExT3J6SVVNVXoza1ZWY0ExZW9LVjE4WXVSX0ctODQtRmpzNlVxa0xRM205WFBWRkVHRnJrRVV2amlleFQxUVZTeHVoeC1hZEVXY081alZVV0lXU2NDdEtxSNIBlAFBVV95cUxNVjVBWGFJRWI4OGFfTXZ0aGhWX0N2SnhWdlFOaFRBYUNWRkdyUGpWQjFaYjIta3ZoNGlvNDhic093Y2Ntblk5YnhJNm9GVHpHcDRuVWFSeXV2TGo2c1RMaDZjZlVIYm01QlB2aTQzY1J2Y2h0bjlXTjN0R2RwMDNCdGU2YWlOdUVXckVVNkJTcEFiQTZ0?oc=5",
-   "date": "2026-11-01T01:17:00+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
