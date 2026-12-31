@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:29:25.215105+00:00",
+ "updated": "2026-12-31T21:22:27.482691+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,58 @@
  ],
  "items": [
   {
+   "id": "cbb84fbc52db",
+   "source": "Google News: biosimilar",
+   "title": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 for European market - BioSpectrum India",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUNKOWt6bFJ5d1NmamxkNDAwS0dvYlAzbWp5NzVqNHNYNGZBN0JQejBMY0RXTTlYNkxOa2dCbGxKaHlPZmMtRU12VHQzZlhQYWJVbkp6b3RyR3E0bDBRRzlldHBybl85Si1IY0V6cy1rUXJyQktFNVQ2MzdTSFI5MGwyaWNqUm9GRFhmWWs4aC1uVzhhQW4tV0tUOEU4dmhHQV9vMUREUktYeXM4bjRTR3lSOWlTX0ZLanFFZDRfWjgzLWVYZWxseThockVNTHM3RDJqQUktdjZ0N2lpU0MyMGttdGdRR0J5d2xYZXowc2RZZDY5?oc=5",
+   "date": "2026-12-31T18:39:34+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "9fc2f929d7a5",
+   "source": "Big Molecule Watch",
+   "title": "FDA Approves Qilu Pharmaceutical’s Pegfilgrastim Biosimilar NYLASPEG",
+   "link": "https://www.bigmoleculewatch.com/2026/12/31/fda-approves-qilu-pharmaceuticals-pegfilgrastim-biosimilar-nylaspeg/",
+   "date": "2026-12-31T18:03:36+00:00",
+   "snippet": "On December 15, the U.S. Food & Drug Administration approved China-based Qilu Pharmaceutical Co., Ltd.’s pegfilgrastim biosimilar, NYLASPEG (pegfilgrastim-ynes), which references Amgen, Inc.’s NEULASTA. NYLASPEG is the ninth biosimilar referencing NEULASTA approved in the U.S. ...",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "3c8109a27034",
+   "source": "Google News: biosimilar",
+   "title": "Who Will Win the Race for Cheaper Medicines in 2027? Generic Semaglutide, Biosimilars and Supply Security Reshape Generic Drugs - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMEczd2htbngxN1lON0NWcjVCazVKVWlLSzlUOTV3Q2t6YThaUVNnN0hqLXhMcmNlckVIc3pXc0ttWFFvN0RQcFJXdUlmQTU2RmFTWTRENDdGdldDLWR2OFg0T29qSWhTQmFaV1pZek96ZGZzbUFGcGc0RWxMQ1NrYjd1MEc2ZHhMeGFiUXFwZkxPZFpN?oc=5",
+   "date": "2026-12-31T16:00:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "f5115ead6361",
+   "source": "Endpoints News",
+   "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+   "link": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+   "date": "2026-12-31T15:54:51+00:00",
+   "snippet": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion. The Cambridge, MA-based biotech said on the penultimate day of ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "d466cec2a059",
+   "source": "Google News: biosimilar",
+   "title": "R-Pharm and Generium receives approval for production of drugs containing ocrelizumab - The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdks3OE1USmZBeC12UFdWV2p3a0pGM082aEIxOWhDaVhUOE9ia0ZUbDdYZ19BWEYzam91OXhaZ0dlZFcySGVJRzdNZVhVUzhrNE92UzFIU1FfcE15UkJ5TXhFNUdEVU9hWGhaYWUwUVNISVhnOVQ1MU9QTWhMUmtfYVZqU2FvMzU4TnBRYkJoeXprblU1U05VZXdid2dNNmEyR3JWajhiT0g4bXk1RktGa3hMZlNPN0ZzWVZUTVUtQ0UyckF1MGdHZU1oS1JQdVU?oc=5",
+   "date": "2026-12-31T15:22:20+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "54108979158e",
    "source": "Endpoints News",
    "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
@@ -68,6 +120,18 @@
    "title": "Zydus, Formycon Sign Deal for Proposed Keytruda Biosimilar in 21 European Markets - Medical Dialogues",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMmhFZWozYlVra1dZVHlpRHhvcDdUenluWF9tQmk2U0tzN2VaX0ZXaWJmMUNnRjZVbGZXTHF2LVc5TTB2OF82bV9NanpGbnl2LVBEbEFuZUFtZ2lsLURERi1FN0RfbWowQ25PZ2loZ2FORkpZNlpheW9OOFZpQkpQSlpQbHgwWDlVQ3dfbmJkTklMV29PMHBYclAycHRVOFpJODZrcHVid0RZMnU3UmdhUEU5WDVHSjBDMnZ2ZkVIM09qaGhaNW03LU1RZ0llUm02RmfSAdcBQVVfeXFMUDJRRVFoMmpmM19QV2Q1cF92d3ZJNDQ3d1IxTExJY0V0MG5FeVRuMm5Qd01uallLbi1IbjZPOFBCYXBuanl5dHpiQUprQTdxc1dVNjVXYjZ1ZmFROEIyQjNkSTJxWFBMZjFoSnI0U20zOUh3R1Z0VS0zcUpiWHE4dzlwWFBpcUxaR1BySVhNMnNJa0t2bFVsTmN3dU1OQmI0REZKOWhZbXY4R0x1YzBjTllnd251dmxHcnNpLUxlakt0aHV3emVOMWRpLUpYeHN4WERWZ3pHRjA?oc=5",
    "date": "2026-12-31T14:11:58+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "eee67f20d846",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon ink licensing pact for cancer drug Keytruda biosimilar in Europe - ET Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZFUyTEVoUGExWk9hN1hINGN4UHNJbXdwTXNHRXByREVWM1FjbDQzY1AwM3BocjVXV0Iya1dtbERTamZIU092NGI2SEFVeDVlRkl2N3NjSEJGWWtMUUtWWGVvRzNoeFVfNFFSOFJaejRyR3ljMTZ2NXJTQWpTeHpGU1QxOXFOaDBWM3gzbFVmcUV3SzVQZ2cxOU1KODk1REJjbE9jbUctSEhIeTBYbHBlU19KRDZVUk1CRnB4em9nMlpuMEhNa3BaRnN3M0JfNTFMSVlyTGE0Z0JhcENPdTJkQ0J2d2lrMksxZDY1TWtOQWzSAfYBQVVfeXFMT1ZJc0ozSzVUSXJiUm04S2M4QnZUclBIZ0Y5VlRKa0pwcXJZWmxqS3dVOU1Pa2Fjb0w2ZUFvaGZWRWgxR1NaZW5NQnk0WjlnMVk1WjlEMVRVbTkxTnpVRjdrbFR4d2xDVlVKdVg2WVhmWjlBOVZWWmgwczlhNVNBMmRYNmNJeGV6b3BJSnhqUXFTaWtPXzRvUVlkamhRRV80WEdKSE5qV2VITDIyczRqTmlRLUdXSjZMMGpUcXJjZXpzUmR2NzBoTlhzaXd3cUgzQTlTdXZ2NFZRemNNakl5Zy1yWTlDT0hsUF9XSUpyaENhZzdpS2dn?oc=5",
+   "date": "2026-12-31T13:55:40+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -99,6 +163,16 @@
    ]
   },
   {
+   "id": "58e7bf221486",
+   "source": "Google News: biosimilar",
+   "title": "CDSCO Directs Biologics, Biosimilar Manufacturers, Importers to Report Adverse Events - Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSXdLeEJsdWM2U0ZUSk9hSzQzVjlCNGhRSE9mX0dZQUk0NG5TZUtDdGU4MU82dVVhU3N2UWQ2V3lIcFl0UVkzdGxzMzhHUk9ETGprakk1RUlONmVILUtoRlFkdktoMWJ3cWpPS3JtZGJ5YlpoVURWR21TVHQ5UnI1YVhILUJWTzVPNkR1a0NCQTNObmEzdzE0bzZYSUdjcTlScFVzajNERWFrUWxpSzFNWmhRcmRHR29ndE12Rms3eTF1cVNUSjg0b1pZbzBnZzVhYWJfRGdn?oc=5",
+   "date": "2026-12-31T13:15:21+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
    "id": "d62c90e6c4d7",
    "source": "Google News: biosimilar",
    "title": "Zydus, Formycon partner to launch Keytruda biosimilar in 21 EU markets - FlipItMoney",
@@ -123,11 +197,35 @@
    ]
   },
   {
+   "id": "901a2984e374",
+   "source": "Google News: biosimilar",
+   "title": "Formycon and Zydus agree European licence for biosimilar FYB206 - Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjdwdmhZdkcyUnJBaEllbGVEVE5Ld2QyN2hLY0RTRGhGa1BqUy1vUHY3c2toUkxZVldYZ3BDOVlRYzRVT1RndHlQdFZBM0x0dzF5TGRNZTN5TVJ1MTJjVS1aWUNlS3hhWDkxT3RzaDVYeFRRYVE5aVRsbFpIcVdoODFB?oc=5",
+   "date": "2026-12-31T10:37:06+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
    "id": "be6254b4b5f3",
    "source": "Google News: biosimilar",
    "title": "Formycon and Zydus agree European licence for biosimilar FYB206 - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRWtRX0FVT3BuWUpFS2hYaEJmUXBrUTdNOEVvNVFvNUZxb0dNZ1c3N1M4d1ZUTDJCM0g4XzVnQ2p3bXNUbjRfZzdTNU53UEZHUmY0RGxwelRCOGZHV01IbjUzY3c4MV9sb1ZWTmVhMGpYZC1rX0c0OGJQWmQwXzFrb3BEV1pKbU1fWS1r?oc=5",
    "date": "2026-12-31T09:35:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "51679494a0af",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon expand pembrolizumab biosimilar partnership to 21 European markets - Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkE0YW9pZnBMZF8xMWw3eFhBUFlzVXZKSWtucktOV3NtcUFrVXM5bUdQMF9jaTJEQWNMYVJnS3hBMk92WnFOdU5OaVVBYlUwb05VeWR5UzB3NzZMTE5vXzNCY0c1bWdzaHZoQV9hbVk4MjkyXzdQb083Z2JCczJzVXNlNGtFY2pjZ0QwMWk1MXB1MEVyREFrd1VvRDdtcDQzRnhPS0FBVUJfOHBPUi1CYkpCN2JwRHN1U2xkbEx4S082dkZ5MWJTc1JR0gHQAUFVX3lxTE5sRzk4QmFUTkR3UW1pOExncXdVUGh6bFlJMUdtcnVKNmcyVUh6LVMta0hYdnZDZ0YzUFE4NHFwQjhzZnN5a1duc1BxSk1wclRhRXJOSHZ1SjFjU1JCWVhjZU9uaHpwUmx3ZGZMVU84QXpRbmpLZVZDV0xUaWFRenFUbXI3dHFwRS01RVFsRjlSQkxkTmtNSHFWVEVUYXdETmJ1a0FQVElNWlN0Tk9Kd2hSUE1NZjJJYjdpdFV2ejBndVprSW9UX1Q3STh2ak5xS3E?oc=5",
+   "date": "2026-12-31T08:26:26+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -544,6 +642,26 @@
    "watch": [
     "Coherus"
    ]
+  },
+  {
+   "id": "13dad1679300",
+   "source": "Google News: biosimilar",
+   "title": "Amgen Launches Enbrel Biosimilar Patent Litigation - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWxLUW4xVF9la210QS1JVlFBSGFUaFNpSGxaMFNIVzJZRUpzWWtPQVUxa0dmN1YyblZvVUhPY19vNFlYRWJtVW1LWFF4N19fRFNhOF8tQWR1anVtYUlrbU5kWE9NZ040YWpyeGFrYVctWld4RGZ1VzJqX3FMTlBXVDl6LUY2RF9KbHJQbHNJUVVqTm1aeF9MY2lGY3V4Q3dpZXNIalBhLTY5ZUdVNWUxbHBibkY1ejRzZEFfcVlVN3dvQQ?oc=5",
+   "date": "2026-12-30T04:05:21+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "5ca2a98b2cbe",
+   "source": "Google News: biosimilar",
+   "title": "Delaware Court Recommends Dismissal With Prejudice Of Biosimilar Neulasta Suit - Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTV9GZWlMcnFyT3N3a0dJcXRvS1Jsc0VndzYzOXJyV3NUbWdJZnNjYVR5WTFVWUloSDRRVkRDM2hCbVltb1FfM2t3ck01SUtROFY4UDZSenRPNnBmOTVRQWZ1RkxQSU9NQmRkc1dpaFl2b0loRE12elRmNS1pTzJqMlNDUEdueFJ5emZZeGMwc1djeEZhWXdxeXdVdTVScE9sQjhiek9wSWpPdEE0VnFJSG5SU2twX3dKWEE3d3lNMkxVNG4tbDlaYkxlQTlIMXl5d1M0cHlfZWdIaXp1U05hWUo1ZVBPLU0?oc=5",
+   "date": "2026-12-30T02:47:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "45ece2ad0590",
