@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:13:26.064331+00:00",
+ "updated": "2026-12-31T14:29:25.215105+00:00",
  "ai": false,
  "feeds": [
   {
@@ -53,6 +53,110 @@
  ],
  "items": [
   {
+   "id": "54108979158e",
+   "source": "Endpoints News",
+   "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+   "link": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+   "date": "2026-12-31T14:12:16+00:00",
+   "snippet": "Eli Lilly is cutting the price of its obesity shot Zepbound — the biggest-selling obesity drug in existence — by $100 for the first two months, a move that could curb sales of Novo’s box-fresh rival medicine ...",
+   "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "08b17545f183",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon Sign Deal for Proposed Keytruda Biosimilar in 21 European Markets - Medical Dialogues",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMmhFZWozYlVra1dZVHlpRHhvcDdUenluWF9tQmk2U0tzN2VaX0ZXaWJmMUNnRjZVbGZXTHF2LVc5TTB2OF82bV9NanpGbnl2LVBEbEFuZUFtZ2lsLURERi1FN0RfbWowQ25PZ2loZ2FORkpZNlpheW9OOFZpQkpQSlpQbHgwWDlVQ3dfbmJkTklMV29PMHBYclAycHRVOFpJODZrcHVid0RZMnU3UmdhUEU5WDVHSjBDMnZ2ZkVIM09qaGhaNW03LU1RZ0llUm02RmfSAdcBQVVfeXFMUDJRRVFoMmpmM19QV2Q1cF92d3ZJNDQ3d1IxTExJY0V0MG5FeVRuMm5Qd01uallLbi1IbjZPOFBCYXBuanl5dHpiQUprQTdxc1dVNjVXYjZ1ZmFROEIyQjNkSTJxWFBMZjFoSnI0U20zOUh3R1Z0VS0zcUpiWHE4dzlwWFBpcUxaR1BySVhNMnNJa0t2bFVsTmN3dU1OQmI0REZKOWhZbXY4R0x1YzBjTllnd251dmxHcnNpLUxlakt0aHV3emVOMWRpLUpYeHN4WERWZ3pHRjA?oc=5",
+   "date": "2026-12-31T14:11:58+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "f99f685c2277",
+   "source": "Google News: biosimilar",
+   "title": "Zydus & Formycon Partner for Keytruda Biosimilar in Europe - Rediff MoneyWiz",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTcycGpQbDM5YzZHaVV0clZVYTY0Sm0tTmhhMkxrM0pxN3E4OW1ZQi1KY2ZkYjR4cW5uWUZNM2NVWnpQaHBfUk4wUWhVek45bFdMQU1DTjUwTC1CSVZZYTRINk1IZHBSUzM5dEZyTmtrRXVQVHJpWG9ibkg5ZjJYUjdPb3RjUEVCaXBjZm96aDk0czNQQWl6ZklDR2VZS2JYdWcyRzdGdDhpZXVU0gGyAUFVX3lxTE0wd1NqMXpRa2VaNTdJempDMzVpd1JtemxvdDlXdjVlZmx0UTg5RUJiYno0YWtjeFNtcUJZYnpISExzUjNsdkxCLVNZcXdqVG5WTWpVVktFTGxIZmVNd0ctWThPaDZGY0prMlN3akZEbDFTMUlXdkRlX055LXNNTUVxMW9FUTBseTlPX094RjhpUng5OV9oUDBjUEhqVTg1SGw3MGVCMkd3VGFEUlpSTDVyMmc?oc=5",
+   "date": "2026-12-31T13:30:52+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "c45de78621b6",
+   "source": "Google News: biosimilar",
+   "title": "Sandoz: Easing Entry Barriers For Biosimilars Coming (OTCQX:SDZNY) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEFxdXlnUkR6Z0YwZFJ2bXEtQXMtdzZKU051R24tM1E1Wno3UGRxVU5KZ1ZVa296enR4cm96YU9zVXFXUzh2S0wzaEc1dllCNEpYbjZmc1ZYWTdYVkVDLW1pUlBCTWt6TmYyQm5CMHlUajlKNHprdnVwUl9jVEhVUTBmWDkxNDVLS3lnd2dZY2hqWlRScGVJ?oc=5",
+   "date": "2026-12-31T13:26:10+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Sandoz"
+   ]
+  },
+  {
+   "id": "d62c90e6c4d7",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon partner to launch Keytruda biosimilar in 21 EU markets - FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMHRfNUVTdFQ4cFFNcmJPZk1HWHhlam9CcmlmWlZLaWdKVHdTMC1lWllDcmJSV09CVTlHYUhBdG5GQ3VPOG9RS3FGYk8xaW5ueG10bEZGNUljWDlabkhpODZCbkk1QVNWMlFXZHFhelZNVGx5NEZfYzYwWjJpWFhFNEdBQTNTUFdjaTRFbFEwYXpaQ3JqUTU3VFJNS3c?oc=5",
+   "date": "2026-12-31T12:29:12+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "584edfe28649",
+   "source": "Google News: biosimilar",
+   "title": "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZWU2JhTllDWkV1bDZNZTlncTJCQ3NuX2FKREF2TVNNd3JmVXp3YWoxRDZERDB1ZjdtOHNVUmp2TXM3QVBNeGZzYkpfVmhUbWxOdUNPVmw5dDRzRDhhbWpoMFJGUG5icGN1aVMtNkpVSlVKMmMwQkM1b1pYNmd1Ym10N0hacWdqV1BVRDZrZEFXbXktTjVYTF9mWW1VRHl6UmZvOW1vRlMwb0FHbmwyckYyVWR4bDdmU0RhYl9QVldUS3VYWDJr0gHMAUFVX3lxTE1rYkJ3RTZ2SEVOVThDTGFIeUNfWFR0czRCUjNDWWVPLVE2OTlxS0R6ZUc5NjZfRklkbDctbEl3VXRudXA2M2pYVGF3QWVLYVJTaGk5X2NtT0lxallCbUp0VUhwQ3h0c3pWNGJmSktzbHZ5VGl3RHBTaGpVS0NENTlfZkNLMjk1RWYweEU5RWFKdzdadTkxTmwyYjBHekNGVEhybjRsYktkVnowd2FyUzBzWDktMXJuNmpsWWRQYWs0aVBIYXdOUlJTa1FIRQ?oc=5",
+   "date": "2026-12-31T11:36:59+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "be6254b4b5f3",
+   "source": "Google News: biosimilar",
+   "title": "Formycon and Zydus agree European licence for biosimilar FYB206 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRWtRX0FVT3BuWUpFS2hYaEJmUXBrUTdNOEVvNVFvNUZxb0dNZ1c3N1M4d1ZUTDJCM0g4XzVnQ2p3bXNUbjRfZzdTNU53UEZHUmY0RGxwelRCOGZHV01IbjUzY3c4MV9sb1ZWTmVhMGpYZC1rX0c0OGJQWmQwXzFrb3BEV1pKbU1fWS1r?oc=5",
+   "date": "2026-12-31T09:35:33+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "95c1169e9863",
+   "source": "Google News: biosimilar",
+   "title": "Lupin Secures Japan Approval for Denosumab Biosimilar - Machine Maker",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFM2b0pDMFZpZDV3OW1RYTJ5S3ZXckFXUV9pVTNBYzU2TkRVTHlDV2VIT2R6bUZXdVZ4bEw2anNVNEdMbzVHUklxQlBONThGdkJ1Q1FWMkdkMmpheDJFYXNRV1NnaEZWMHNIVHU4eGxndWVUR0NTbm1JcFcxNGx3TmhEeGYwMGJyeDlMdldxTE8?oc=5",
+   "date": "2026-12-31T06:39:30+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "8bd64990c803",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion wins Korean approval for 90 mg STEQEYMA autoinjector - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHdtSmtjZW41MmRqb19teHE2bUpPSUl0Qy1UUHFiZlpfWDFFaWgyRndJQzFNanR6OEFtY0s4dVdDb2FBV1NLTEczRjlleDA5eW0yMzNOREtNdWVjWHQyeHZpRFRUNVVwaHF6RkhrU0lRZzdRMXdHQ1c1UTR1VnhObU5LYw?oc=5",
+   "date": "2026-12-31T06:10:41+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
    "id": "cab0aeb52d51",
    "source": "Google News: biosimilar",
    "title": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:79a6bce12094b:0 - TradingView",
@@ -61,6 +165,42 @@
    "snippet": "",
    "biosimilar": true,
    "watch": []
+  },
+  {
+   "id": "e5a139057098",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion wins Korean nod for autoinjector version of J&J's Stelara biosimilar - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qUElGVkw5VFhCdl80VDZxOWlBYmVpZmJPZmlwTkxvd1pPbUVobXQzRWM5el9fQlNDTmhqUUdVX29nbzluU3RXdWFKS3BRN2ZsWjVvSW5YUUNwM1NfNWJuc3lZT09MM2xUcEtjNURR0gFyQVVfeXFMT0tNZ1FpYTFvLVVRTUoyR0hKRXRLVDB6WngxQTNMQndfOVBmOTFNdkU5UzJmZnQwU1EyV3dOT2Ntc2x1UEhZMXQ4TTNCdHUyTmxjeTg1RnJqWlpycFJvMk01d1M3bXVvc0pmMUhxUDEtOFFn?oc=5",
+   "date": "2026-12-31T05:39:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "0d068cb635a9",
+   "source": "Google News: biosimilar",
+   "title": "Genmab lists Celltrion's Avastin biosimilar in phase 3 ovarian cancer ADC trial - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQlE2TE5RMXl0UUowSWI3MVUxRkxDQWN6SjVGRGlGWUxRWTNHSEZhYzVRU2lYYjFTWU9pMWJYVWRQMkprbFZDT2VvUG1TOERNS0ZTN193dnNMSFRGNlgydDBJVnYxaGp3cjJXX0Z30gFyQVVfeXFMTXhKN0tjV2hHZHViM2JzNHBUbV9wRml2TzFsUkNkWU5sTXVXeUVlUnprbWEzQ0lncVByREVNajQ1RE5WemxSWjZlTjQ4NFNpNUMwZFk5RFRBQVVfSU9qVEFtLUtRWEpuXzBTTXM1ckstVDd3?oc=5",
+   "date": "2026-12-31T05:38:44+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "1c12f6d0f93b",
+   "source": "Google News: biosimilar",
+   "title": "Zydus, Formycon sign licensing deal for pembrolizumab biosimilar in Europe - Express Pharma",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbTVFV1ZQTlAzWFdjbTd4dmdNeUFzQTBoZjg2U0tyaXJ2MVdsLXBwdk9aN09uQjcta2Vnb0dqRUZnaVRrN3RnTkVQT29faG04R3VmYUVGWkJBcEVOdVF0VV82c01iT2xWSE1aYm1oclNLQ3NSTi12akVsUWV0UWVrd0tBdXQ2XzMyVkVUZFZoNkduREtmMEo0WXVMb3ZsdXZtZVp2ZVlB?oc=5",
+   "date": "2026-12-31T05:25:25+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
   },
   {
    "id": "e52212dcd30f",
@@ -80,6 +220,16 @@
    "title": "Korean biotech Prestige Biopharma seeks FDA approval for Avastin biosimilar - 더파마뉴스",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkFjcnd4dElmTDNjUHd5X3F3RE1WTUs5TThjZl9HSl92UF9xanFTTUpWTlUxUFpIZ3o4OWUwSDdzYlpKZzNub2hVMFVuRDNacEM4bDJabTFiTFllakNaZ0pmQmxBVlIwLU1zeXB2ZThZQ1ZTWklxS1RtN3o0dTdTdk56RUFuSzdHcXFLUGtHSQ?oc=5",
    "date": "2026-12-31T04:57:06+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "5ca8b014222e",
+   "source": "Google News: biosimilar",
+   "title": "Indian drugmaker Zydus secures FYB206 rights in 21 European countries - 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkZnQ2VXblZEUG5KTUx5cHl6NEhRS1BBTmYtRkFXNG1lNURMa2t0cm1OaUZERDJNNHJ3QUhaTF9iS2psZk1IQmJaMzhlNkdtSlFuWWNjdnpkVzc3SnVTWUsyZFBHblNiOEc3cV9fT19GX0tQWFRtNkZ2TkFxSmY4Znh3Q3owS2dFUnlhbnpJVnNhcVV1?oc=5",
+   "date": "2026-12-31T04:57:04+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -193,6 +343,16 @@
    "watch": [
     "Formycon"
    ]
+  },
+  {
+   "id": "e473880ee011",
+   "source": "Google News: biosimilar",
+   "title": "Johnson & Johnson's $2.2 Billion Bet on Future Growth - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUMtTEttTmNyMGpkVmYwZEd6NzFEd3BsODBZTmY1S2lsSlFlc3g4bVJaNDZCb0F3ZjdQVXhFWkxvU2JkcXZHVTd5SF8wN1VjTlFpalpBTUllUU9leU8zRllYdWtrSy1hcVNTTS1jckgtZTl0RVpKUkltT1BvRU83bG0tcGY0TlNLOEpOQVNhZDNYSlBNUHp6MzVOZm96YVRlR3ZKc0VsOTBtT2FLaGZiag?oc=5",
+   "date": "2026-12-30T18:25:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
   },
   {
    "id": "a006587add0e",
@@ -21086,26 +21246,6 @@
    "title": "Drugmakers race to capture Keytruda biosimilars as MSD shifts to SC - Chosunbiz",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd01FdWM5aElJdlp3S1dLWTZ1MEN5eE5ucFVhTUN4T19zT1Q2SmdUVU9scElrc0k3U2JxeC1keTJmNFU3dmRhQlpXNjZrU2ttR1ExWGtJVTVGRFowOHI0YmZSRUVNd1p3dnd5NERkU21rUERHYXMtZFp2Z0JNRE5sMdIBlAFBVV95cUxNR0RRcjRIWWNuNkNTTGZxYkxyU1BXMExleVNTT2x5ZFNGdEpXZ1QxWF9ER2FEWm4wemk3QkpkLVlQdENON0d0OHJFVnFvaHdxWkFQUVNGckxMb3Q0d0Q5NGN0U3NkOHJWRkZ3VEN1ejRwWUJGd3FydW9DQ1loMnF1TkhsWElxLXZWOERwOE9tMkIwTU5w?oc=5",
    "date": "2026-11-02T01:30:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "fb734a5d5dc9",
-   "source": "Google News: biosimilar",
-   "title": "Viatris stock trades at 17.06 euros on October 31 - ad-hoc-news.de",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm4wM0NXQjAtRzNxZmdGRXgwaHNyT181VXhuS1B3S3BoTkRocE1Vbkk2WWIzcDJEdTJNdFU3MXFrMm9jaFhnTS1XalU5NU5sNldsWGpfcUxsUng4UzN0d01aSXhma1FYWG0yTFFUbFJNcFpRZ29tZy03RkpRczRlTHcwZ2lBUm1LMmI3b25HOGxFVjg4dGJmM3FvckJQZ2pEaFdCVkVJaUl4dkdBbjZCMDJB?oc=5",
-   "date": "2026-11-01T12:38:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "c3dabfbd3b03",
-   "source": "Google News: biosimilar",
-   "title": "17 Approvals for China and India vs. Zero for South Korea: K-Biotech Falls Behind in Biosimilar Race, Prepares Counterattack With Keytruda - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQSFhNU084X1lZUHhGVG1ZNDZHLXZ3czl2RWM5dWpfcmx5a2l6UlZvRFdabjBEVnBWZFZWbXVEcW8tNlp0eGpTa2hQQlZfVHpEbDVfQ09uVXNRTnhKV3dFSnZNZ3NPakpxakNfR2xGWTNXd1dmb2c?oc=5",
-   "date": "2026-11-01T12:31:46+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
