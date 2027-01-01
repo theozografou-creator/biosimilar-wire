@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:20:52.292436+00:00",
+ "updated": "2027-01-01T23:33:19.287330+00:00",
  "ai": false,
  "feeds": [
   {
@@ -185,6 +185,18 @@
    "source": "Google News: biosimilar",
    "title": "Zydus Formycon ink licensing pact for cancer drug Keytruda biosimilar in Europe - The Week",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX2xFeEpkZ3JqTHU2LWxEODd5NGxlcndzWVl4TThQdTRtclJZckJEUGVaYXJKVXhxU0J3bzZSc19qVEYxeVZzMlJCVUFwQVI4ZXhEYlJKRUt4bnJBQldab2ZtS3VVT3puN2YxZU9jdkJZNkVrcHFmaDlGTWx4dHNVcTVzeW91alEwRlNsUzlNeVNjd0toUWh3SDV2dUtOT3VXVnJfRU9nRlBhdlhRa25HOF9KaUhobU9YdkU0WFQ1ekJkRms0S193Vl81ZzVkUVFCV2N3bVF4QldvOXhs0gHcAUFVX3lxTE1fbEV4SmRncmpMdTYtbEQ4N3k0bGVyd3NZWXhNOFB1NG1yUllyQkRQZVphckpVeHFTQndvNlJzX2pURjF5VnMyUkJVQXBBUjhleERiUkpFS3huckFCV1pvZm1LdVVPem43ZjFlT2N2Qlk2RWtwcWZoOUZNbHh0c1VxNXN5b3VqUTBGU2xTOU15U2N3S2hRaHdINXZ1S05PdVdWcl9FT2dGUGF2WFFrbkc4X0ppSGhtT1h2RTRYVDV6QmRGazRLX3dWXzVnNWRRUUJXY3dtUXhCV285eGw?oc=5",
+   "date": "2026-12-31T13:30:08+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "15bc1f0bff6e",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Formycon ink licensing pact for cancer drug Keytruda biosimilar in Europe - The Week",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3JRbEVRLVVodjZxbF9LSUFualBZOGtJaE9MRHR3SXRfanRBRXYtSnhvNkFtRmZ0dm52c3d3RjRpdkJCVk5VMG9oOXNoSDNXR2h4RFF2ZGtpa3dhaTE5LXlBUVpfNWdEbnFFbndJZlh4U3gwaTVyazdCcGg0aWt2cWZrWGRhYy1GbVRoZDBsSXVncHNnSERIUkpJSDdMTTV0THV3bkxCX3VXWnlkemIzUElxYlI1TERESGE4VEZTYWxpZEk4Z2E5aFF2NUp6WTdaVGJKN0Nsb9IB3AFBVV95cUxNX2xFeEpkZ3JqTHU2LWxEODd5NGxlcndzWVl4TThQdTRtclJZckJEUGVaYXJKVXhxU0J3bzZSc19qVEYxeVZzMlJCVUFwQVI4ZXhEYlJKRUt4bnJBQldab2ZtS3VVT3puN2YxZU9jdkJZNkVrcHFmaDlGTWx4dHNVcTVzeW91alEwRlNsUzlNeVNjd0toUWh3SDV2dUtOT3VXVnJfRU9nRlBhdlhRa25HOF9KaUhobU9YdkU0WFQ1ekJkRms0S193Vl81ZzVkUVFCV2N3bVF4QldvOXhs?oc=5",
    "date": "2026-12-31T13:30:08+00:00",
    "snippet": "",
    "biosimilar": true,
@@ -470,6 +482,16 @@
    "date": "2026-12-30T20:11:10+00:00",
    "snippet": "Three months after Oura pulled its initial public offering, the smart ring maker on Wednesday filed an amended registration statement with the SEC. Oura in September delayed its public market debut at ...",
    "biosimilar": false,
+   "watch": []
+  },
+  {
+   "id": "2c0c655c0735",
+   "source": "Google News: biosimilar",
+   "title": "What Can Pharmacists Do to Address Biosimilar Misconceptions? - Pharmacy Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnZ1LU0wcGVFNWJYQ2NKdnZibVVvNG0zNlM0Vl9rbXNTTlp2VndtLS0zSWNLR1E3UWpFT05KTzFLVXJYY3U4aTF5b3lRa1V2d2ZtNzNJTklZU0dWYWUzSVhrWHRPRjhudVNaQW9OVDVvSjhJNmRqX2hnYVpEc1RNNUN3cWlacjdpem1yNWs5SkE1ZW1iUi1fN1ZDZ0NPQVdRcERDS1Z5aG4tTFNSNnQ4MzhnLW1XQW82NnAtTGJ3?oc=5",
+   "date": "2026-12-30T20:11:00+00:00",
+   "snippet": "",
+   "biosimilar": true,
    "watch": []
   },
   {
@@ -20740,148 +20762,6 @@
    "title": "Fresenius Signs Largest-Ever Biosimilar Deal With WuXi Biologics; US Ban Decision Due in Six Weeks - Tech Times",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcjBzR3l1YWh1ajZOckJzbHFhWVdpemVOZGNGNVlJYmt0VzFET0dLOWR4UlpTcmRTVlA4Z0MybzBXd2w0Wjl2eXpSRktNTWYzalhMWlJCNThhZEVsTldUb3FhME5kOTg0dEJxaGpsVmQ3RElsWC1pbTBCS1VqSU1RcUprZi1maWtlOTJVYXAxZjM3dXVqd0w4ZEM5RWJ3VGlSSlZFdGZMTUh5T2NsZEl1ajM1SDFNYnFpYldlcDNRRjFkczNLRzFmRkFaYWlJNXRHdkZoc2pxcUlvdXZG?oc=5",
    "date": "2026-11-03T00:05:34+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d4d240ebab56",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius and WuXi team up in 37-strong biosimilar development deal - Pharmaceutical Technology",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzBhVXdMVEdfNm44WGh2bFRndVYxV0o4blJWekxMa1o1eFhVYjBoVGRNYkFLLWFEcWtzNVlmY1BqQXhOMjJTS0xVaTM0QjFmb2IyTlVMN1lWOUhZc0NkejVzRTlIcDZQbFBfN1JGak9uX1dyOTZWZzFYMWh5cEpDOUQ4VUJrM3hYZWhoU0lTbkpCYk5CZ29XYUxoYk9BdWdyWW1pRXFwT1BDOEhoWnhkYTZlaWJWVG8?oc=5",
-   "date": "2026-11-02T23:02:36+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1c61d7de81bf",
-   "source": "Fierce Biotech",
-   "title": "FDA grants uniQure’s Huntington’s gene therapy priority review, teeing up ‘defining milestone’",
-   "link": "https://www.fiercebiotech.com/biotech/fda-grants-uniqure-review-its-huntingtons-drug-approval-would-be-defining-milestone",
-   "date": "2026-11-02T21:47:56.937962+00:00",
-   "snippet": "The FDA has accepted uniQure’s priority review and application for its gene therapy treatment for Huntington’s disease.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c110cac2224d",
-   "source": "Fierce Pharma",
-   "title": "Hansoh, Samsung Biologics hit with FDA write-ups after inspections",
-   "link": "https://www.fiercepharma.com/pharma/hansoh-and-samsung-face-fda-write-after-inspections",
-   "date": "2026-11-02T21:47:56.937962+00:00",
-   "snippet": "In a pair of recently disclosed reports, the FDA outlined manufacturing concerns at separate facilities run by China's Hansoh Pharma and Korea's Samsung Biologics, with sterilization issues and data falsification among the agency's chief complaints, respectively.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c924421f8fd0",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius picks the biosimilars, WuXi Biologics builds them in a deal covering up to 37 candidates - www.drugdiscoverytrends.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaUp4UzZXVllUVnRiSXVIVnh0b2xLQ2NMbVRCOFZpZVJtMWtiZlV5SXJ6TFlUTGZoRktleFY4Y1pmYk9hbHBZUnJoYVdmVktVYURxeEtJLUthSHhLdzhQZmpkYUM1NFJDVGxpaFhOT05IZ2p0dzQ2aE5NVzc0MV9ETDZHR3dvT2FzMF9rMDR6SVhjVXlMVWJaVVBsVVlva2xMSGE5am1pcjNnb1p4NGJCOE9yRHg5eVVteEdGcmx3d0JnZTZoQkEwYnkzMFNTT2M?oc=5",
-   "date": "2026-11-02T20:57:57+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "15b4f4119a34",
-   "source": "Google News: biosimilar",
-   "title": "Celltrion Adds Safety-Syringe Yuflyma Biosimilar to Korean Formulary at Lowest Adalimumab Price - Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU0tnZTYtSEhNeDhzZEtNWmhuc0h6N1VlVVRUd3hZYXVXc2RjdFBfTWp6cnNWT29SbUF0ZE0zWllWUVFLMHFmeTVlaTZPWUNUUC0wUVhQVVdLaG1HeHRLUFoydlVWZVFfbG5mcjdITGc0SWo3TURSX2JoWDRMVXd4ZlRLM3VHNWQxa0R5d1V2QVFMUkZINDA2T3FqM2haTEl0MGVzTEdFYnZFRmtGS0pJQ3YtMlZ4Z0h2RlZwZXVjc2hyRm9VUHlvTFh4cGROb25yQVk5QjhMNS1VWTNT?oc=5",
-   "date": "2026-11-02T20:54:16+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Celltrion"
-   ]
-  },
-  {
-   "id": "e146453bd03a",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius and WuXi team up in 37-strong biosimilar development deal - Pharmaceutical Technology",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX0ZHWUhmN1g4MXR2UFJ5OHVLbGQzMEZfTVhUT3pQUXpQLUJRbU5XUnk0b3Mwak1nRWRvNU5nazlmR0ZSc3pZMWtnZ0QtNjRBYlJ1aFk5MW53b1JJeGEwWnEwR1gxUDdPeGxhUkluaXZCNWVQZk9iR1FXSjZyMTRLcXNSQ2NLWW9UY1VLSjVPd0paQ2lnaTZXNFp2YlQ1RjAzY3dub1NlOFA2a0lVZ1hzcjQxZkdYZw?oc=5",
-   "date": "2026-11-02T20:07:58+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "491f3d7dcb7c",
-   "source": "Endpoints News",
-   "title": "AbbVie, Brise disclose deal for two preclinical migraine meds",
-   "link": "https://endpoints.news/abbvie-brise-disclose-deal-for-two-preclinical-migraine-meds/",
-   "date": "2026-11-02T19:43:03+00:00",
-   "snippet": "AbbVie has agreed to a discovery and commercialization deal with Brise Pharma for two preclinical migraine programs. The Beijing-based partner said Monday the agreement actually stemmed from 2024. An investor relations ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5e22c5911844",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves ranibizumab biosimilar Lucamzi for wet AMD - Optometry Times",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjlpVzBSaUVyaXJOOUtKdmF1UGh5Tm9OR242OHB6SnlGbXdDZjh2dnlpN3pISWJXeklER0lHZVY2akkxSEozSTRxVmpxTFpZc0RpOWhnSTN5Szkzb28xOFRLWjJvNTdBVE55ZVJpM2Zfc280WmJ3WUhmSFJSdWtHb3VEWGV0WTNMQjBSMVpiaWM?oc=5",
-   "date": "2026-11-02T19:25:58+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "69838d8a29c8",
-   "source": "Fierce Pharma",
-   "title": "Inovio’s DNA-based immunotherapy Voceryq approved by FDA for rare HPV airway disease",
-   "link": "https://www.fiercepharma.com/pharma/inovio-dna-based-immunotherapy-voceryq-approved-fda-rare-hpv-airway-disease",
-   "date": "2026-11-02T19:00:04.177578+00:00",
-   "snippet": "After an initial FDA scare that threatened its path for an accelerated approval, Inovio’s Voceryq, the first plasmid DNA-based immunotherapy, has earned a go-ahead to treat a rare HPV-driven disease.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "94e2a6e23ae7",
-   "source": "Endpoints News",
-   "title": "WuXi Biologics, Fresenius partner ahead of biosimilar boom",
-   "link": "https://endpoints.news/wuxi-biologics-fresenius-partner-ahead-of-biosimilar-boom/",
-   "date": "2026-11-02T18:44:22+00:00",
-   "snippet": "WuXi Biologics and German drugmaker Fresenius have reached one of the largest biosimilar deals to date ahead of what some in the industry have called an upcoming “golden decade” for such products. ...",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "6e1f544e802c",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlBxUWxmcDVuTzBfbVA0S0RKREZTaGFLbXg5aXY5MnQzYW9yb3QxZGw5NWo4UVFOWWVNa3ZJenU1cnNiMnkzS1k1czZTX3lCUkdldThnTXBLVEVDSFNTb2Z6LVhqYzdQTWZnOWs0azFfUzJlamVKTHNQcFhWaGtrbEtLV0RFUUctM3ltUGJSZnhpRWNmLVctWHp0ZVdOUmdqS0NTYjZ1VVp5WUFJV0NuRi1oSGFxT0EzelJXX3UzVQ?oc=5",
-   "date": "2026-11-02T18:34:05+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5b94ce111083",
-   "source": "Google News: biosimilar",
-   "title": "Accord reports US bridging data for serplulimab in SCLC, and wins UK approval for ranibizumab biosimilar - The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0pzaVBicjBIcUFmRzZJQ3BWYWdjN3BVM1Jqd25uWm9xd3RyVVYxZ2hMU3FUMkowSXd3TDh4UzI3MW85QWlRNUNQMFlqZG1rT2pkODJ4dVdTWnFPM21jVTJWa0dfNnpoYkdyV1JudmxueGkzMzdNVE1jWXdZbVI4Ymh5N0hrZzEtdTlYamhQSnZGZm5LZGZ5UTNIeDBWM2pVTjNYVS1aSEFWeWduRE15TWZjMlNBTU1ULVRPMndoSEotVDVnM21HbnNvUlJhc0RBaXEwQ2V6bzFYOGg4TUZabXF3?oc=5",
-   "date": "2026-11-02T17:42:42+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "bcc0a9686fab",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius and WuXi Biologics Sign Exclusive Agreement Covering Up to 37 Biosimilar Candidates - BioPharm International",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZEx2V3g1czkwVmd2U0JWWkdlNlZaZEtOa2ZzenpOWnVOSENXZ1M4U1pkZ1JXU1NiTE1YNGduZnl4WUhXZGtyeVFPa2lveUJkQm9VQnJaRU10WEV6bGs5RFZUa3J5S1ZRYUEzdHRacEpoOGsxb3FWQ0habGRVLUxYZndOd3BGVDdtRUM0bWh2ZnN1TmE1UE5DUUxRY2FiTkVaN25XUEVjRXgxdXg2VHRwZzhqWTVtVm4zS3ExaDYzYzNPeG02SWhueUtlTENXVElWRHlUag?oc=5",
-   "date": "2026-11-02T17:37:04+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "036e12873e17",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius and WuXi team up in 37-strong biosimilar development deal - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3B1ZGQtajAyZ09qMTYyOFBacjdjNjR4d1FPdW42SnVzeWJDYkJIOUJjckQ2UEhuNWVuUzBwY3dOMkJNMURkeDN4aTVjM0M0Tm4wUzhtaFNEeFJPajNWVlF3RzdnQ1J4OE04Yk0xV3o4cV92aU5TQ1R4NTBIQUswdA?oc=5",
-   "date": "2026-11-02T17:35:08+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
