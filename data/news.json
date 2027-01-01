@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:47:37.253555+00:00",
+ "updated": "2027-01-01T17:20:52.292436+00:00",
  "ai": false,
  "feeds": [
   {
@@ -52,6 +52,26 @@
   }
  ],
  "items": [
+  {
+   "id": "201e639ece41",
+   "source": "Google News: biosimilar",
+   "title": "Italian authority finds pharma majors guilty of Lucentis pay-for-delay scheme - The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHd1YllmOGdteGcxa2ZvNEswMFJmaFMyaC00OENBU0VDb0RHUy1iQ2JMVjR5UkVBQ3VwTURZM3FJUllnTGUxbUl6djdfZ3FycENoTGRSQWl6VXk1UmtvZWgyTHJoaWhyQkNwM0lVMGM0bjAyQUs3S0pzd0FmME5tWnFKR19jNTk2QUZGSUpYZU1VdzlPanFYbXdoWDNGOVFla2g1d0F0d2lBZ2RGWDMtM1pBYXdWZHZHZHcwVzZqd2xUNUFq?oc=5",
+   "date": "2027-01-01T12:07:20+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "54f25e579c04",
+   "source": "Google News: biosimilar",
+   "title": "DCGI Directs Biologics and Biosimilar Manufacturers, Importers to Strengthen Post-Marketing Surveillance and Adverse Event Reporting - drugscontrol.org",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sX3I0UWpwWm5pR0hRX29WRzg2UjRvSjBoVDV3dXBZbWFFdEo2THExWXJTaGRSSk92ZFRoTG9GaHMzNTY2eVVxa25kc2ZSeHVqVy04b3IyeEx6UHRjVjJ6Z3RLRQ?oc=5",
+   "date": "2027-01-01T03:35:01+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
   {
    "id": "cbb84fbc52db",
    "source": "Google News: biosimilar",
@@ -154,6 +174,18 @@
    "title": "Zydus & Formycon Partner for Keytruda Biosimilar in Europe - Rediff MoneyWiz",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTcycGpQbDM5YzZHaVV0clZVYTY0Sm0tTmhhMkxrM0pxN3E4OW1ZQi1KY2ZkYjR4cW5uWUZNM2NVWnpQaHBfUk4wUWhVek45bFdMQU1DTjUwTC1CSVZZYTRINk1IZHBSUzM5dEZyTmtrRXVQVHJpWG9ibkg5ZjJYUjdPb3RjUEVCaXBjZm96aDk0czNQQWl6ZklDR2VZS2JYdWcyRzdGdDhpZXVU0gGyAUFVX3lxTE0wd1NqMXpRa2VaNTdJempDMzVpd1JtemxvdDlXdjVlZmx0UTg5RUJiYno0YWtjeFNtcUJZYnpISExzUjNsdkxCLVNZcXdqVG5WTWpVVktFTGxIZmVNd0ctWThPaDZGY0prMlN3akZEbDFTMUlXdkRlX055LXNNTUVxMW9FUTBseTlPX094RjhpUng5OV9oUDBjUEhqVTg1SGw3MGVCMkd3VGFEUlpSTDVyMmc?oc=5",
    "date": "2026-12-31T13:30:52+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Formycon"
+   ]
+  },
+  {
+   "id": "31dcd8a454d4",
+   "source": "Google News: biosimilar",
+   "title": "Zydus Formycon ink licensing pact for cancer drug Keytruda biosimilar in Europe - The Week",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX2xFeEpkZ3JqTHU2LWxEODd5NGxlcndzWVl4TThQdTRtclJZckJEUGVaYXJKVXhxU0J3bzZSc19qVEYxeVZzMlJCVUFwQVI4ZXhEYlJKRUt4bnJBQldab2ZtS3VVT3puN2YxZU9jdkJZNkVrcHFmaDlGTWx4dHNVcTVzeW91alEwRlNsUzlNeVNjd0toUWh3SDV2dUtOT3VXVnJfRU9nRlBhdlhRa25HOF9KaUhobU9YdkU0WFQ1ekJkRms0S193Vl81ZzVkUVFCV2N3bVF4QldvOXhs0gHcAUFVX3lxTE1fbEV4SmRncmpMdTYtbEQ4N3k0bGVyd3NZWXhNOFB1NG1yUllyQkRQZVphckpVeHFTQndvNlJzX2pURjF5VnMyUkJVQXBBUjhleERiUkpFS3huckFCV1pvZm1LdVVPem43ZjFlT2N2Qlk2RWtwcWZoOUZNbHh0c1VxNXN5b3VqUTBGU2xTOU15U2N3S2hRaHdINXZ1S05PdVdWcl9FT2dGUGF2WFFrbkc4X0ppSGhtT1h2RTRYVDV6QmRGazRLX3dWXzVnNWRRUUJXY3dtUXhCV285eGw?oc=5",
+   "date": "2026-12-31T13:30:08+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -1075,6 +1107,18 @@
    "title": "Korean drugmaker Celltrion wins Japanese approval for Truxima - 더파마뉴스",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSkllS3R3NTFSU0d1UkFBb1BxRjJ6MlFWNDZ0dnNhMk82aXFJeHBkRlNYVzN2d256ZnpBNFNCNkpXX3QyV1V0WkVyaXdOS3JHbnpVVjhIVGZVZ0NLY0t5c0VrOTdQLUwwTlA3dExxOWl0VjZLQXJ3NUZwQnJjMUlDSUFJUGJrMGlQWG9rRlNFcXp5dFVTSmJETXJiRQ?oc=5",
    "date": "2026-12-28T03:59:11+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": [
+    "Celltrion"
+   ]
+  },
+  {
+   "id": "8393055599cd",
+   "source": "Google News: biosimilar",
+   "title": "Celltrion adds blood cancer drug in Japan with Truxima approval - Korea Biomedical Review",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MzNvVTgxbFBJeWNwM0w3bGZMQmpRTHVhbmNINFZLMkdBc1puSzBGNk1GMzFBbFluQ3VpbnZfRDQ3WWVKN1E0UElEWTRHNUcxRm5uV2NjYlpxR3FnOWNuTHdZM2tVYnhMRFU3aGZB0gFyQVVfeXFMTlhuSEpEWVhYck9idlJiQ0VsZDlQVnFtM2poMUVJbnY1YllZeVVmMTkyakJENXViMDZVRUREZGVMYWZmOXFSb0hYZmE4SXJXUXR6cm1BOFc1dzBvNDU3ckRvd01IZkhEVjBhQTRjSG90emtB?oc=5",
+   "date": "2026-12-28T03:16:52+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": [
@@ -20838,484 +20882,6 @@
    "title": "Fresenius and WuXi team up in 37-strong biosimilar development deal - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3B1ZGQtajAyZ09qMTYyOFBacjdjNjR4d1FPdW42SnVzeWJDYkJIOUJjckQ2UEhuNWVuUzBwY3dOMkJNMURkeDN4aTVjM0M0Tm4wUzhtaFNEeFJPajNWVlF3RzdnQ1J4OE04Yk0xV3o4cV92aU5TQ1R4NTBIQUswdA?oc=5",
    "date": "2026-11-02T17:35:08+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "97993810e406",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius turns to WuXi to add up to 37 biosimilars to its pipeline - European Biotechnology Magazine",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNekNRTFI1QWkwOFR5VnJpZUlkNzdMejIxblJybjJYZy1fR0ltbEpKNDJFczZPdXFlUFZHNzBuV20weGlwcGt1c01xQVFocVNGaFdpNHpWSmR4XzhkTEJUVDR1ZGQ1UF9wT3FrTGltVzVndi1hdk5NLTl5RFFBZkVlZ0FWVDR3MVhnZ1VRTmUydHViVmxGWE5HTFRvS2pzMzgtODV3Snp5bExvUnpOaHZzdXg5Q0YyQQ?oc=5",
-   "date": "2026-11-02T17:13:32+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "21d17e7c259e",
-   "source": "BioPharma Dive",
-   "title": "Karyopharm, deep in debt, to sell itself in bankruptcy",
-   "link": "https://www.biopharmadive.com/news/karyopharm-bankruptcy-chapter-11-auction-ayrmid-gamida-cell/873415/",
-   "date": "2026-11-02T17:07:00+00:00",
-   "snippet": "The parent of cell therapy maker Gamida Cell will be the lead bidder in a court-supervised auction of Karyopharm, which recently cut a forbearance deal to push off debt payments.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "aa99c11fd9b8",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves ranibizumab biosimilar Lucamzi for wet AMD | Eye Care Network - Modern Retina - Ophthalmology Times",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkFmYWhNWVczUjVYN2xJeHNmQmhNTUNqNGIwaE9TSnNpaTRRb3FuLWpaVEliWXU5MGFpbXFMUExmT05tcnVzZFVpdTRFVklvZ04xUmZ1dWkxLWk0MTUzNzRPTVJqMC1vRThNeDh4VjBrdXBpbEJCSHlrUFdVYmVUV1JOTVFYTk1laDg2bm9pREdYQTF0VEhobkFNVQ?oc=5",
-   "date": "2026-11-02T16:32:45+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "e333bc3eb402",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius taps WuXi Bio to develop and manufacture up to 37 biosimilar candidates - AllSci",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVFmS3IyM01KYkhIaU55MXgwTHYyd0dEVkFnWVRad1hXa3hia3NlTEQtMEtoOXZRclFmRUYzVkIyQkhRZUN0ZnBkb0pES2V5OVhlTnpBNjRISXQxZ3hXNXlXbFFuV0REb2hUelFnOTV5bkJ4UTRqZXRPZXRPYUUzWF9MbW5LdFB6U2NkY1hsb0kxUWJFa3FOQUdzSlo?oc=5",
-   "date": "2026-11-02T16:30:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "04ca03541b90",
-   "source": "Endpoints News",
-   "title": "UniQure gets review date and adcomm; Inovia's stock surges after approval",
-   "link": "https://endpoints.news/uniqure-gets-review-date-and-adcomm-inovias-stock-surges-after-approval/",
-   "date": "2026-11-02T16:10:20+00:00",
-   "snippet": "Plus news about AbbVie, Gilead and Tiziana Life Sciences. FDA gives uniQure a review date and adcomm: The agency will decide whether or not to approve UniQure’s high-profile Huntington’s disease gene therapy by May 1 ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "88df81e4bcf8",
-   "source": "Fierce Biotech",
-   "title": "Karyopharm files Chapter 11, lines up Ayrmid as lead bidder in planned merger",
-   "link": "https://www.fiercebiotech.com/pharma/karyopharm-files-chapter-11-and-ayrmid-agrees-make-first-bid",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "In an answer to Karyopharm's cash crisis, Irish biotech Ayrmid has agreed to make the first bid on the struggling biopharma's assets in a court supervised auction, teeing up a potential hematology merger.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "df8c95c0dbeb",
-   "source": "Fierce Biotech",
-   "title": "OpenAI-funded Biossil snags Theriva's unwanted antibiotic degrader portfolio for up to $91M",
-   "link": "https://www.fiercebiotech.com/biotech/openai-funded-biossil-snags-therivas-antibiotic-degrader-portfolio-91m",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Canada's OpenAI-backed startup Biossil Labs has extended its pharma shopping spree with a deal worth up to $91 million for Theriva Biologics' deprioritized early- to mid-stage portfolio of antibiotic-degrading enzymes.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "c58ed3114910",
-   "source": "Fierce Biotech",
-   "title": "Teva ends trial of one of its original line-up of innovative meds over futility",
-   "link": "https://www.fiercebiotech.com/biotech/teva-ends-trial-one-its-original-line-innovative-meds-over-futility",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Teva has given up on a key trial of one of its original line-up of innovative medicines.",
-   "biosimilar": false,
-   "watch": [
-    "Teva"
-   ]
-  },
-  {
-   "id": "279485d7e260",
-   "source": "Fierce Biotech",
-   "title": "FDA dims Bright Minds’ outlook with partial hold on seizure trial over toxicity in mice",
-   "link": "https://www.fiercebiotech.com/biotech/fda-dims-bright-minds-outlook-partial-hold-seizure-trial",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "The FDA has put a partial hold on Bright Minds Biosciences’ seizure study application over preclinical toxicity data and concerns about its preparations for enrolling children.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "5f3bb4880fc1",
-   "source": "Fierce Biotech",
-   "title": "Lower dose of Tiziana's MS drug reduces neuroinflammation, while higher dose struggles",
-   "link": "https://www.fiercebiotech.com/biotech/tiziana-sees-lower-dose-intranasal-ms-drug-hit-neuroinflammation-goal-while-higher-dose",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Tiziana Life Sciences’ intranasal drug has hit the dual endpoints of a phase 2a study in patients with a form of multiple sclerosis (MS), although the win was slightly marred by the higher dose missing on a key neuroinflammation goal.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4cc905dfcf96",
-   "source": "Fierce Biotech",
-   "title": "Connected clinical research: from fragmentation to progress",
-   "link": "https://www.fiercebiotech.com/sponsored/connected-clinical-research-fragmentation-progress",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Mike Novotny examines the funding, technology and operational challenges shaping clinical research, and why connected systems matter.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "94ea872a43a8",
-   "source": "Fierce Biotech",
-   "title": "The cost of waiting: What reaching clinical proof-of-concept sooner means for biotech cash burn",
-   "link": "https://www.fiercebiotech.com/sponsored/cost-waiting-what-reaching-clinical-proof-concept-sooner-means-biotech-cash-burn",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Explore how delays before clinical proof-of-concept increase biotech cash burn, and how connected drug development can preserve capital and runway.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "958f4090c4d3",
-   "source": "Fierce Pharma",
-   "title": "Karyopharm files Chapter 11, lines up Ayrmid as lead bidder in planned merger",
-   "link": "https://www.fiercepharma.com/pharma/karyopharm-files-chapter-11-and-ayrmid-agrees-make-first-bid",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "In an answer to Karyopharm's cash crisis, Irish biotech Ayrmid has agreed to make the first bid on the struggling biopharma's assets in a court supervised auction, teeing up a potential hematology merger.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "a90da742718e",
-   "source": "Fierce Pharma",
-   "title": "Compass points to unmet need in depression as landmark psychedelic nears market",
-   "link": "https://www.fiercepharma.com/marketing/compass-points-unmet-need-depression-landmark-psychedelic-nears-market",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Compass Pathways has published survey data showing how treatment-resistant depression affects patients and their caregivers, laying the groundwork for the launch of its psychedelic therapy.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "9d19816d8301",
-   "source": "Fierce Pharma",
-   "title": "Dexcom taps celebrities, influencers for ‘A Letter to Diabetes’ campaign",
-   "link": "https://www.fiercepharma.com/marketing/dexcom-launches-letter-diabetes-campaign-enlisting-celebs-influencers-and-hcps",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Dexcom is marking National Diabetes Awareness Month and World Diabetes Day in November with a new campaign asking people affected by diabetes to write a letter to the condition.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "b65860dcd2f8",
-   "source": "Fierce Pharma",
-   "title": "Fresenius strikes WuXi biosimilars deal for up to 37 assets, targeting €370B market",
-   "link": "https://www.fiercepharma.com/pharma/fresenius-expands-biosimilars-pipeline-37-asset-wuxi-deal-targeting-eur370b-market",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "Fresenius has inked a broad deal with WuXi Biologics to scale its biosimilars portfolio to as many as 66 molecules targeting a combined originator market worth over 370 billion euros ($415 billion).",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "5d7362f2b053",
-   "source": "Fierce Pharma",
-   "title": "How AI turns field conversations into actionable insights",
-   "link": "https://www.fiercepharma.com/sponsored/how-ai-turns-field-conversations-actionable-insights",
-   "date": "2026-11-02T16:05:41.190520+00:00",
-   "snippet": "See how STEM AI turns real-world HCP conversations into personalized coaching, strategic insights and stronger field execution.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "bb177cf6aa55",
-   "source": "Google News: biosimilar",
-   "title": "FDA approves STADA’s Lucentis biosimilar - Drug Store News",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtM052QlBrLTBZWUU4VHVwdUc1XzBQMUVkUkFaaGpXVGFkUFozT2dNN0tOLXVzLVp2c1hVdlBKdWQtTFFZb2dkbElTSlMtT3FoVmgzUmtJWlZudjR4N1htd0xGZ1hINjVZdm9TdExKTm00ekU?oc=5",
-   "date": "2026-11-02T15:39:16+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "0979b878d834",
-   "source": "Google News: biosimilar",
-   "title": "Amneal earnings on deck: Can biosimilars offset margin pressure? By Investing.com - Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnpjZlp4Z1RWRjg0dnJvSFpQWU9RVk9aLThucTZLeERSWno0X3FrTXM3eENDbkM1Z0JTYl93Ry1DVjcxSFVHVnRYdmVzTTV5ZEdkZHRiTUN6TC1KMmdhMklPbmp1T2tqSGNUUFJycFpsdnliVFFEMUFRQll3Q0IzN2JMaGNSX1RJNFZGdHhSVFM0SEFteDRDRXktRTBZTEQ2ZEFIUm05ZDk1T0VaVlZIUE52U18xY0hKM0lkQmxBcTk?oc=5",
-   "date": "2026-11-02T15:37:52+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Amneal"
-   ]
-  },
-  {
-   "id": "0be8f233a9c3",
-   "source": "Google News: biosimilar",
-   "title": "Amneal earnings on deck: Can biosimilars offset margin pressure? By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY2Z5N3h4YnVKWWFCcnRFdHZBS29qM0xCOS1aMWFQVGpNMVBGLXlzdVk2RDdtMTNteDR4ekJ3a2pERUIzM3RiaUZZNS1PcXdHV1hkbzhQOWZuaFhCcjJLSWxkZk9NaVVZdEdnckFzRGNScWJNTVZsZ0xwZi1vQkVGM0EtOU9tYlVFY0xNLThyTFcxM2lGN2xoektySlF0UUV5RGx5OXlTU09tN2UtTHFOQWd5TVVpY1IyLW9UTzA4WFE?oc=5",
-   "date": "2026-11-02T15:33:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Amneal"
-   ]
-  },
-  {
-   "id": "2a17c5db1d99",
-   "source": "Endpoints News",
-   "title": "Karyopharm plans to merge with Ayrmid, the company that tried buying bluebird",
-   "link": "https://endpoints.news/karyopharm-plans-to-merge-with-ayrmid-the-company-that-tried-buying-bluebird/",
-   "date": "2026-11-02T15:28:10+00:00",
-   "snippet": "With few options remaining, a commercial-stage blood cancer biotech will go through a bankruptcy process and plans to merge with another drugmaker in the blood disorder field. Karyopharm Therapeutics, maker of the multiple myeloma drug ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4e118cc93764",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius inks biosimilars deal with WuXi Biologics - The Pharma Letter",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPelFHSEtGNk9Ea04wWFd1c1dTQVhkMlJsT0tDLTVzeTBHRF9zRFMyZ29ZOXJxeVRHTEJJOTIwaXRmdkIwcU5IRVJvTW5tY1ZueWlwWFJ5bTVrcEQzWHphTm1MaVZ2TDNGUDNMelQ3Wkt3b1hqUGltbENpdjRPbTBxMDF4SWJNYWZDYzlYY3JhX2ZWWFcxbkVPcWpoeFNSMGxjWnc?oc=5",
-   "date": "2026-11-02T15:22:30+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "a33fe965ab01",
-   "source": "Endpoints News",
-   "title": "FDA puts Bright Minds drug on partial hold, stock tanks",
-   "link": "https://endpoints.news/fda-puts-bright-minds-drug-on-partial-hold-stock-tanks/",
-   "date": "2026-11-02T15:11:58+00:00",
-   "snippet": "The FDA placed an experimental seizure drug from Bright Minds Biosciences on a partial clinical hold, the company announced Monday. Regulators issued the hold for BMB-101 after identifying toxicity issues in preclinical mouse models, Bright ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "4289b6a47dfe",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius strikes WuXi biosimilars deal for up to 37 assets, targeting €370B market - Fierce Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV21OYmdBTnlFX1pSc0RfajFiSTdpSE5xaURuZElvckJuSG1DWHc0SzJiV1Rnd1hYV0xuWGk0SjNUTGhZRXQxQllZMVBPWXN2cUdPYk90S2p2TVA1WXpSZjA3UFVFdUxRRWVMV0t4Sk1iXzRRYVR0SkVVcno3RlpXZVJGR0tLYXZ0Vjd3eGd1T3dEUFhDRExKc0VTWS1YbE1ndm54ZHRoREhsRVFkSU5MX0dFSklUajlHa2c?oc=5",
-   "date": "2026-11-02T14:43:07+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d7b9b791d24e",
-   "source": "Google News: biosimilar",
-   "title": "Keytruda biosimilars are coming — but they face an uphill battle - BioPharma Dive",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVZJUGQxanN5YTAwLW00eDZxZkRjM1JrNHo3a1FmWkQtOU8zWkVoSzlLR2dQTUVwVHRvMU1VbnFnTXNidUg3a25PcklnOENnVDZyQjl2RVpaUkQyVExmLV9FYWt6aWY0a2Q4eEs2Ylp2SkVaaFdIYVpSYmEzazNqMFpQT1I1aXdNQTNKTzg0Z1o3S00?oc=5",
-   "date": "2026-11-02T14:41:59+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "ce8637a451d8",
-   "source": "BioPharma Dive",
-   "title": "Keytruda biosimilars are coming — but they face an uphill battle",
-   "link": "https://www.biopharmadive.com/news/keytruda-biosimilars-fda-pbm-market-share-drug/873424/",
-   "date": "2026-11-02T14:34:00+00:00",
-   "snippet": "A patent cliff is fast approaching for Merck’s flagship blockbuster, but the deck might be stacked against its biosimilars gaining widespread traction.",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "da394017ed71",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius, WuXi Biologics Sign Biosimilars Deal - Contract Pharma",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmVuZ2NOVzNoM0Y3a29meDI1WHVkeHlxd2Q4a2FnZ3hzU1pQVVFaZVM5N2FBLU9oZEs1WFUtLTZmbjlCRXBCNDVnZkJuMjJheG1xVThtZ0FJTUx3d0tnX3lmaXhkdXJfVExLUllpaWEweXlBNGk3Y2l0d3RlNGZXeVVaVE03RldnOWNfM21sQ3pjcExWTk4w?oc=5",
-   "date": "2026-11-02T14:30:56+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "79b075cc8466",
-   "source": "BioPharma Dive",
-   "title": "Earnings roundup: AstraZeneca’s cost cuts, Alnylam’s slump and Regeneron’s resilience",
-   "link": "https://www.biopharmadive.com/news/astrazeneca-alnylam-regeneron-3q26-earnings-analysis/873410/",
-   "date": "2026-11-02T14:00:00+00:00",
-   "snippet": "AstraZeneca will “redeploy resources” through a new restructuring program. Meanwhile, Alnylam shares sold off on fears surrounding a top drug and investors rewarded Regeneron for a record quarter.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "df448c0ba0c5",
-   "source": "Fierce Biotech",
-   "title": "China's InventisBio delivers competitive TYK2 data in phase 3 psoriasis win",
-   "link": "https://www.fiercebiotech.com/biotech/inventisbio-delivers-competitive-tyk2-data-phase-3-psoriasis-win",
-   "date": "2026-11-02T13:13:41.196016+00:00",
-   "snippet": "A phase 3 trial of InventisBio’s nomelcitinib has hit its primary endpoint, delivering evidence that the TYK2 inhibitor can hold its own against rival psoriasis drugs.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "66689dd0ccb5",
-   "source": "Fierce Pharma",
-   "title": "HCPs Aren’t Ignoring Your Science. They’re Ignoring How (and When) You Deliver It",
-   "link": "https://www.fiercepharma.com/sponsored/hcps-arent-ignoring-your-science-theyre-ignoring-how-and-when-you-deliver-it",
-   "date": "2026-11-02T13:13:41.196016+00:00",
-   "snippet": "Make your congress investment work harder. Discover how the right format can deliver 180% more engaged sessions.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "fbf5a9b971a0",
-   "source": "Fierce Pharma",
-   "title": "Proof Over Promise: What a DTP Program Actually Looks Like When It's Working",
-   "link": "https://www.fiercepharma.com/sponsored/proof-over-promise-what-dtp-program-actually-looks-when-its-working",
-   "date": "2026-11-02T13:13:41.196016+00:00",
-   "snippet": "The DTP space is full of providers making bold claims. But claims aren’t outcomes. Find out what a high-performing DTP program actually delivers.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1fa86ded3e4b",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius targets more than doubling of biosimilar drugs in WuXi Biologics deal - MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sYVlPRUNFZFVUeDBPd0ZtY3NtTnRjOXdoZWFJS2ZKeFpSWk9jaFdBbThJNDQzWVpPaG9qTXlKaEREZHViOXVzM1I2M3pUR29EUnREbTVnZjMzVkdUVnp0S2FRZWhJSFE0dkNDY2k5aw?oc=5",
-   "date": "2026-11-02T12:14:13+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7718da9a7c81",
-   "source": "Google News: biosimilar",
-   "title": "Major deal gives Fresenius access to 37 biosimilar candidates – “We are doubling down” - www.lifesciencefocus.com",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT0RKRWxUUEk2N1dfVmJoWEJFYmFxOUk4R3FreGd1bC1RdE51eWh4VHJ1aDhOU2tFTTZIT0c5Z2VESDduRDViNU1FUkVldXpnUXhzbWk4Qm9jQkxKRG1SYjdTTDRQYlhIQ21rbHlaOUduN1VhSWRiaDYzcFAycWVJVUdaWHBySGstaDdQLXNLQ3ptYkZzN3JRSklIR015ZllnZDdZbE56WkNsNlZVX2dFZmdkNWV1NlExakhVampEakVtNzhOdklncWRyVHh6MmNuOGc?oc=5",
-   "date": "2026-11-02T12:06:54+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7692aaa32803",
-   "source": "Endpoints News",
-   "title": "CinRx teams with Sam Waksal's Graviton on ROCK2 for PAH, other cardio conditions",
-   "link": "https://endpoints.news/cinrx-teams-with-sam-waksals-graviton-on-rock2-for-pah-other-cardio-conditions/",
-   "date": "2026-11-02T12:00:45+00:00",
-   "snippet": "Sam Waksal is doubling down on ROCK2 after his first work on the target led to the chronic graft-versus-host disease medicine Rezurock. Now, the Graviton Bioscience CEO is teaming up with a cardio drug development ...",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "db8389ad1668",
-   "source": "Google News: biosimilar",
-   "title": "Alvotech to Present at Upcoming Investor Conferences in November - GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1hoLXBIOVZLd2ZMTFdBdV9IeWMyb25wTEUwZ3Z6dmJ3QXRQbjZ0bHhpNGd5UllTNXAwSXRkRkptZ3lNc01ydTFVZk9PN0ktYUNCaHlHQnhWMEwzOUhub2FyWWxhVS1fYXZQVUZnX2x6Ti04dkFKUjJPUzZUbGhqdmdIRmdOdGp0bElsTmV0bElUWHdJcWxFLWNmM0hGNEh5REo1Q1BoVlVua1NXcmNOeC1RYkc0MHdGWkpUeXBYLWRIYWtjT04tY1BHTXhZT0RkeXc?oc=5",
-   "date": "2026-11-02T12:00:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": [
-    "Alvotech"
-   ]
-  },
-  {
-   "id": "f359ad7d9b4a",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius doubles down on biosimilars with big WuXi alliance - pharmaphorum",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORm9kWkI0cV81aUF6eTJOVGVnUTk5OXZOY0JvcU5XTjhMa3NEUzFQU3lOSnhoTlhVT1RzNlRETk5FcW9XWUREVE4xck54SUVXNjg1ZGVRdlI3SC01Mm1lMFpKblRmQ3c4R2QybzNXeFFqLTlNb0EwMHI3dWdnWWZNWE1rT2FQMXp5OXc?oc=5",
-   "date": "2026-11-02T10:51:29+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "8e7566f90c4d",
-   "source": "Google News: biosimilar",
-   "title": "Understanding How ‘Biosimilar’ Drugs Can Expand Access and Affordability - The Mountain-Ear",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hTWVUazFESWZUYjRvOXgwR01yTW4wckZXSFVUQmxnTUdkWVpncmxVdFE4MXdzUmx2bGR2bHpHcTlPdkpyY1hhczVpYmJwY0lUd2xCV1FMNEVSNWQ1Y3RDd2h3?oc=5",
-   "date": "2026-11-02T10:34:22+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "36f60d1c6d64",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius and WuXi Biologics Sign Exclusive Deal to Expand Biosimilars Pipeline - Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHk2YlpRQkwwUHNsVHRXbW84bXhSRUprQnE0VXpTQllrcDNFZ1pMUXF0NlFUQzVhVEI2WGVmRUtkaGREalBFdUJuR0NJb09LUGtmRmF5cmFFX2c2ZGdmMk0zS3Z1Y3dhWnRtMDE1VHc4NU1leHZSZzNLeVdLSUE4NjAxeHNFazhHSi03c2R3RzFES3ZpalNLV014Vmk1Y0tkQjJsLVZGdW1iMnRBUXFzQ19WRUs?oc=5",
-   "date": "2026-11-02T10:21:03+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "27d8e87cb968",
-   "source": "Fierce Pharma",
-   "title": "Sanofi tips Dupixent to reap most rewards from Eli Lilly’s Ebglyss ad push",
-   "link": "https://www.fiercepharma.com/marketing/sanofi-tips-dupixent-reap-most-rewards-eli-lillys-ebglyss-ad-push",
-   "date": "2026-11-02T10:12:41.121743+00:00",
-   "snippet": "Sanofi has predicted that Dupixent will receive “the majority of the benefit” from the direct-to-consumer marketing campaigns that Eli Lilly is running to support its rival drug Ebglyss.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "d336a9126a8a",
-   "source": "BioPharma Dive",
-   "title": "Breaking the silos: What effective scenario modeling looks like in 2026 and beyond",
-   "link": "https://www.biopharmadive.com/spons/breaking-the-silos-what-effective-scenario-modeling-looks-like-in-2026-and/872840/",
-   "date": "2026-11-02T10:00:00+00:00",
-   "snippet": "Explore how integrated scenario modeling helps pharma leaders navigate pricing uncertainty and the complexity of global launches.",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "1f8d3a471367",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius Taps China’s WuXi to Expand Biosimilar Drug Portfolio - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0swZXZMelZ2azdUQUJkR1J6aUNNT3RiUzk5UDc3ZlAweWNPR1Z3a25KXzIxdGxzdHZEdlZZMjVOS1o5Uy1jcHpSUkxYUTZXeXQyV0dUeXRXMjRkX1N4ZFBwSnZNOWlYTnpvb2dNaU51cnQwYTczS09Mb3lPVFVSdk5ySlBVVEs4Rl9ad01UMnR4S2xNcU1MakxSbkpOLVRCUDhnUkQxVEFkSEFhWlNCbXRndXI?oc=5",
-   "date": "2026-11-02T09:59:41+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "d912cd2eca31",
-   "source": "Google News: biosimilar",
-   "title": "Samchundang Pharm Swaps Japan Sales Network for Eylea Biosimilar, Secures Marketing Authorization in Its Own Name - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RcnRhZ1dEN1JHVlF0bVUzdkprMTR3V0ZPbEtBZHFRTHFDSTF4NzMtcjJYWDV3UHhnclBWanJZdF9JdjkyUkhmQ1dRaURiSWtualE3U0l6Mkl2MjFHaGMzSXlRMFNicld0dmtyT3lGZURzWVNtdWc?oc=5",
-   "date": "2026-11-02T09:35:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "c8afe37d4e41",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius signs biosimilars pipeline agreement with WuXi Biologics - pharma.economictimes.indiatimes.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONjJHMmQ1bkc2eDMyRDRXa2VRM05XOGNvTnpzSXprV1htQThHekFIWE1GM1d6a281akxuT0dvT0o5V3FxTWc2YWtzbjQxSHJlVnNwTndPZ1ptX21nRWhPTW5oRDFfNXpTUHl6WUxpcWIzVm5aWnlaX3R0aEpXVGN0UnlzcVk5aDFDaGpxLXptejk3X1RuZnljMUo0S005Tlh6UGJ4RVh5SHltXzJwTUJLOHhMdlB3cGNlNDU4bDMtU0Vxa3h0LUs4NEVSc2JMWXVfeVlJZzRhQkjSAd4BQVVfeXFMTlNGVmNHRkl2LUx5QjhZVVBCVGtzbFJoLUF3bF9IaVdjdjlwN2toLWhRMVM5dkR1dHZfbUFNUWhnY3g5SWhwR2o2UFotODJxbmhNUlpESWpWYzBTZnljMVU1dzVMcWdDMXV1UmRWZDdoRlRaR3VWd1h4YWxtTkc0S2tpT0ZWWk5wclo1YVhkTnh6SDlnc0FXcWt6X3dsZkNGaFE2THJ5N1RNdDFkMk81X1VYUGU0b1VDVk12Q1BOQzQzQnpTTFNXZmhPUEpNXzFka2xncHVRbk56bWdrMGJn?oc=5",
-   "date": "2026-11-02T08:21:23+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2b4cb50bc701",
-   "source": "Google News: biosimilar",
-   "title": "Sam Chun Dang Pharm inks Japan deal to supply Eylea biosimilar - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONTRRSERfbFZ3ekpZOG1FakhQQ3AxZGJWSDd6cHF4NVV2X202cXNZWlI0TTItTElJSDN3NTAzRUpXVVI5TmFteTZKM2tOb19ma09UdUZJT204RGl6MjljTDlURGZaZGNhdzd3V0d1Z0F6bFRMRUx2YV9tODFPU1RoSNIBlAFBVV95cUxNZy1Vd1hFVm9MTFE0WXRrelZ6UlYtaS14UmlfSnNRM1hDMlI3bVYyVHBJOUhmUFpMNy1HSW1aQU1qV3lMSXhoQjJEUlJ1dGxiNzlxcVJxcERqZEhHX1lSTkFpZlZMZkpOdGlqcVV2cHJiX2ZXUmNGckRPN2pYUWV6M0g5ajZPSUlreWZJNHl1SlhEUGwy?oc=5",
-   "date": "2026-11-02T08:01:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "1e21331bd17d",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius Partners with WuXi Biologics to Expand Biosimilars Pipeline to 66 Candidates - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQcjd3OTJiTmUzdEZZc1RPa2pSZ05KRnEydVFUUTExTWNhaEhTVm5USUZURTh5SVp2TjdiS2gtTVlWSjZjdU11SVdpcGNTZ1I3OEZsVlIxMF9iSUlOOWhRS0JxSFRzRG9FRUItMzYxSEpOSDJJa2c?oc=5",
-   "date": "2026-11-02T07:25:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "2ec4186cb190",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius Signs WuXi Biologics Pact for Up to 37 Biosimilar Candidates - Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUtjbTlRRFZXb1NiT2ZOcDR3ekZZaVJjQThZMGEteXFBQzJXWkdad21IZWVqRHRTbEhxWUU4Q2xsczIzS3hTajlLcVd6ZTRmbVJrWVVKMXRrUnMxeUVQMmVNYjhGY3RSOVJhblRCUzhfaUFhcno0QzJsTE5iR3h3aUFNSDlZRjhKVjMzNnU4Mk5tcTFNN2FUMHF2S29mUQ?oc=5",
-   "date": "2026-11-02T07:09:39+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "b810718e4241",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius and WuXi Biologics form biosimilars deal By Investing.com - Investing.com India",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0FlZGVyU2JLZU42QTI4alNZcEg3Y3FXRW5aWTlCS20zSEc4T2pDRFBvZEdTY3BSbG40VUlmZ2pLdDhSVE1xUEoxSjIyczdCZGtzd0I3cGhDdDJfLVpfQzlvSEYtOTk5SnhMWjhadWdSZExLV3dkN3dsWTlxZ1ZrbTJFdVkxS01DSTA0Wjl0MmhjVzNiaFVYQnY5ZXUtQk16OHZzUk51VERscWpNQ1B1aQ?oc=5",
-   "date": "2026-11-02T06:52:56+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
