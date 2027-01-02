@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:33:19.287330+00:00",
+ "updated": "2027-01-02T06:02:49.166643+00:00",
  "ai": false,
  "feeds": [
   {
@@ -68,6 +68,16 @@
    "title": "DCGI Directs Biologics and Biosimilar Manufacturers, Importers to Strengthen Post-Marketing Surveillance and Adverse Event Reporting - drugscontrol.org",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sX3I0UWpwWm5pR0hRX29WRzg2UjRvSjBoVDV3dXBZbWFFdEo2THExWXJTaGRSSk92ZFRoTG9GaHMzNTY2eVVxa25kc2ZSeHVqVy04b3IyeEx6UHRjVjJ6Z3RLRQ?oc=5",
    "date": "2027-01-01T03:35:01+00:00",
+   "snippet": "",
+   "biosimilar": true,
+   "watch": []
+  },
+  {
+   "id": "7f60497b9648",
+   "source": "Google News: biosimilar",
+   "title": "Molecules & Market: Key drug launches to watch out for in 2027 - ETPharma",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlRfUF9idzhjTFc4SUxSbDg2bUMwak5ubVZzSlNPU2M4dHpKNGZadTQ0ZGRrYW1xWS1iejN3dUlfUHF2UnhXaXpHLW9LeEdDanAtZC1UcHJFQlhTYWpQN2JoWUdzV1BKRm1lQ0dUX0JDT1RkREQ5cUY2SHE5aGp5RS0tOFplZ2F2YXVJSnhlWS1KSjNiTGVJMHczMkpRTmFoVHc4WFNIUUU5Q2VEMlpHTTMzT28yODhDZGRTalJRT0pFNFY0eGl5U2NhT25LZWvSAdQBQVVfeXFMTW1xNUVlWkEwWWFFVXZLRnZhVi1IcUg5VTJ0V1l1NngtMlJIWFFyU0loMUpWYThxNmg0NG9CZWJzbkhlUU5QODVNVEhiYXZaYkdfU3dBZmYtUndVU3JvbUhlYVVxcFBJY2lHblVsNXRjM0RsQlAwUWlWcTd6c3BhVlF4MTZzNmFNSXY2NklWNm1yY1kybzl2QVoyMWdZODBVQlVLamxQTW5ELV9DYm1vX0k4MEVWRnNvb3dEZ3ZCX1A1SmRTaHhibHpaXzZTRHJsc044aE0?oc=5",
+   "date": "2027-01-01T03:19:49+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
@@ -20732,36 +20742,6 @@
    "title": "What Do Late-Stage Pipeline Advances Mean for Amgen (NASDAQ:AMGN)? - Kalkine Media",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaGNIMFJzemtGSmdGMmN6ejlPYVhPZ0FzSnN1bUFiRk1MVWJOTXc3LWN5VElxcHRxZFZDdDZlQUdZeVBlY0dvWnZoTUVjY2hVLXc4OWZsUGE0QVVXM3Y3Y0tmRFdCNGY5QVFxLS0tdnlvWkEwWUdaRERsMlptenY0VnI4SnZ2RDNEN1RxSFBBdklfQWxBMzBsak43WVloUWpaODRUTWgtRE9rZ0xG?oc=5",
    "date": "2026-11-03T07:12:00+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "50c558c13864",
-   "source": "Google News: biosimilar",
-   "title": "PanGen seeks European partners for EPO biosimilar, CDMO business - Korea Biomedical Review",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qQ21ka080dER5aFVRQVdsU2lTaFFUbzYwb1JTY3RpX2pCSUkzdUExeXMzT0lMenNrcVNjbWN0bjNkMjdSNlpSbWVJMGxnQ1dFS2pHdUZucFMyU2ZRNlZhZjVtdjZKUXRVV1FSakRn0gFyQVVfeXFMT3JfenhSTHRxUDExOFJfeDExR0hvX2tZWE5JN0FoVWk1eVlKYWRnajM3M2NVUUZNOUFNZUhsVVNtdGZqdlJPR1RpNFZLZVRYaUZOQ19pdHBtQTJEWmxSYXk1YS16MXUwMTJaZ0o5VEJrRldR?oc=5",
-   "date": "2026-11-03T02:40:52+00:00",
-   "snippet": "",
-   "biosimilar": true,
-   "watch": []
-  },
-  {
-   "id": "7ab5bf998ed3",
-   "source": "Fierce Pharma",
-   "title": "Sumitomo's Gemtesa power couple takes the wheel in road-trip themed overactive bladder awareness push",
-   "link": "https://www.fiercepharma.com/marketing/sumitomos-gemtesa-power-couple-takes-wheel-road-trip-themed-overactive-bladder-awareness",
-   "date": "2026-11-03T01:08:44.560113+00:00",
-   "snippet": "Actress Holly Robinson Peete and her husband, former professional quarterback Rodney Peete, are hitting the road for another starring role in Sumitomo Pharma America’s Gemtesa campaign, “Time To Go.”",
-   "biosimilar": false,
-   "watch": []
-  },
-  {
-   "id": "127aa723855b",
-   "source": "Google News: biosimilar",
-   "title": "Fresenius Signs Largest-Ever Biosimilar Deal With WuXi Biologics; US Ban Decision Due in Six Weeks - Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcjBzR3l1YWh1ajZOckJzbHFhWVdpemVOZGNGNVlJYmt0VzFET0dLOWR4UlpTcmRTVlA4Z0MybzBXd2w0Wjl2eXpSRktNTWYzalhMWlJCNThhZEVsTldUb3FhME5kOTg0dEJxaGpsVmQ3RElsWC1pbTBCS1VqSU1RcUprZi1maWtlOTJVYXAxZjM3dXVqd0w4ZEM5RWJ3VGlSSlZFdGZMTUh5T2NsZEl1ajM1SDFNYnFpYldlcDNRRjFkczNLRzFmRkFaYWlJNXRHdkZoc2pxcUlvdXZG?oc=5",
-   "date": "2026-11-03T00:05:34+00:00",
    "snippet": "",
    "biosimilar": true,
    "watch": []
